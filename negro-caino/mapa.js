@@ -53,12 +53,12 @@ function addBirthAreas(){
  }
  for(const p of groups.values()){
   if(p.area==='Condado'&&p.born.includes('santiagoI')){
-   p.note='En el bautismo de su hijo en Lobos, en 1887, Santiago Evers figura como pastor de Westmeath. El acta de su boda identifica a sus padres, Juan Evers y María Palmer. De cuatro bautismos irlandeses, solo el de Milltown de 1833 coincide con ambos. El anillo señala el condado.';
+   p.note='James Evers aparece como Santiago Evers, pastor de Westmeath, en el bautismo de su hijo en Lobos en 1887. El acta de su boda identifica a sus padres, Juan Evers y María Palmer. De cuatro bautismos irlandeses, solo el de Milltown de 1833 coincide con ambos. El anillo señala el condado.';
    p.refs.push('matEv81','westmeath','irJ33','irJ37','irJ38','irJ39');
   }
   if(p.area==='País'&&p.born.includes('miguelBren')&&p.born.includes('anaGillon')){
-   p.note='En el acta 62 de San Nicolás de Bari figuran cuatro padres irlandeses. Juan Evers y María Palmer por Santiago, Miguel Brennan y Ana Gillon por Marcela. El condado de Westmeath está documentado para Santiago.';
-   p.refs.push('santEv87','bessGrant','irPax','irA28','irA29','irM30');
+   p.note='El acta de la boda de James Evers y Marcela Brennan registra a sus cuatro padres como irlandeses. Los nombres de John y Mary aparecen en los libros de Milltown. Michael y Anne son las formas inglesas probables de Miguel y Ana.';
+   p.refs.push('santEv87','irJP30','bessGrant','irPax','irA28','irA29','irM30');
   }
   p.born.sort((a,b)=>(p.facts[a][0][0]||9999)-(p.facts[b][0][0]||9999));
   p.people=p.present=p.born;

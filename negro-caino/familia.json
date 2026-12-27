@@ -10029,10 +10029,10 @@
       ]
     },
     "santiagoI": {
-      "nombre": "Santiago Evers",
+      "nombre": "James Evers",
       "rol": "Padre de María Iver",
       "fecha": "Westmeath · Irlanda",
-      "nota": "Hijo de Juan Evers y María Palmer, irlandeses. Santiago venía de Westmeath, en Leinster. La Prensa lo llamó estanciero en 1881. En 1887 el cura de Lobos anotó que era pastor. El bautismo de James Eivers en Milltown coincide con ambos padres, aunque las edades declaradas en Argentina varían.",
+      "nota": "James era de Westmeath, en Leinster, Irlanda. La Prensa lo llamó estanciero en 1881. En 1887 el cura de Lobos lo registró como pastor. El bautismo de James Eivers en Milltown coincide con los nombres de ambos padres, aunque las edades declaradas en Argentina varían.",
       "fuentes": [
         "matEv81",
         "stdEv81",
@@ -10098,10 +10098,10 @@
         ]
       ],
       "variantes": [
+        "Santiago /Evers/",
         "Santiago /Ivers/",
         "Santiago /Iver/",
-        "Santiago /Ibar/",
-        "James /Evers/"
+        "Santiago /Ibar/"
       ],
       "investigacion": [
         "civEv",
@@ -10158,7 +10158,7 @@
         ],
         [
           "1881–1891",
-          "Las edades de Santiago",
+          "Las edades de James",
           "El acta de matrimonio le da 40 años. Las partidas de sus hijos consignan 50 en 1884, 45 en 1887, 46 en 1889 y 58 en 1891. El niño bautizado en 1833 tendría unos 48 años en la boda y 58 en 1891. Por eso el año de nacimiento sigue abierto.",
           "matEv81",
           "maria84",
@@ -10167,13 +10167,14 @@
           "miguel91",
           "irJ33"
         ]
-      ]
+      ],
+      "nota_nombre": "En el acta de 1881 figura como Santiago Evers. The Standard anunció la misma boda con el nombre James Evers."
     },
     "marcelaB": {
       "nombre": "Marcela Brennan",
       "rol": "Madre de María Iver",
       "fecha": "n. 1851 · Lobos",
-      "nota": "Hija de Miguel Brennan y Ana Gillon, irlandeses. En el bautismo de Lobos aparece como Marcela Brenan. En su boda con Santiago se lee Brennan y el apellido de su madre parece Gullen. En 1887, al bautizar a su hijo Santiago Francisco, figura como natural de Lobos, de 36 años.",
+      "nota": "En su bautismo en Lobos figura como Marcela Brenan, hija de Miguel Brenan y Ana Gillon. En la boda con James se lee Brennan y el apellido de su madre parece Gullen. The Standard la llamó Marcella Brennan. En 1887, al bautizar a su hijo Santiago Francisco, figura como natural de Lobos, de 36 años.",
       "fuentes": [
         "matEv81",
         "stdEv81",
@@ -10749,16 +10750,17 @@
       ]
     },
     "miguelBren": {
-      "nombre": "Miguel Brennan",
+      "nombre": "Michael Brennan",
       "rol": "Padre de Marcela Brennan",
       "fecha": "Irlanda · citado en 1851",
-      "nota": "Miguel aparece como Brenan en el bautismo de Marcela y Brennan en su matrimonio. Las dos partidas lo identifican como irlandés. Falta saber si viajó en el Bess Grant en 1849.",
+      "nota": "Era irlandés. En la lista de pasajeros del Bess Grant figura un Michael Brennan y en Milltown bautizaron a un niño de ese nombre en 1830. Falta establecer si alguno de esos registros corresponde al padre de Marcela.",
       "fuentes": [
         "matEv81",
         "marcela51",
         "santEv87"
       ],
       "variantes": [
+        "Miguel /Brennan/",
         "Miguel /Brenan/"
       ],
       "investigacion": [
@@ -10777,13 +10779,14 @@
             "matEv81"
           ]
         ]
-      ]
+      ],
+      "nota_nombre": "Nombre en inglés probable. Las partidas de Marcela lo nombran Miguel Brenan y Miguel Brennan."
     },
     "anaGillon": {
-      "nombre": "Ana Gillon",
+      "nombre": "Anne Gillon",
       "rol": "Madre de Marcela Brennan",
       "fecha": "Irlanda · citada en 1851",
-      "nota": "Ana figura como Gillon en el bautismo de Marcela. En la boda parece decir Gullen. Ambos documentos la dan como irlandesa. La lista de pasajeros de 1849 incluye a una Anne Gillon cuya identidad sigue en estudio.",
+      "nota": "Era irlandesa. La lista de pasajeros del Bess Grant incluye a una Anne Gillon. Todavía no sabemos si esa pasajera era la madre de Marcela ni cuál de las dos Anne de Milltown pudo ser ella.",
       "fuentes": [
         "matEv81",
         "marcela51",
@@ -10807,8 +10810,10 @@
         ]
       ],
       "variantes": [
+        "Ana /Gillon/",
         "Ana /Gullen/"
-      ]
+      ],
+      "nota_nombre": "Nombre en inglés probable. En el bautismo de Marcela se lee Ana Gillon y en la boda parece decir Ana Gullen."
     },
     "santFranEv": {
       "nombre": "Santiago Francisco Evers",
@@ -10996,10 +11001,10 @@
       ]
     },
     "johnEv": {
-      "nombre": "Juan Evers",
-      "rol": "Padre de Santiago Evers",
+      "nombre": "John Eivers",
+      "rol": "Padre de James Evers",
       "fecha": "Irlanda · citado en 1881",
-      "nota": "Santiago figura como hijo de Juan Evers y María Palmer, ambos de Irlanda, en su boda de 1881. La pareja de Milltown que aparece en los libros irlandeses con los nombres John Eivers y Mary Palmer es una identificación probable.",
+      "nota": "El acta de 1881 identifica a los padres de James como irlandeses. En Milltown, John Eivers y Mary Palmer bautizaron a un hijo llamado James en 1833. Entre los cuatro bautismos cotejados, es el único que coincide con ambos padres.",
       "fuentes": [
         "matEv81",
         "irJP30",
@@ -11007,7 +11012,7 @@
         "irBid40"
       ],
       "variantes": [
-        "John /Eivers/",
+        "Juan /Evers/",
         "John /Evers/"
       ],
       "eventos": [
@@ -11030,13 +11035,14 @@
           "irBid40",
           "matEv81"
         ]
-      ]
+      ],
+      "nota_nombre": "En el acta argentina figura como Juan Evers. John Eivers es la forma que aparece en la probable partida de matrimonio de Milltown."
     },
     "maryPal": {
-      "nombre": "María Palmer",
-      "rol": "Madre de Santiago Evers",
+      "nombre": "Mary Palmer",
+      "rol": "Madre de James Evers",
       "fecha": "Irlanda · citada en 1881",
-      "nota": "Santiago figura como hijo de Juan Evers y María Palmer, ambos de Irlanda, en su boda de 1881. La pareja de Milltown que aparece en los libros irlandeses con los nombres John Eivers y Mary Palmer es una identificación probable.",
+      "nota": "El acta de 1881 identifica a los padres de James como irlandeses. En Milltown, John Eivers y Mary Palmer bautizaron a un hijo llamado James en 1833. Entre los cuatro bautismos cotejados, es el único que coincide con ambos padres.",
       "fuentes": [
         "matEv81",
         "irJP30",
@@ -11044,7 +11050,7 @@
         "irBid40"
       ],
       "variantes": [
-        "Mary /Palmer/"
+        "María /Palmer/"
       ],
       "eventos": [
         [
@@ -11066,7 +11072,8 @@
           "irBid40",
           "matEv81"
         ]
-      ]
+      ],
+      "nota_nombre": "En el acta argentina figura como María Palmer. Mary Palmer es la forma que aparece en la probable partida de matrimonio de Milltown."
     }
   },
   "familias": [

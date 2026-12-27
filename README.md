@@ -77,6 +77,8 @@ Si falta un año en el catálogo parroquial, buscá en el [inventario de duplica
 
 El acta identifica a Juan Evers y María Palmer. De los cuatro James cotejados, solo el del [2 de enero de 1833 en Milltown](https://registers.nli.ie/registers/vtls000635245#page/30/mode/1up) tiene esos dos padres. Las edades varían en los registros argentinos. En el mapa, Milltown figura como pista y el nacimiento sigue localizado a escala de condado.
 
+El árbol muestra a James Evers con el nombre que usó el aviso en inglés. Si buscás Santiago Evers también vas a encontrarlo. En `familia.json`, guardá las otras grafías en `variantes`. Usá `nota_nombre` para explicar la elección en la ficha y en el GEDCOM, especialmente cuando la forma de origen sea probable. Conservá las grafías de las partidas al transcribirlas.
+
 El bautismo de un hermano de María Iver permite ubicar a su padre en el [condado de Westmeath](https://nacho9900.github.io/family-tree/#westmeath). La [partida de 1887](https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-8G) aporta el oficio y el origen de Santiago Evers. Para buscar a una persona en **Cambiar centro**, probá con el apellido que figure en cualquiera de sus partidas, el nombre o el año. Las flechas recorren las coincidencias y Enter confirma la selección.
 
 Los anillos del mapa indican nacimientos de los que solo conocemos el país, la provincia o el condado. Se pueden consultar sin atribuir todos esos nacimientos a un mismo pueblo en el mapa de calor.

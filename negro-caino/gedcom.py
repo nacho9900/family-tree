@@ -51,6 +51,8 @@ def exportar(data, fuentes, filiaciones=(), oficios=None):
             surname=p["apellido"]
             name=p["nombre"].removesuffix(surname).strip()
         line(1,"NAME",name+" /"+surname+"/" if surname else name)
+        if p.get("nota_nombre"):
+            line(2,"NOTE",p["nota_nombre"])
         if p.get("apellido_inferido"):
             line(2,"NOTE","Apellido inferido del hijo. El acta da el nombre de pila.")
         if p.get("estudio") == "ulapes":
