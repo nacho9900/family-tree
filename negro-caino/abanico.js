@@ -307,7 +307,7 @@ function outlineEvent(event,kind){
  else accent.prepend(border);
 }
 for(const event of ['pointerover','pointerout','focusin','focusout']){
- chart.addEventListener(event,e=>outlineEvent(e,event.startsWith('pointer')?'hover':'focus'));
+ viewport.addEventListener(event,e=>outlineEvent(e,event.startsWith('pointer')?'hover':'focus'));
 }
 function prepareMotion(){
  if(textureReady||building||treeView.hidden)return;

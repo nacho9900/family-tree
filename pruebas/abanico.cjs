@@ -59,6 +59,10 @@ async function test(browser){
  await page.locator('#viewport').press('0');
  await wait();
  assert.deepEqual(await state(),[0,0,1,true,0]);
+ await page.keyboard.press('Tab');
+ assert.ok(await page.evaluate(()=>document.activeElement.matches('#chart g[data-person]')&&!!accent.querySelector('.focus')));
+ await page.keyboard.press('Enter');
+ assert.equal((await state())[3],false);
  assert.deepEqual(errors,[]);
  console.log('OK · arrastre, selección, rueda, trackpad y encuadre');
 }
