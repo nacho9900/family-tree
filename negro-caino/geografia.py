@@ -2,7 +2,7 @@
 import re
 import unicodedata
 
-TITULOS = {'BIRT':'Nacimiento','BAPM':'Bautismo','MARR':'Matrimonio','DEAT':'Defunción',
+TITULOS = {'BIRT':'Nacimiento','BAPM':'Bautismo','CONF':'Confirmación','MARR':'Matrimonio','DEAT':'Defunción',
            'BURI':'Sepultura','RESI':'Residencia','EMIG':'Partida','IMMI':'Llegada','CENS':'Censo'}
 
 def normalizar(texto):

@@ -301,10 +301,10 @@
   "nor": {
     "titulo": "Defunción de Norberto Arnaldo",
     "lugar": "Federal, Entre Ríos · Tomo I, acta 113, 2016",
-    "texto": "El archivo contiene una foto del acta de defunción de Norberto, inscripta el 23 de septiembre. Identifica a Juan Negro y Sara Zarate como sus padres y consigna el deceso el 21 de septiembre. El nacimiento parece indicar 17 de noviembre de 1940, en Córdoba. El árbol dice 12. Se muestran dos fragmentos, omitiendo identificadores y domicilios.",
+    "texto": "El archivo contiene una foto del acta de defunción de Norberto, inscripta el 23 de septiembre. Identifica a Juan Negro y Sara Zarate como sus padres y consigna el deceso el 21 de septiembre. En el renglón del nacimiento se lee Córdoba y 17 de noviembre de 1940. El árbol familiar indica el 12. Se muestran dos fragmentos, omitiendo identificadores y domicilios.",
     "enlace": "https://www.familysearch.org/ark:/61903/1:1:65RG-62DP",
     "rotulo": "Índice de la defunción en FamilySearch",
-    "nota": "El índice da el 17 de noviembre de 1940 y atribuye el nacimiento a Federal, donde se registró la defunción. La foto del acta parece decir Córdoba, provincia que también indica el edicto sucesorio de 2025. Falta la partida para verificar el día y el municipio.",
+    "nota": "El índice da el 17 de noviembre de 1940 y atribuye el nacimiento a Federal, donde se registró la defunción. La foto del acta dice Córdoba, provincia que también indica el edicto sucesorio de 2025. Falta la partida para verificar el día y el municipio.",
     "lectura_original": true
   },
   "mh": {
@@ -800,9 +800,17 @@
       [
         "Sara en el libro de 1920–1922",
         "https://www.familysearch.org/en/search/record/results?count=100&q.filmNumber=4466934&q.givenName=Sara"
+      ],
+      [
+        "La Carlota y Reducción · series de la catedral",
+        "https://www.familysearch.org/en/search/image/index?owc=MLFS-W3L%3A256057701%2C256056502%3Fcc%3D1974182&cc=MLFS-W32:256057701?cc=1974182"
+      ],
+      [
+        "Inventario histórico del obispado de Río Cuarto",
+        "https://obispadoriocuarto.online/registros"
       ]
     ],
-    "nota": "El índice general de 1916–1926 no estaba disponible en línea. La búsqueda por el nombre Sara en cada microfilm devolvió 6 resultados en 1915–1917, 10 en 1917–1920 y 11 en 1920–1922, incluidas variantes. En las 27 imágenes consultadas solo el asiento de Sara Luisa nombra a Elías Zárate y Camila Jaime. El resultado se limita a los asientos recuperados por el buscador."
+    "nota": "El índice general de 1916–1926 no estaba disponible en línea. La búsqueda por el nombre Sara en cada microfilm devolvió 6 resultados en 1915–1917, 10 en 1917–1920 y 11 en 1920–1922, incluidas variantes. En las 27 imágenes consultadas solo el asiento de Sara Luisa nombra a Elías Zárate y Camila Jaime. El resultado se limita a los asientos recuperados por el buscador. También se revisó el inventario conjunto de La Carlota y Reducción. Solo ofrece bautismos de 1858–1865 y 1872–1874. La serie individual de Reducción comprende bautismos de 1877–1892."
   },
   "fsSara": {
     "titulo": "Sara y Juan en FamilySearch",
@@ -832,8 +840,8 @@
   "zar12": {
     "titulo": "Matrimonio de Elías Zarate y Jamila C. Jaime",
     "lugar": "La Carlota · Nuestra Señora de la Merced · 17 feb 1912 · Matrimonios 1905–1912, p. 202, imagen 106 de 113",
-    "texto": "El asiento superior identifica a Elías Zarate, de 22 años, natural de San Alberto, hijo de Pedro Zarate y Juana Pereira. La novia, de 21 años, natural de Río Cuarto, era hija de Carmen S. Jaime y Teodomira Pereira. Ambos vivían en La Carlota. El sacerdote menciona una dispensa de amonestaciones.",
-    "nota": "El nombre parece decir «Jamila C. Jaime», como en el índice. Elías y Camila aparecen juntos en la misma parroquia en 1913, 1914 y en el bautismo de Sara Luisa en 1916. Es probable que se trate de la misma pareja. Falta verificar la variante del nombre en un segundo documento de la boda.",
+    "texto": "El asiento superior identifica a Elías Zarate, de 22 años, natural de San Alberto, hijo de Pedro Zarate y Juana Pereira. La novia, de 21 años, natural de Río Cuarto, era hija de Carmen S. Jaime y Teodomira Pereira. Ambos vivían en La Carlota. El sacerdote menciona una dispensa de amonestaciones. Los testigos se leen como Tiburcio Benites y Sofía B. de Benites.",
+    "nota": "La inicial de «Jamila C. Jaime» se parece a la J de Juana y Jaime y difiere de la C de Carmen y Carlota. La firma es la del sacerdote. En la ficha G5RF-VRG, una fuente corresponde a esta boda y la otra a un árbol generado automáticamente. La fecha de nacimiento de 1891 es una estimación. El siguiente matrimonio en la misma página y fecha registra a dos vecinos de Santa Eufemia.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-DYLH-VS7.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-VS7",
     "rotulo": "Ver la imagen completa en FamilySearch",
@@ -849,6 +857,10 @@
       [
         "Elías Zarate · G5RF-2FR",
         "https://familysearch.org/ark:/61903/4:1:G5RF-2FR"
+      ],
+      [
+        "Fuentes de Jamila C. Jaime en el árbol compartido",
+        "https://www.familysearch.org/en/tree/person/sources/G5RF-VRG"
       ]
     ],
     "lectura_original": true
@@ -856,7 +868,7 @@
   "zar90": {
     "titulo": "Elías Zarate · Nacimiento en 1889 y ceremonia en 1890",
     "lugar": "San Pedro · Curato de San Alberto, Córdoba · Bautismos 1884–1890, pp. 451–452 · Imágenes 246–247 de 272",
-    "texto": "El asiento comienza al pie de la página 451. Elías, hijo de Pedro Zarate y Juana Pereira, nació el 20 de julio de 1889. El 9 de marzo de 1890 el sacerdote le impuso óleo y crisma y dejó constancia de que ya había sido bautizado. La madrina fue Dolores Pereira.",
+    "texto": "El asiento comienza al pie de la página 451. Elías, hijo de Pedro Zarate y Juana Pereira, nació el 20 de julio de 1889. El 9 de marzo de 1890 el sacerdote le impuso óleo y crisma y dejó constancia de que ya había sido bautizado. El nombre de quien lo bautizó parece Biviano Pereira. La madrina fue Dolores Pereira. El acta no indica si eran parientes de Juana.",
     "nota": "El encabezado identifica la diócesis y provincia de Córdoba. La ubicación en Santa Fe que aparece en el índice contradice el manuscrito. Microfilm 791898, DGS 004098509, ítem 2.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-XXNC-6WW.jpg y S3HT-XXNC-ZR7.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXNC-6WW",
@@ -896,19 +908,32 @@
   "franZ": {
     "titulo": "Francisco Luis Zárate · Bautismo",
     "lugar": "La Carlota · Nuestra Señora de la Merced · Libro 9, p. 215 · Imagen 110 de 260",
-    "texto": "Francisco Luis nació el 8 de octubre de 1913 y fue bautizado el 22 de noviembre. El asiento del medio nombra a sus padres, Domingo Elías Zárate y Camila Jaime, argentinos y vecinos de La Carlota.",
-    "nota": "El bautismo de Sara Luisa en 1916 nombra a Elías Zárate y Camila Jaime. La coincidencia de lugar y apellidos sugiere que eran hermanos. El nombre compuesto del padre requiere verificación.",
+    "texto": "Francisco Luis nació el 8 de octubre de 1913 y fue bautizado el 22 de noviembre. El párroco lo registró como hijo legítimo de Domingo Elías Zárate y Camila Jaime, argentinos y vecinos de La Carlota. Fueron padrinos Cándido Machuca y Margarita Arvallo.",
+    "nota": "La confirmación de Francisco, hijo de Elías Zárate y Camila Jaime, se celebró tres días antes de su segundo cumpleaños. El otro Francisco del índice, Francisco Cosme, tenía otros padres. El nombre Domingo aparece solo en el bautismo de Francisco Luis.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-6PYS-PS7.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-PS7",
     "rotulo": "Ver la imagen completa en FamilySearch",
-    "otros": [],
+    "otros": [
+      [
+        "Confirmación de Francisco · 5227",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-NN4"
+      ],
+      [
+        "Fecha de la ceremonia · página 111",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-JZD"
+      ],
+      [
+        "Francisco Cosme · otra familia",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H1-2"
+      ]
+    ],
     "lectura_original": true
   },
   "adelaZ": {
     "titulo": "Elías y Camila, padrinos de María Adela",
     "lugar": "La Carlota · Nuestra Señora de la Merced · Libro 9, p. 324 · Imagen 167 de 260",
     "texto": "María Adela Zárate nació el 27 de mayo de 1914 y fue bautizada el 22 de julio. En el asiento inferior figuran Pedro Zárate y Juana Pereira como padres y Elías Zárate y Camila Jaime como padrinos.",
-    "nota": "Los nombres de los padres de María Adela coinciden con los de los padres del novio de 1912. La presencia de Camila junto a Elías en ese entorno familiar refuerza la identificación de la novia.",
+    "nota": "Los nombres de los padres de María Adela coinciden con los de los padres del novio de 1912. La presencia de Camila junto a Elías en ese entorno familiar refuerza la identificación de la novia. El bautismo es la prueba del padrinazgo. El asiento 5225 de confirmaciones difiere en la edad de la niña y en el apellido de la madre.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-6PYS-RMM.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-RMM",
     "rotulo": "Ver la imagen completa en FamilySearch",
@@ -916,14 +941,23 @@
     "lectura_original": true
   },
   "confZ": {
-    "titulo": "Confirmaciones de María Adela, Ricardo y Francisco",
-    "lugar": "La Carlota · Confirmaciones 1913–1920, pp. 114–115 · asientos 5216 y 5225–5227 · DGS 004467364",
-    "texto": "El asiento 5216 menciona a Margarita, hija de Carmen Jaime y María Zárate. Su madrina fue Alberta Cabral. El asiento 5225 nombra a María Adela, de tres meses, hija de Pedro Zárate y Juana Pereira. El 5226 corresponde a Ricardo, hijo de Carmen Jaime y María Zárate. El 5227 presenta a Francisco, de dos años, hijo de Elías Zárate y Camila Jaime. Ricardo y Francisco comparten padrino, José, cuyo apellido parece Labayen.",
-    "nota": "La página carece de fecha visible. La diferencia de edad entre María Adela y Francisco no concuerda con los bautismos de 1914 y 1913. Queda pendiente identificar a este Francisco. La búsqueda por texto de Sara Zarate en este libro no dio coincidencias.",
+    "titulo": "Francisco Zárate, Ricardo Jaime y sus padrinos",
+    "lugar": "La Carlota · 5 oct 1915 · Confirmaciones, pp. 114–115, imagen 60 de 193 · DGS 004467364",
+    "texto": "Margarita (5216) y Ricardo (5226), de dos años, figuran como hijos de Carmen Jaime y María Zárate. La madrina de Margarita fue Alberta Cabral. José Labayen apadrinó a Ricardo y a Francisco (5227), de dos años, hijo de Elías Zárate y Camila Jaime. En los asientos 5223 y 5224 aparecen José Labayen y Delfina Ferreira como padres y María D. Jaime y María Zárate como madrinas, respectivamente.",
+    "nota": "El encabezado está en la página 111. A Francisco Luis le faltaban tres días para cumplir dos años. En cambio, el asiento 5225 dice María Adela, tres meses, hija de Pedro Zárate y Juana Ferreira, con Delfina Labayen como madrina. La niña del bautismo de 1914 tenía dieciséis meses y su madre era Juana Pereira. Se mantienen separadas las dos referencias.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-D1KQ-NN4.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-NN4",
     "rotulo": "Ver la imagen completa en FamilySearch",
-    "otros": [],
+    "otros": [
+      [
+        "Fecha de la ceremonia · p. 111",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-JZD"
+      ],
+      [
+        "Continuación · pp. 112–113",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-N79"
+      ]
+    ],
     "lectura_original": true
   },
   "jaime92": {
@@ -966,17 +1000,38 @@
     "titulo": "Búsqueda de Sara en La Carlota",
     "lugar": "Nuestra Señora de la Merced · Índice de bautismos 1892–1915 · Imagen 215 de 215",
     "texto": "Entre las entradas de la Z revisadas para 1913–1915 figuran Ricardo David, Santiago Nicasio, Francisco Luis, Eulogia Águeda, María Adela y Francisco Cosme. No se encontró a Sara en ese tramo.",
-    "nota": "El índice permitió localizar los bautismos de Francisco Luis y María Adela. Sara Luisa nació en 1915 y recibió el bautismo en 1916, después del período cubierto por este tomo.",
+    "nota": "El índice permitió localizar los bautismos de Francisco Luis y María Adela. Sara Luisa nació en 1915 y recibió el bautismo en 1916, después del período cubierto por este tomo. En el libro 9 se compararon Ricardo David, hijo de María Zárate, Santiago Nicasio, hijo de Sixto Zárate y Julia Orsi, y Eulogia Águeda, hija de José María Zárate y Rita Peralta. Ninguno figura como hijo de Elías y Camila.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HY-D1W9-5RT.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W9-5RT",
     "rotulo": "Ver la imagen completa en FamilySearch",
-    "otros": [],
+    "otros": [
+      [
+        "Ricardo David · p. 7",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-PKN"
+      ],
+      [
+        "Santiago Nicasio · p. 166",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-P56"
+      ],
+      [
+        "Eulogia Águeda · p. 288",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-PPJ"
+      ],
+      [
+        "Francisco Luis · p. 215",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-PS7"
+      ],
+      [
+        "Francisco Cosme · libro 10, p. 31",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H1-2"
+      ]
+    ],
     "lectura_original": true
   },
   "uExp": {
     "titulo": "Pedro y Juana · Solicitud de matrimonio",
     "lugar": "Ulapes, La Rioja · Nuestra Señora del Rosario · 10 jul 1888 · Expedientes 1887–1916, p. 39, imagen 50 de 357",
-    "texto": "Pedro Zarates, de 23 años, natural y vecino de la parroquia, pidió casarse con Juana Pereira, de 22, del mismo vecindario. Era hijo de Pedro Zarates, ya fallecido, y Eufracia de la Fuente. Juana era hija de Mariano Pereira y Bernarda Bega. El sacerdote registró el consentimiento de la novia y el testimonio de dos testigos. En las últimas líneas figuran Mateo Molina, de 38 años, y Basilio, de 35, ambos casados. El apellido del segundo parece Balles. Conviene buscar también la variante Valles.",
+    "texto": "Pedro Zarates, de 23 años, natural y vecino de la parroquia, pidió casarse con Juana Pereira, de 22, del mismo vecindario. Era hijo de Pedro Zarates, ya fallecido, y Eufracia de la Fuente. Juana era hija de Mariano Pereira y Bernarda Bega. Junto a los padres de Juana se lee que dieron su consentimiento. El sacerdote registró también el de la novia y el testimonio de dos testigos. En las últimas líneas figuran Mateo Molina, de 38 años, y Basilio, de 35, ambos casados. El apellido del segundo parece Balles. Conviene buscar también la variante Valles.",
     "nota": "El índice da el 12 de junio de 1714 y añade palabras a los nombres de los padres. En el original se lee «mil ochocientos ochenta y ocho» y «a diez de Julio». La palabra que sigue a de la Fuente es el verbo «solicita». La boda se celebró dos meses después. La consulta del índice de bautismos de Ulapes de 1847–1877 por Zárate y Pereyra no identificó un bautismo de los novios con estos padres. Después de la referencia al vecindario de Pedro parece leerse «profesión pastoril». La lectura es provisional. En el acta de septiembre figura como jornalero.",
     "procedencia": "FamilySearch · Original en archivo/argentina/939X-H95J-7.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-H95J-7",
@@ -997,7 +1052,7 @@
     "titulo": "Pedro Zárate y Juana Pereyra · Matrimonio",
     "lugar": "Ulapes, La Rioja · Nuestra Señora del Rosario · 10 sep 1888 · Matrimonios 1851–1927, p. 163, imagen 406 de 800 · DGS 004596409",
     "texto": "El sacerdote casó a Pedro Zárate, jornalero de 22 años, y Juana Pereyra, de 24. Ambos eran del curato. Pedro era hijo de Pedro Zárate, difunto, y Eufrasia de Fuente. Juana era hija de Mariano Pereyra y Bernarda Vega. El asiento del medio menciona las tres amonestaciones.",
-    "nota": "El expediente de julio da 23 y 22 años. Se conservan ambas lecturas sin deducir fechas de nacimiento. La coincidencia de los cuatro padres vincula los dos documentos de Ulapes. Las partidas de Río Cuarto aportan la pista riojana para identificar a esta pareja con los padres de Elías.",
+    "nota": "El expediente de julio da 23 y 22 años. Se conservan ambas lecturas sin deducir fechas de nacimiento. La coincidencia de los cuatro padres vincula los dos documentos de Ulapes. Las partidas de Río Cuarto aportan la pista riojana para identificar a esta pareja con los padres de Elías. La edad declarada en Ulapes situaría a Juana entre los 47 y 50 años al nacer María Adela en 1914. Conviene comparar las edades con un registro civil.",
     "procedencia": "FamilySearch · Original en archivo/argentina/939X-HSS9-1S.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HSS9-1S",
     "rotulo": "Ver la página completa en FamilySearch",
@@ -1152,7 +1207,7 @@
   "del19": {
     "titulo": "Delfina Jaime y Francisco Urroz · Matrimonio",
     "lugar": "La Carlota · Nuestra Señora de la Merced · 30 jul 1919 · Matrimonios 1919–1920, p. 1, acta 1, imagen 3 de 40",
-    "texto": "Delfina, de 21 años y natural de La Carlota, era hija de Carmen Jaime y Teodomira Pereira. Al nombre de su madre sigue una abreviatura que parece indicar que había fallecido.",
+    "texto": "Delfina, de 21 años y natural de La Carlota, era hija de Carmen Jaime y Teodomira Pereira. Al nombre de su madre sigue una abreviatura que se lee «fda» y parece indicar que había fallecido.",
     "nota": "La anotación no permite fechar la muerte de Teodomira ni afirmar que Carmen fuera viudo en mayo de 1912.",
     "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-DYLH-VP2.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-VP2",
@@ -1216,8 +1271,8 @@
   "sara16": {
     "titulo": "Sara Luisa Zárate · Bautismo",
     "lugar": "La Carlota, Córdoba · Nuestra Señora de la Merced · 31 mar 1916 · Bautismos 1915–1917, p. 216, imagen 60 de 211 · Película 763400, DGS 004484815",
-    "texto": "El primer asiento de la página 216 dice que Sara Luisa nació el 11 de mayo de 1915 y que fue bautizada el 31 de marzo de 1916. Al margen se lee Sara Luisa Zárate. El sacerdote identifica a sus padres, Elías Zárate y Camila Jaime, argentinos y vecinos de La Carlota. La madrina figura como Delfina Herrera.",
-    "nota": "El nombre y ambos padres coinciden con el árbol familiar. La partida documenta la filiación de Sara Luisa. Falta cotejar su identidad con la esposa de Juan Negro mediante una partida de la vida adulta. La localidad de nacimiento no está indicada. La palabra «treintiuno» se distingue al compararla con «treinta» del asiento anterior. El índice solo dice Sara Luisa y el año del bautismo.",
+    "texto": "El primer asiento de la página 216 dice que Sara Luisa nació el 11 de mayo de 1915 y que fue bautizada el 31 de marzo de 1916. Al margen se lee Sara Luisa Zárate. El sacerdote identifica a sus padres, Elías Zárate y Camila Jaime, argentinos y vecinos de La Carlota. Dice «hija legítima». El nombre de la madrina se lee probablemente «Delfina Ferreira».",
+    "nota": "La inicial de Ferreira se asemeja a las de Francisco y Febrero en esta página y se distingue un punto sobre la i. Otra partida de la misma parroquia, la de Cesárea Lucinda, permite comparar el nombre completo. La lectura anterior era Herrera. El margen lleva el nombre de Sara, sin nota visible de su boda. La localidad de nacimiento queda abierta.",
     "procedencia": "FamilySearch · Archivo de la Diócesis de Río Cuarto · Original en archivo/argentina/S3HY-65H5-T.jpg",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H5-T",
     "rotulo": "Ver la imagen completa en FamilySearch",
@@ -1229,6 +1284,14 @@
       [
         "Catálogo de la parroquia · La Carlota",
         "https://www.familysearch.org/en/search/catalog/koha:69490"
+      ],
+      [
+        "Comparar el nombre Delfina Ferreira · 1915",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H9-SB"
+      ],
+      [
+        "Comparar la H de Herrera · página 216, último asiento",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-PS7"
       ]
     ],
     "lectura_original": true
@@ -4142,5 +4205,147 @@
     "rotulo": "Abrir la imagen original en FamilySearch",
     "procedencia": "FamilySearch · Bell Ville · Índice de defunciones 1861–1936 · imagen 61 de 88",
     "lectura_original": true
+  },
+  "fechaConf15": {
+    "titulo": "La fecha de las confirmaciones de La Carlota",
+    "lugar": "Nuestra Señora de la Merced · Confirmaciones 1913–1920 · p. 111, imagen 58 de 193 · DGS 004467364",
+    "texto": "El 5 de octubre de 1915, el obispo auxiliar José A. Luque administró la confirmación en la iglesia parroquial de La Carlota. El encabezado precede al asiento 5178.",
+    "nota": "La numeración continúa en las páginas 112 y 113 y llega a los asientos 5216 y 5223–5227 de las páginas 114 y 115 sin otra cabecera. El comienzo de la ceremonia y la lista pertenecen a un mismo documento.",
+    "procedencia": "FamilySearch · Original en archivo/argentina/S3HT-D1KQ-JZD.jpg",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-JZD",
+    "rotulo": "Ver la página completa en FamilySearch",
+    "otros": [
+      [
+        "Páginas 112 y 113 · continuación",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-N79"
+      ],
+      [
+        "Páginas 114 y 115 · los Jaime y los Zárate",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-NN4"
+      ],
+      [
+        "José Anselmo Luque, obispo auxiliar desde 1914 · Universidad Nacional de Salta",
+        "https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/177/4333?inline=1"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "cosme15": {
+    "titulo": "Francisco Cosme Zárate, de otra familia",
+    "lugar": "Ucacha · 22 jun 1915 · La Carlota, bautismos, libro 10, p. 31, imagen 19 de 56",
+    "texto": "Francisco Cosme nació el 27 de septiembre de 1914 y recibió el bautismo en Ucacha. Sus padres eran Francisco Zárate y Felipa Oviedo, vecinos de Ucacha.",
+    "nota": "El índice del libro 10 también registra a este Francisco. Tenía un año el 5 de octubre de 1915 y sus padres difieren de los de Francisco en la confirmación 5227.",
+    "procedencia": "FamilySearch · Original en archivo/argentina/S3HY-65H1-2.jpg",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H1-2",
+    "rotulo": "Ver la página completa en FamilySearch",
+    "otros": [
+      [
+        "Índice del bautismo · Q2WG-NF19",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-NF19"
+      ],
+      [
+        "Los dos Francisco en la letra Z",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W9-5RT"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "cesarea15": {
+    "titulo": "Delfina Ferreira en otro bautismo de La Carlota",
+    "lugar": "La Carlota · 29 may 1915 · Bautismos, libro 10, p. 19, imagen 12 de 56",
+    "texto": "En el bautismo de Cesárea Lucinda, nacida en febrero de 1915, se leen los nombres de Justo Laballen y Delfina Ferreira, vecinos de La Carlota. La madrina fue Carmen Aguirre.",
+    "nota": "La forma de escribir Ferreira permite comparar el apellido de la madrina de Sara. En la confirmación 5223 figura una Cesárea de siete meses, hija de José Labayen y Delfina Ferreira. La edad concuerda, pero el nombre del padre cambia de Justo a José. Se conserva la diferencia sin unir a las familias.",
+    "procedencia": "FamilySearch · Original en archivo/argentina/S3HY-65H9-SB.jpg",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-65H9-SB",
+    "rotulo": "Ver la página completa en FamilySearch",
+    "otros": [
+      [
+        "Índice de Cesárea Lucinda",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-NFS9"
+      ],
+      [
+        "Letra L del índice parroquial",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W9-5YM"
+      ],
+      [
+        "Confirmación 5223",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-D1KQ-NN4"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "censoTeo95": {
+    "titulo": "Una Teodomira Pereira en Lagunilla",
+    "lugar": "Censo nacional de 1895 · Santa María, Córdoba · imagen 29 de 95, renglones 4–9",
+    "texto": "En el renglón 5 figura Teodomira Pereira, casada, de 30 años. A su lado está Claudio, de apellido Becerro o Beserro. Los dos tienen anotados once años de matrimonio. A continuación hay cuatro menores de ese apellido.",
+    "nota": "El grupo familiar difiere del de los Jaime. Se conserva la hoja para explicar por qué se descartó esta coincidencia de nombre.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XC77-G7L",
+    "rotulo": "Ver la planilla de Lagunilla",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice censal",
+        "https://www.familysearch.org/ark:/61903/1:1:MWWP-KD8"
+      ]
+    ]
+  },
+  "censoCam95": {
+    "titulo": "Camila Jaime y Carmen Jaime en el censo de 1895",
+    "lugar": "Mojones, Entre Ríos · imagen 272 de 308, fila 3. Río Cuarto, Córdoba · sección 3, imagen 357, fila 9",
+    "texto": "La Camila Jaime de cuatro años de Mojones figura nacida en Entre Ríos, entre menores de apellido Senturión. La novia de 1912 declaró ser de Río Cuarto. Allí, el Carmen Jaime de 40 años aparece entre personas de apellido Martos.",
+    "nota": "En la hoja de Río Cuarto consta como varón casado. La marca de repetición de la nacionalidad remite a España y en las filas contiguas no se ve a Teodomira ni a los hijos conocidos. Ninguna de las dos planillas permite reconocer al grupo de los Jaime y Pereira de La Carlota.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-635H-XM",
+    "rotulo": "Ver la planilla de Mojones",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Río Cuarto · ver el original",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-63YQ-2FH"
+      ],
+      [
+        "Índice de Carmen",
+        "https://www.familysearch.org/ark:/61903/1:1:MWCZ-3TT"
+      ],
+      [
+        "Índice de Camila",
+        "https://www.familysearch.org/ark:/61903/1:1:MWZH-SRX"
+      ]
+    ]
+  },
+  "redJaime": {
+    "titulo": "Bautismos de Reducción en tiempos de Camila",
+    "lugar": "Señor de la Buena Muerte · Libro 1877–1892 · DGS 004467086 · imágenes 85–98 del visor de texto",
+    "texto": "La búsqueda en las transcripciones de la capilla de Reducción, curato de Río Cuarto, abarca el período de 1890 a mayo de 1891. No se encontró a una Camila o Jamila hija de Carmen Jaime y Teodomira Pereira en ese tramo.",
+    "nota": "Hay transcripciones incompletas. La numeración del visor de texto incluye seis imágenes iniciales más que la serie de la parroquia. La ausencia en la búsqueda no excluye una partida.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ7-7Q?view=fullText",
+    "rotulo": "Ver el inicio del tramo en FamilySearch",
+    "otros": [
+      [
+        "Mayo de 1891 · imagen 98",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQQ-CD?view=fullText"
+      ],
+      [
+        "Volumen completo de Reducción",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ3-ZL"
+      ]
+    ]
+  },
+  "curatosEuf": {
+    "titulo": "¿En qué parroquia se registraba Santa Eufemia?",
+    "lugar": "Milagros Gallardo · Tesis doctoral, Universidad Nacional de La Plata, 2016 · pp. 433, 435 y 838–839",
+    "texto": "El cura de La Carlota explicó en 1902 que desde 1893 atendía Santa Eufemia por acuerdo con Bell Ville. Un proyecto de 1908 la incluyó en otro curato y el cuadro de jurisdicciones la ubica bajo Laborde, parroquia creada en 1909.",
+    "nota": "Para buscar la defunción de Teodomira importa el año. Los libros de Bell Ville contienen los bautismos de Santa Eufemia en 1904 y 1906. En La Carlota, el asiento que sigue al de Elías y Jamila en 1912 muestra a dos novios con domicilio en Santa Eufemia. Conviene consultar también en Laborde por los años posteriores a 1909.",
+    "enlace": "https://sedici.unlp.edu.ar/handle/10915/60127",
+    "rotulo": "Clero secular y territorialización parroquial en la diócesis de Córdoba, 1875–1925",
+    "otros": [
+      [
+        "Santa Eufemia · página 13 de 1906",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-X389-8XN"
+      ],
+      [
+        "La Carlota · página 202, segundo matrimonio",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-VS7"
+      ]
+    ]
   }
 }

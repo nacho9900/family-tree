@@ -746,19 +746,32 @@
           "testimonioAR"
         ],
         [
+          "5 oct 1915",
+          "La confirmación de su probable hermano mayor",
+          "El libro de La Carlota registra a Francisco como hijo de Elías Zárate y Camila Jaime. La edad coincide con la de Francisco Luis, nacido en 1913.",
+          "fechaConf15",
+          "confZ",
+          "franZ",
+          "cosme15"
+        ],
+        [
           "31 mar 1916",
           "Bautismo en La Carlota",
-          "Elías Zárate y Camila Jaime, ambos argentinos, eran vecinos de La Carlota. La madrina fue Delfina Herrera.",
-          "sara16"
+          "La partida llama a Sara hija legítima de Elías Zárate y Camila Jaime, vecinos de La Carlota. La madrina se lee probablemente Delfina Ferreira.",
+          "sara16",
+          "cesarea15",
+          "confZ"
         ],
         [
           "La Carlota",
-          "Los cuatro abuelos probables",
-          "La boda de 1912 nombra a Pedro Zárate y Juana Pereira por Elías, y a Carmen S. Jaime y Teodomira Pereira por la novia. En 1914, Elías y Camila aparecen juntos en el bautismo de una hija de Pedro y Juana. El bautismo de Sara nombra a sus padres, sin enumerar a los abuelos.",
+          "Los padres de Elías y los de la novia de 1912",
+          "El registro de San Pedro, el enrolamiento y el matrimonio nombran a Pedro Zárate y Juana Pereira como padres de Elías. La novia, Jamila C. Jaime, era hija de Carmen S. Jaime y Teodomira Pereira. Su identificación con Camila es probable.",
           "zar12",
           "adelaZ",
           "sara16",
-          "confZ"
+          "confZ",
+          "zar90",
+          "milZ"
         ],
         [
           "4 abr 1938",
@@ -769,7 +782,7 @@
         [
           "Nov 1940",
           "Nacimiento de Norberto Arnaldo",
-          "La defunción de Norberto identifica a Sara Zarate y Juan Negro. Hay dos lecturas para el día del nacimiento, 12 y 17.",
+          "El acta de defunción de Norberto nombra a Juan Negro y Sara Zarate. Consigna el 17 de noviembre de 1940 como fecha de nacimiento. MyHeritage indica el 12.",
           "nor",
           "mh"
         ]
@@ -784,7 +797,8 @@
         "milZ01",
         "vicZ04",
         "ricJ06",
-        "histEuf"
+        "histEuf",
+        "curatosEuf"
       ],
       "identidad": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta."
     },
@@ -797,7 +811,7 @@
         [
           "Nov 1940",
           "Nacimiento en Córdoba",
-          "El edicto de 2025 respalda la lectura de Córdoba en el acta de defunción. El día parece ser 17 y MyHeritage indica 12. Se conserva el mes hasta consultar la partida.",
+          "La defunción de 2016 dice Córdoba, 17 de noviembre. El edicto de 2025 corrobora la provincia. MyHeritage consigna el 12. Se conserva el mes hasta consultar la partida de nacimiento.",
           "nor",
           "mh",
           "nor25"
@@ -1787,7 +1801,7 @@
       "nombre": "Elías Zárate",
       "rol": "Padre de Sara Luisa · Rama Zárate",
       "fecha": "1889 · San Alberto, Córdoba",
-      "nota": "En el bautismo de Sara figura con Camila Jaime. Probablemente es el novio de 1912, hijo de Pedro Zárate y Juana Pereira. Dos años después, Elías y Camila fueron padrinos de María Adela, hija de una pareja con esos mismos nombres.",
+      "nota": "Pedro Zárate y Juana Pereira figuran como padres de Elías en San Pedro, en su ficha de enrolamiento y en su matrimonio. El padrinazgo de María Adela en 1914 lo vincula con Camila en esa misma familia. El acta de confirmación de Francisco en 1915 y el bautismo de Sara en 1916 vuelven a nombrar a Elías y Camila.",
       "fuentes": [
         "sara16",
         "mhSara",
@@ -1809,7 +1823,7 @@
         [
           "1889–1890",
           "De San Alberto a La Carlota",
-          "El novio de febrero nació el 20 de julio de 1889. El 9 de marzo de 1890 le impusieron óleo y crisma en San Pedro. La ficha de enrolamiento lo sitúa después en La Carlota. La fecha de la ceremonia no es la de su bautismo previo.",
+          "El novio de febrero nació el 20 de julio de 1889. El 9 de marzo de 1890 le impusieron óleo y crisma en San Pedro. La ficha de enrolamiento lo sitúa después en La Carlota. La fecha de la ceremonia no es la de su bautismo previo. El encargado del bautismo anterior parece llamarse Biviano Pereira. La madrina fue Dolores Pereira.",
           "zar90",
           "milZ",
           "zar12"
@@ -1830,6 +1844,14 @@
           "zar12"
         ],
         [
+          "5 oct 1915",
+          "Confirmación de Francisco",
+          "El asiento 5227 nombra a Elías Zárate y Camila Jaime como padres de Francisco, de dos años. El bautismo de Francisco Luis da el nombre del padre como Domingo Elías.",
+          "fechaConf15",
+          "confZ",
+          "franZ"
+        ],
+        [
           "31 mar 1916",
           "Bautismo de Sara Luisa",
           "La partida identifica a Elías Zárate y Camila Jaime como padres y registra su domicilio familiar en La Carlota.",
@@ -1848,13 +1870,13 @@
           ]
         ]
       ],
-      "identidad": "El nacimiento y la boda se atribuyen por la identificación probable del padre de Sara con el novio de febrero de 1912."
+      "identidad": "La edad, los dos padres, el lugar de nacimiento y la oficina de enrolamiento permiten identificar al novio de 1912. El enlace con el padre de Sara se apoya además en el padrinazgo de 1914 y las partidas de los hijos."
     },
     "camila": {
       "nombre": "Camila Jaime",
       "rol": "Madre de Sara Luisa · Rama Zárate",
       "fecha": "Hacia 1890–1891 · Río Cuarto, Córdoba",
-      "nota": "La madre de Sara figura como Camila Jaime. En la boda de Elías, en 1912, el nombre parece Jamila C. Jaime. Los bautismos de 1913, 1914 y 1916 y las confirmaciones de la misma parroquia permiten proponer que era la misma mujer.",
+      "nota": "En 1912 la novia de Elías se lee «Jamila C. Jaime». En las partidas de 1913 a 1916 figura Camila Jaime junto a Elías. La identificación es muy probable. La inicial C. sigue sin desarrollar.",
       "fuentes": [
         "sara16",
         "mhSara",
@@ -1869,7 +1891,10 @@
         "pab93",
         "wen97",
         "del19",
-        "civilRC"
+        "civilRC",
+        "redJaime",
+        "censoCam95",
+        "censoTeo95"
       ],
       "hechos": [
         [
@@ -1886,6 +1911,14 @@
           "Elías Zárate y Camila Jaime apadrinaron a la hija de Pedro Zárate y Juana Pereira, los nombres de los padres del novio de 1912.",
           "adelaZ",
           "zar12"
+        ],
+        [
+          "5 oct 1915",
+          "Confirmación de Francisco",
+          "El asiento 5227 nombra a Elías Zárate y Camila Jaime como padres de Francisco, de dos años. El bautismo de Francisco Luis da el nombre del padre como Domingo Elías.",
+          "fechaConf15",
+          "confZ",
+          "franZ"
         ],
         [
           "31 mar 1916",
@@ -1912,7 +1945,7 @@
     },
     "pedroZ": {
       "nombre": "Pedro Zárate",
-      "rol": "Padre de Elías · Identificación probable",
+      "rol": "Padre de Elías · Rama Zárate",
       "fecha": "San Alberto · Río Cuarto · La Carlota",
       "nota": "Las partidas de Elías y de María Adela nombran a Pedro y Juana. Los bautismos de cinco hijos en Río Cuarto sitúan el origen de la pareja en La Rioja. Pedro Segundo y Cipriano se enrolaron luego en La Carlota, como Elías. La identificación con los novios de Ulapes sigue en estudio.",
       "fuentes": [
@@ -1958,7 +1991,7 @@
     },
     "juanaP": {
       "nombre": "Juana Pereira",
-      "rol": "Madre de Elías · Identificación probable",
+      "rol": "Madre de Elías · Rama Zárate",
       "fecha": "San Alberto · Río Cuarto · La Carlota",
       "nota": "Las partidas de Elías y de María Adela nombran a Pedro y Juana. Los bautismos de cinco hijos en Río Cuarto sitúan el origen de la pareja en La Rioja. Pedro Segundo y Cipriano se enrolaron luego en La Carlota, como Elías. La identificación con los novios de Ulapes sigue en estudio.",
       "fuentes": [
@@ -2028,7 +2061,9 @@
         "idxBell",
         "pj89",
         "pj94",
-        "civilRC"
+        "civilRC",
+        "censoCam95",
+        "censoTeo95"
       ],
       "variantes": [
         "Carmen /Jaime/"
@@ -2078,7 +2113,9 @@
         "idxBell",
         "pj89",
         "pj94",
-        "civilRC"
+        "civilRC",
+        "censoTeo95",
+        "curatosEuf"
       ],
       "variantes": [
         "Teodomira /Pereyra/"
@@ -2338,16 +2375,19 @@
     },
     "franciscoL": {
       "nombre": "Francisco Luis Zárate",
-      "rol": "Posible hermano de Sara Luisa",
+      "rol": "Hermano de Sara Luisa · Identificación muy probable",
       "fecha": "n. 1913",
-      "pista": true,
-      "nota": "Nació el 8 de octubre de 1913. El bautismo nombra a Domingo Elías Zárate y Camila Jaime. En el de Sara Luisa, el padre figura como Elías Zárate. El nombre de la madre, los apellidos, la localidad y las fechas son compatibles. Falta comprobar que se trate del mismo padre.",
+      "nota": "El bautismo de Francisco Luis nombra a Domingo Elías Zárate y Camila Jaime. El 5 de octubre de 1915 se confirmó un Francisco, hijo de Elías Zárate y Camila Jaime, en la misma parroquia. Se anotaron dos años cuando faltaban tres días para el cumpleaños. El otro Francisco Zárate del índice, Francisco Cosme, tenía padres distintos.",
       "fuentes": [
-        "franZ"
+        "franZ",
+        "fechaConf15",
+        "confZ",
+        "sara16"
       ],
       "investigacion": [
-        "sara16",
-        "confZ"
+        "idxZ",
+        "cosme15",
+        "cesarea15"
       ],
       "eventos": [
         [
@@ -2365,8 +2405,40 @@
           [
             "franZ"
           ]
+        ],
+        [
+          "CONF",
+          "5 OCT 1915",
+          "Nuestra Señora de la Merced, La Carlota, Córdoba, Argentina",
+          [
+            "fechaConf15",
+            "confZ"
+          ]
         ]
-      ]
+      ],
+      "hechos": [
+        [
+          "8 oct 1913",
+          "Nacimiento de Francisco Luis",
+          "La fecha consta en su bautismo. No se indica localidad de nacimiento.",
+          "franZ"
+        ],
+        [
+          "22 nov 1913",
+          "Bautismo en La Carlota",
+          "Sus padres vivían en La Carlota. Sus padrinos fueron Cándido Machuca y Margarita Arvallo.",
+          "franZ"
+        ],
+        [
+          "5 oct 1915",
+          "Confirmación en La Carlota",
+          "Asiento 5227. José Labayen apadrinó a Francisco y a Ricardo Jaime. La identificación con Francisco Luis es muy probable.",
+          "fechaConf15",
+          "confZ",
+          "cosme15"
+        ]
+      ],
+      "identidad": "El nacimiento y el bautismo se leen en la página 215 del libro 9. La identificación con el confirmado de 1915 y hermano de Sara es muy probable."
     },
     "gotardo": {
       "nombre": "Gotardo Secundino Rodríguez",
@@ -11418,10 +11490,9 @@
       "fecha": "n. 1914",
       "fuentes": [
         "adelaZ",
-        "confZ",
         "zar12"
       ],
-      "nota": "Sus padrinos fueron Elías Zárate y Camila Jaime. En el libro de confirmaciones aparece junto a los hijos de las dos parejas de 1912. Su lugar de nacimiento no figura en el bautismo.",
+      "nota": "Elías Zárate y Camila Jaime fueron sus padrinos. Sus padres figuran como Pedro Zárate y Juana Pereira. El 5 de octubre de 1915 habría tenido dieciséis meses. La confirmación 5225 dice tres meses y Juana Ferreira, por lo que queda sin atribuir.",
       "eventos": [
         [
           "BIRT",
@@ -11439,6 +11510,10 @@
             "adelaZ"
           ]
         ]
+      ],
+      "investigacion": [
+        "fechaConf15",
+        "confZ"
       ]
     },
     "javierJ": {
@@ -11770,23 +11845,65 @@
     "margM": {
       "nombre": "Margarita Jaime",
       "rol": "En estudio · Familia de la boda de mayo",
-      "fecha": "Confirmación · La Carlota",
+      "fecha": "Confirmación · 1915",
       "estudio": "mayo12",
-      "nota": "El asiento 5216 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. La hoja carece de fecha visible.",
+      "nota": "El asiento 5216 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. El encabezado de la página 111 fecha la ceremonia el 5 de octubre de 1915.",
       "fuentes": [
         "confZ",
-        "mj12"
+        "mj12",
+        "fechaConf15"
+      ],
+      "eventos": [
+        [
+          "CONF",
+          "5 OCT 1915",
+          "Nuestra Señora de la Merced, La Carlota, Córdoba, Argentina",
+          [
+            "fechaConf15",
+            "confZ"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "5 oct 1915",
+          "Confirmación en La Carlota",
+          "Asiento 5216. Su madrina fue Alberta Cabral.",
+          "fechaConf15",
+          "confZ"
+        ]
       ]
     },
     "ricM": {
       "nombre": "Ricardo Jaime",
       "rol": "En estudio · Familia de la boda de mayo",
-      "fecha": "Confirmación · La Carlota",
+      "fecha": "Confirmación · 1915",
       "estudio": "mayo12",
-      "nota": "El asiento 5226 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. La hoja carece de fecha visible.",
+      "nota": "El asiento 5226 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. El encabezado de la página 111 fecha la ceremonia el 5 de octubre de 1915.",
       "fuentes": [
         "confZ",
-        "mj12"
+        "mj12",
+        "fechaConf15"
+      ],
+      "eventos": [
+        [
+          "CONF",
+          "5 OCT 1915",
+          "Nuestra Señora de la Merced, La Carlota, Córdoba, Argentina",
+          [
+            "fechaConf15",
+            "confZ"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "5 oct 1915",
+          "Confirmación en La Carlota",
+          "Asiento 5226. José Labayen fue su padrino y también el de Francisco Zárate.",
+          "fechaConf15",
+          "confZ"
+        ]
       ]
     }
   },
@@ -12109,7 +12226,8 @@
         "camila"
       ],
       "hijos": [
-        "sara"
+        "sara",
+        "franciscoL"
       ],
       "fuentes": [
         "sara16",
@@ -12117,12 +12235,11 @@
         "zar12",
         "adelaZ",
         "confZ",
-        "franZ"
+        "franZ",
+        "fechaConf15",
+        "cosme15"
       ],
-      "pistas": [
-        "franciscoL"
-      ],
-      "nota": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta. La atribución de la boda de febrero de 1912 a los padres de Sara es probable. La novia figura como Jamila C. Jaime.",
+      "nota": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta. La atribución de la boda de febrero de 1912 a los padres de Sara es probable. La novia figura como Jamila C. Jaime. Francisco Luis es muy probablemente hermano de Sara. El padre aparece como Domingo Elías en su bautismo y como Elías en la confirmación 5227. La edad concuerda con un redondeo de tres días.",
       "eventos": [
         [
           "MARR",
@@ -12160,9 +12277,12 @@
         "adelaZ",
         "milZ99",
         "milZ01",
-        "vicZ04"
+        "vicZ04",
+        "fechaConf15",
+        "confZ",
+        "sara16"
       ],
-      "nota": "La filiación de los novios de febrero de 1912 consta en su matrimonio. El vínculo con Sara depende de la identificación probable de los novios con sus padres.",
+      "nota": "La filiación de Elías consta en la partida de San Pedro, la ficha militar y la boda. La identificación del novio con el padre de Sara se sustenta en el padrinazgo de 1914 y las partidas de 1915 y 1916. El origen en Ulapes queda en estudio.",
       "pistas": [
         "hortZ"
       ]
@@ -12192,7 +12312,7 @@
         "delJ99",
         "ricJ06"
       ],
-      "nota": "La filiación de los novios de febrero de 1912 consta en su matrimonio. El vínculo con Sara depende de la identificación probable de los novios con sus padres."
+      "nota": "La boda de febrero de 1912 nombra a Carmen S. Jaime y Teodomira Pereira como padres de Jamila C. Jaime. Es muy probable que fuera Camila, madre de Sara, aunque falta otra partida que vincule los nombres."
     },
     {
       "lateral": true,
@@ -12289,7 +12409,8 @@
       ],
       "fuentes": [
         "mj12",
-        "confZ"
+        "confZ",
+        "fechaConf15"
       ],
       "eventos": [
         [

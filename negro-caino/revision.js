@@ -50,10 +50,11 @@ function trailButton(id){
    '<button class="link trailLink" data-notebook="press">Diarios, boletines y revistas</button>'+shortcut+'<button class="link trailLink" data-notebook="links">Revisar las filiaciones del árbol</button>';
  }
  const n=path.filter(pendingLink).length;
+ const status=n?n+' por verificar':path.some(link=>link.parent==='sara')?'Falta vincular el bautismo de Sara con su vida adulta':'sin vínculos pendientes';
  const last=path[path.length-1];
  return '<div class="linkStatus">'+linkGrades(last)+'<small>Vínculo con '+esc(P[last.child].nombre)+'</small></div>'+
   '<button class="trailLink" data-trail="'+id+'">Ver parentesco con Ignacio'+arrow+
-  '<small>'+path.length+' '+(path.length===1?'vínculo':'vínculos')+' · '+(n?n+' por verificar':'sin vínculos pendientes')+'</small></button>';
+  '<small>'+path.length+' '+(path.length===1?'vínculo':'vínculos')+' · '+status+'</small></button>';
 }
 const personRef=id=>'<button class="link" data-person="'+id+'">'+esc(P[id].nombre)+'</button>';
 function proofLine(link){
