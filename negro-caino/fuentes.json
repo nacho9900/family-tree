@@ -1376,7 +1376,7 @@
     "titulo": "Los Caino de La Paz y Federal",
     "lugar": "MyHeritage · Negro Caino · Entre Ríos",
     "texto": "Ignacio aparece como hijo de Horacio y Corina Barrios. El árbol sitúa su bautismo el 26 de octubre de 1911 en Santa Rosa de Lima, antes del nacimiento que le atribuye el 11 de noviembre. Horacio figura nacido en La Paz el 6 de agosto de 1883, casado en Concordia en 1908 y fallecido en Federal el 15 de febrero de 1963.",
-    "nota": "La ficha atribuye la paternidad a Victoriano Magliocchini. El bautismo de Horacio solo nombra a la madre. El matrimonio se asentó en el libro de Concordia y tuvo lugar en Villa Federal. El bautismo de Ignacio figura el 26 de octubre de 1911, antes del nacimiento que se le atribuye el 11 de noviembre de ese año.",
+    "nota": "La ficha atribuye la paternidad a Victoriano Magliocchini. El bautismo de Horacio solo nombra a la madre. El matrimonio se asentó en el libro de Concordia y tuvo lugar en Villa Federal. El original del bautismo de Ignacio corrige el año de nacimiento del árbol. Nació en 1910.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -1451,7 +1451,7 @@
     "titulo": "Horacio u Oracio y su familia",
     "lugar": "Árbol de FamilySearch · 276F-PDL y G7Y1-2LN",
     "texto": "La ficha de Horacio da como padres a Octavio Magliocchini y Angiola Veneranda Caino. Coinciden la esposa Corina Barrios, las fechas de nacimiento y muerte y los siete hijos. El perfil de su hijo Ignacio dice 1910 y bautismo en 1911.",
-    "nota": "El nombre de Octavio procede del árbol. El bautismo, el matrimonio y la defunción de Horacio solo nombran a Angela. La partida de Ignacio permitiría fijar la fecha de su nacimiento.",
+    "nota": "El árbol atribuye la paternidad de Horacio a Octavio. El bautismo, la boda y la defunción de Horacio solo nombran a Angela. La partida de Ignacio confirma 1910 para su nacimiento.",
     "enlace": "https://www.familysearch.org/ark:/61903/4:1:276F-PDL",
     "rotulo": "Ficha de Horacio",
     "otros": [
@@ -1826,7 +1826,7 @@
     "titulo": "Los Caino de Lauria en dos árboles publicados",
     "lugar": "Geneanet · Liliana del Carmen Erben y Hilton Barbosa",
     "texto": "La ficha de Giacomo Santiago Caino en el árbol de Erben coincide con el matrimonio del 9 de febrero de 1850, sus padres y su esposa. Atribuye a Giacomo el nacimiento en Lauria el 3 de febrero de 1825 y la muerte en La Paz, Entre Ríos, el 25 de enero de 1900. Ambos árboles ofrecen nombres y fechas para rastrear a los hijos de Feliceantonio Caino y Angiola Castelluccio.",
-    "nota": "Datos de árboles de usuarios consultados en los resultados públicos. Pueden compartir información entre sí. Las fechas precisas se conservan como pistas hasta cotejar los libros. Hay contradicciones en las fichas de Pasquale y Filippo. La fecha del 3 de febrero de 1825 que da Erben queda desplazada por el acta 146. El 12 de mayo que propone Barbosa sí coincide con el registro. La defunción propuesta para Giacomo se localizó en las imágenes 341 y 342 del libro de La Paz.",
+    "nota": "Datos de árboles de usuarios consultados en los resultados públicos. Pueden compartir información entre sí. Las fechas precisas se conservan como pistas hasta cotejar los libros. Hay contradicciones en las fichas de Pasquale y Filippo. La fecha del 3 de febrero de 1825 que da Erben queda desplazada por el acta 146. El 12 de mayo que propone Barbosa sí coincide con el registro. La defunción propuesta para Giacomo se localizó en las imágenes 341 y 342 del libro de La Paz. Para Pasquale se hallaron dos nacimientos distintos y una defunción infantil. Ver las fichas de 1862, 1864 y 1866.",
     "enlace": "https://it.geneanet.org/fonds/individus/?go=1&nom=CAINO&place__0__=Lauria&size=50",
     "rotulo": "Comparar las fichas de Lauria",
     "otros": [
@@ -2143,5 +2143,130 @@
       ]
     ],
     "lectura_original": true
+  },
+  "bautIgn11": {
+    "titulo": "Ignacio Caino · Bautismo",
+    "lugar": "Santa Rosa de Lima, Federal · 26 oct 1911 · Bautismos 1903–1912 · Imagen 415 de 503, abajo",
+    "texto": "El párroco escribió que Ignacio nació el 11 de noviembre de 1910. Figura como hijo de Oracio Caino, de 28 años, natural de La Paz, y Corina Barrios, de 26 años, natural de Villa Federal.",
+    "nota": "En el cuerpo se lee «novecientos diez» para el nacimiento y «novecientos once» para el bautismo. La edad de 52 años del Ignacio que declaró la muerte de Horacio en febrero de 1963 es compatible con 1910. El lugar exacto del nacimiento procede del árbol familiar.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BC-JQTJ-S",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QLW7-TRCT"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matSanto79": {
+    "titulo": "Santos Caino y Juana Quiroz · Matrimonio",
+    "lugar": "San Roque, Corrientes · 9 ago 1879 · Imagen 185 de 356",
+    "texto": "Al pie de la página izquierda, bajo Agosto, Santos Caino figura con 22 años, hijo de Santiago y Catalina Stoppelli. Juana Quiroz tenía 18 años. En la hoja derecha se nombra a la madre de Juana, Gertrudis Quiroz.",
+    "nota": "La edad y la pareja de padres coinciden con Santo, nacido en Lauria en 1857. Un Santo Caino apadrinó a Horacio en La Paz en 1886. El bautismo no expresa que fuera tío.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HNSV-HB",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:62KV-PQ2N"
+      ],
+      [
+        "Ubicación aproximada de San Roque · Mapcarta",
+        "https://mapcarta.com/es/19202662"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matPasc95": {
+    "titulo": "Pascual Caino y Luisa Milesi · Matrimonio",
+    "lugar": "San Francisco Javier, San Javier, Santa Fe · 22 jun 1895 · Imagen 29 de 54, izquierda abajo",
+    "texto": "Pascual, italiano de 30 años, era hijo de Santiago Caino y Catalina Stoppello. Luisa Milesi, italiana de 17 años, y Pascual eran vecinos de la parroquia.",
+    "nota": "La edad del esposo sugiere un nacimiento hacia 1865. La pareja de padres y la fecha aproximada apuntan al segundo Pasquale de Lauria. Hace falta una fecha o lugar más preciso para cerrar esta identificación. La grafía del nombre del padre de Luisa requiere cotejo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YS5S-H7Q",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QP7Q-YYLV"
+      ],
+      [
+        "Ubicación aproximada de San Javier · Mapcarta",
+        "https://mapcarta.com/es/19203628"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "domC53": {
+    "titulo": "Domenica Caino · Nacimiento",
+    "lugar": "Lauria · 29 ago 1853 · N.º 234",
+    "texto": "El índice identifica a Giacomo Caino y Caterina Stoppello como padres de Domenica.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQ2V-9LP3",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Otra Domenica de 1830 pertenece a la generación de Giacomo."
+  },
+  "felC55": {
+    "titulo": "Felice Antonio · Nacimiento",
+    "lugar": "Lauria · 1 feb 1855 · N.º 24",
+    "texto": "El niño y Giacomo aparecen con el apellido Casino en el índice. La madre es Caterina Stoppello.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQZP-M783",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. La combinación de los dos padres y la localidad permite proponer Caino. Verificar la grafía en la partida."
+  },
+  "santoC57": {
+    "titulo": "Santo Caino · Nacimiento",
+    "lugar": "Lauria · 2 feb 1857 · N.º 43",
+    "texto": "Santo figura como hijo de Giacomo Caino y Caterina Stoppallo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQ2V-QW62",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Comparar con la boda de Santos en San Roque. Stoppallo es la lectura del índice."
+  },
+  "fraC59": {
+    "titulo": "Maria Francesca Caino · Nacimiento",
+    "lugar": "Lauria · 18 oct 1859 · N.º 342",
+    "texto": "Giacomo Caino y Caterina Stoppello figuran como padres de Maria Francesca.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQZP-M6R3",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. La partida de defunción de 1867 aporta otra grafía del apellido."
+  },
+  "fraC67": {
+    "titulo": "Maria Francesca · Defunción",
+    "lugar": "Serie de Lagonegro · 19 sep 1867 · N.º 142",
+    "texto": "El índice registra a Maria Francesca Casino, de ocho años, natural de Lauria, hija de Giacomo Casino y Caterina Stoppello.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XWT9-X2RL",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Atribución probable. Se deja el lugar exacto de la muerte pendiente de comprobar en el original."
+  },
+  "pasC62": {
+    "titulo": "Pasquale Caino · Nacimiento de 1862",
+    "lugar": "Lauria · 17 jul 1862 · N.º 185",
+    "texto": "Hijo de Giacomo Caino y Caterina Stoppelo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQ2J-Y15S",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Distinguirlo del hermano nacido en 1866."
+  },
+  "pasC64": {
+    "titulo": "Pasquale Caino · Defunción infantil",
+    "lugar": "Lauria · 11 ago 1864 · N.º 200",
+    "texto": "Murió con dos años. El índice nombra a Giacomo Caino y Caterina Stoppello.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XQZP-QWM5",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. La edad concuerda con el nacimiento de julio de 1862."
+  },
+  "pasC66": {
+    "titulo": "Pasquale Caino · Segundo nacimiento",
+    "lugar": "Lauria Inferiore · 16 may 1866 · N.º 180",
+    "texto": "El mismo matrimonio, Giacomo Caino y Caterina Stoppello, aparece de nuevo con un hijo llamado Pasquale.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XWRB-3RP3",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Es un candidato para el Pascual de Santa Fe. Al casarse habría tenido 29 años, uno menos que en el registro de San Javier."
+  },
+  "domC73": {
+    "titulo": "Domenica y Domenico Rinaldi · Proclamas",
+    "lugar": "Serie de Lagonegro · 26 sep 1873 · N.º 310",
+    "texto": "Domenica Caico, de 20 años y natural de Lauria, figura junto a Domenico Rinaldi, zapatero. Los padres de la joven son Giacomo Caico y Caterina Stoppello.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XWT9-BNY5",
+    "rotulo": "Ver el índice en FamilySearch",
+    "nota": "Índice consultado. Por edad, localidad y filiación podría ser Domenica Caino. Las proclamas no demuestran la celebración de la boda."
   }
 }

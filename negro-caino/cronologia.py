@@ -53,8 +53,6 @@ _BAUTISMOS = {
         'El árbol sitúa el bautismo en Nogoyá el 16 dic 1883 y el nacimiento en 1884. Revisar el libro de Nuestra Señora del Carmen.'),
     'carolinaG': (('7 de enero', '24 de diciembre', '1900'), 'mhGal',
         'El bautismo figura el 7 ene 1900 y el nacimiento el 24 dic del mismo año. Cotejar ambos asientos en Nogoyá.'),
-    'ignC': (('26 de octubre', '11 de noviembre', '1911'), 'mhHC fsHC',
-        'El bautismo del 26 oct 1911 precede en 16 días al nacimiento del 11 nov que indica MyHeritage. FamilySearch propone 1910.'),
     'mauricioG': (('10 de mayo', '19 de septiembre', '1870'), 'mhGal mhHijosG',
         'La cristianización del 10 may 1870 precede al nacimiento del 19 sep. El bautismo del 5 oct sí concuerda con ese nacimiento.'),
 }

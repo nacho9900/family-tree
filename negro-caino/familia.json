@@ -4327,36 +4327,45 @@
     "ignC": {
       "nombre": "Ignacio Caino",
       "rol": "Bisabuelo materno de Ignacio",
-      "fecha": "1910 o 1911",
+      "fecha": "n. 1910",
       "fuentes": [
+        "bautIgn11",
+        "defHC63",
         "mhHC",
         "fsHC",
         "mhC",
-        "testimonioDirecto",
-        "defHC63"
+        "testimonioDirecto"
       ],
-      "nota": "MyHeritage sitúa su nacimiento en Federal el 11 de noviembre de 1911. La ficha vinculada de FamilySearch dice 1910. El bautismo que figura el 26 de octubre de 1911 es anterior a la primera fecha. Conservar ambas lecturas hasta ver la partida. En la defunción de Horacio de febrero de 1963 el declarante Ignacio Caino tenía 52 años. Si era su hijo, esa edad concuerda con noviembre de 1910.",
+      "nota": "La partida de bautismo sitúa el nacimiento el 11 de noviembre de 1910. Sus padres eran Horacio, escrito Oracio, y Corina Barrios. El año 1911 corresponde al bautismo. En 1963 declaró la muerte de Horacio un Ignacio Caino de 52 años.",
       "investigacion": [
         "pasajeC"
       ],
       "eventos": [
         [
           "BIRT",
-          "BET 1910 AND 1911",
+          "11 NOV 1910",
           "Federal, Entre Ríos, Argentina",
           [
-            "mhHC",
-            "fsHC"
+            "bautIgn11",
+            "mhHC"
+          ]
+        ],
+        [
+          "BAPM",
+          "26 OCT 1911",
+          "Santa Rosa de Lima, Federal, Entre Ríos, Argentina",
+          [
+            "bautIgn11"
           ]
         ]
       ],
       "hechos": [
         [
           "26 oct 1911",
-          "Santa Rosa de Lima, Federal",
-          "Bautismo según MyHeritage. «Cristianización» repite el mismo día. Hay que comparar el margen y el texto del asiento con el registro civil.",
-          "mhHC",
-          "fsHC"
+          "Santa Rosa de Lima de Federal",
+          "El asiento inferior de la imagen 415 da por separado el día del nacimiento y el del bautismo. Los lugares de origen de los padres coinciden con la boda de 1908.",
+          "bautIgn11",
+          "matHC08"
         ]
       ]
     },
@@ -4452,7 +4461,8 @@
         "bautHnos86",
         "mhHC",
         "fsHC",
-        "indHC"
+        "indHC",
+        "bautIgn11"
       ],
       "nota": "Hijo de Angela Caino. El bautismo, la boda y la defunción coinciden en la madre. Ninguna de las tres partidas identifica al padre. Casado con Corina Barrios, vivió en Paraná y Federal.",
       "variantes": [
@@ -4529,7 +4539,8 @@
         "mhBar",
         "indHC",
         "matHC08",
-        "defHC63"
+        "defHC63",
+        "bautIgn11"
       ],
       "nota": "Su boda la identifica como natural de Villa Federal, hija de Ignacio Barrios y Jerónima Luna. El día y año de nacimiento proceden del árbol familiar, que sitúa el nacimiento en Concordia. Con esa fecha tendría 22 años en la boda, donde se declararon 23. En 1963 figura como esposa de Horacio.",
       "eventos": [
@@ -4773,6 +4784,19 @@
           "Giacomo Caino y Caterina Stoppello inscribieron a su hija. El nombre continúa en la página siguiente. Fue bautizada en San Giacomo ese mismo día.",
           "ang1850",
           "mat1850"
+        ],
+        [
+          "1853–1866",
+          "Hermanos en Lauria",
+          "Después de Angiola aparecen Domenica, Felice Antonio, Santo, Maria Francesca y dos niños llamados Pasquale. Las grafías Casino y Caico aparecen en algunos índices. Las bodas de Santos y Pascual también nombran a los padres en Argentina.",
+          "domC53",
+          "felC55",
+          "santoC57",
+          "fraC59",
+          "pasC62",
+          "pasC66",
+          "matSanto79",
+          "matPasc95"
         ],
         [
           "11 abr 1886",
@@ -5223,7 +5247,16 @@
         "bautHnos86",
         "defGiac00",
         "defCate06",
-        "defAngela31"
+        "defAngela31",
+        "matSanto79",
+        "matPasc95",
+        "domC53",
+        "felC55",
+        "santoC57",
+        "fraC59",
+        "pasC62",
+        "pasC64",
+        "pasC66"
       ],
       "nota": "Hijo de Feliceantonio Caino y Angiola Castelluccio según las actas italianas. Con el nombre Santiago y su esposa Catalina aparece en La Paz en 1886. La defunción lo identifica como jornalero italiano, de unos 75 años, casado con Catalina. El apellido que se dio allí para su madre discrepa con las partidas de Lauria.",
       "eventos": [
@@ -5271,10 +5304,13 @@
           "procCate50"
         ],
         [
-          "1862–1864",
-          "El problema de los dos Pascuales",
-          "Una ficha da a Pasquale Caino por fallecido el 11 de agosto de 1864. Otra atribuye al zapatero Pascual Caino idénticos padres y nacimiento, el 17 de julio de 1862 en Lauria. Para distinguirlos hay que cotejar la defunción con la boda de Pascual y Luisa Rosa Milesi del 22 de junio de 1895 en San Javier, Santa Fe.",
-          "itGeneC"
+          "1862–1866",
+          "Dos hijos llamados Pasquale",
+          "Los índices de Lauria registran el nacimiento de Pasquale en 1862 y su muerte a los dos años. En 1866 aparece otro nacimiento del mismo nombre y padres. El segundo podría ser el Pascual que se casó con Luisa Milesi en 1895.",
+          "pasC62",
+          "pasC64",
+          "pasC66",
+          "matPasc95"
         ],
         [
           "11 abr 1886",
@@ -5306,7 +5342,16 @@
         "bautHnos86",
         "defGiac00",
         "defCate06",
-        "defAngela31"
+        "defAngela31",
+        "matSanto79",
+        "matPasc95",
+        "domC53",
+        "felC55",
+        "santoC57",
+        "fraC59",
+        "pasC62",
+        "pasC64",
+        "pasC66"
       ],
       "nota": "El expediente matrimonial conserva una copia del acta 130 de Lauria y nombra al abuelo Pasquale. En La Paz aparece como Catalina. Murió en Paraná, viuda de Santiago Caino. El apellido de su madre se lee de dos formas en los documentos.",
       "hechos": [
@@ -5325,10 +5370,13 @@
           "mat1850"
         ],
         [
-          "1862–1864",
-          "El problema de los dos Pascuales",
-          "Una ficha da a Pasquale Caino por fallecido el 11 de agosto de 1864. Otra atribuye al zapatero Pascual Caino idénticos padres y nacimiento, el 17 de julio de 1862 en Lauria. Para distinguirlos hay que cotejar la defunción con la boda de Pascual y Luisa Rosa Milesi del 22 de junio de 1895 en San Javier, Santa Fe.",
-          "itGeneC"
+          "1862–1866",
+          "Dos hijos llamados Pasquale",
+          "Los índices de Lauria registran el nacimiento de Pasquale en 1862 y su muerte a los dos años. En 1866 aparece otro nacimiento del mismo nombre y padres. El segundo podría ser el Pascual que se casó con Luisa Milesi en 1895.",
+          "pasC62",
+          "pasC64",
+          "pasC66",
+          "matPasc95"
         ],
         [
           "11 abr 1886",
@@ -7044,24 +7092,68 @@
     },
     "itSantoC": {
       "nombre": "Santo Caino",
-      "rol": "Posible hermano de Angiola Veneranda",
+      "rol": "Hermano de Angiola",
       "fecha": "n. 1857",
-      "nota": "Erben propone el 2 de febrero de 1857 en Lauria. La pista argentina es la boda con Juana Quiroz del 9 de agosto de 1879 en San Roque, Corrientes. Si la partida identifica a ambos padres se podrá cotejar con el nacimiento italiano. En La Paz, un Santo Caino apadrinó a Horacio en 1886. La partida no precisa su parentesco.",
+      "nota": "En San Roque se casó como Santos Caino con Juana Quiroz. Declaró 22 años y los mismos padres que en el índice italiano. Es posible que apadrinara a Horacio en 1886.",
       "fuentes": [
-        "itGeneC",
-        "bapHC"
+        "santoC57",
+        "matSanto79",
+        "bapHC",
+        "itGeneC"
       ],
-      "pista": true
+      "eventos": [
+        [
+          "BIRT",
+          "2 FEB 1857",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "santoC57"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Santos /Caino/"
+      ],
+      "hechos": [
+        [
+          "9 ago 1879",
+          "Boda en San Roque",
+          "La boda de Santos identifica a Santiago y Catalina y sitúa a su hijo en Corrientes.",
+          "matSanto79"
+        ]
+      ]
     },
     "itFrancescaC": {
       "nombre": "Maria Francesca Caino",
-      "rol": "Posible hermana de Angiola Veneranda",
-      "fecha": "n. 1859",
-      "nota": "Erben propone el 18 de octubre de 1859 en Lauria como fecha de nacimiento y menciona los mismos padres que en la partida de Angiola. Pendiente del registro italiano.",
+      "rol": "Hermana de Angiola según el índice",
+      "fecha": "1859 – prob. 1867",
+      "nota": "El nacimiento identifica a ambos padres. La niña de ocho años fallecida en 1867 aparece como Casino. Coinciden el origen y los padres, aunque hay que cotejar la grafía.",
       "fuentes": [
+        "fraC59",
+        "fraC67",
         "itGeneC"
       ],
-      "pista": true
+      "eventos": [
+        [
+          "BIRT",
+          "18 OCT 1859",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "fraC59"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Maria Francesca /Casino/"
+      ],
+      "hechos": [
+        [
+          "19 sep 1867",
+          "Posible defunción",
+          "El índice de la serie de Lagonegro nombra a los dos padres. Falta revisar el libro.",
+          "fraC67"
+        ]
+      ]
     },
     "suFranz": {
       "nombre": "Franz Mangisch",
@@ -8256,6 +8348,178 @@
       "fuentes": [
         "procCate50"
       ]
+    },
+    "itDom53": {
+      "nombre": "Domenica Caino",
+      "rol": "Hermana de Angiola según el índice",
+      "fecha": "n. 1853",
+      "nota": "El nacimiento la vincula con Giacomo y Caterina. Una joven de 20 años con los mismos padres aparece en las proclamas de 1873.",
+      "fuentes": [
+        "domC53",
+        "domC73"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "29 AUG 1853",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "domC53"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Domenica /Caico/"
+      ],
+      "hechos": [
+        [
+          "26 sep 1873",
+          "Proclamas con Domenico Rinaldi",
+          "Figura como Domenica Caico. Pendiente de verificar el matrimonio.",
+          "domC73"
+        ]
+      ]
+    },
+    "itFel55": {
+      "nombre": "Felice Antonio Caino",
+      "rol": "Probable hermano de Angiola",
+      "fecha": "n. 1855",
+      "nota": "El índice dice Casino para el hijo y el padre. La localidad y los nombres de ambos padres apuntan a esta familia. Se conserva la variante hasta ver el asiento.",
+      "fuentes": [
+        "felC55"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "1 FEB 1855",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "felC55"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Felice Antonio /Casino/"
+      ],
+      "grafia_dudosa": true
+    },
+    "itPas62": {
+      "nombre": "Pasquale Caino",
+      "rol": "Hermano de Angiola según los índices",
+      "fecha": "1862 – 1864",
+      "nota": "Nacido en julio de 1862 y fallecido a los dos años. En 1866 se registró a un hermano con el mismo nombre.",
+      "fuentes": [
+        "pasC62",
+        "pasC64",
+        "pasC66"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "17 JUL 1862",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "pasC62"
+          ]
+        ],
+        [
+          "DEAT",
+          "11 AUG 1864",
+          "Lauria, Potenza, Basilicata, Italia",
+          [
+            "pasC64"
+          ]
+        ]
+      ]
+    },
+    "itPascSF": {
+      "nombre": "Pascual Caino",
+      "rol": "Hermano de Angiola · San Javier",
+      "fecha": "n. c. 1865",
+      "nota": "El matrimonio de Santa Fe identifica a sus padres como Santiago Caino y Catalina Stoppello. Se conserva la edad del novio. Es probable que sea el segundo Pasquale de Lauria, nacido en 1866.",
+      "fuentes": [
+        "matPasc95",
+        "pasC66",
+        "pasC64",
+        "itGeneC"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1865",
+          "Italia",
+          [
+            "matPasc95"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Pasquale /Caino/"
+      ],
+      "hechos": [
+        [
+          "16 may 1866",
+          "Posible nacimiento en Lauria Inferiore",
+          "El acta 180 indexada tiene los mismos padres. El niño nacido en 1862 murió en 1864. El segundo Pasquale tendría 29 años al casarse, frente a los 30 declarados.",
+          "pasC66",
+          "pasC64",
+          "matPasc95"
+        ],
+        [
+          "22 jun 1895",
+          "Boda con Luisa Milesi",
+          "Ambos eran italianos y vecinos de la parroquia de San Francisco Javier.",
+          "matPasc95"
+        ]
+      ]
+    },
+    "juanaQuiroz": {
+      "nombre": "Juana Quiroz",
+      "rol": "Esposa de Santos Caino",
+      "fecha": "n. c. 1861",
+      "nota": "Tenía 18 años al casarse en San Roque. Su madre figura en el comienzo de la página derecha.",
+      "fuentes": [
+        "matSanto79"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1861",
+          "",
+          [
+            "matSanto79"
+          ]
+        ]
+      ]
+    },
+    "gerQuiroz": {
+      "nombre": "Gertrudis Quiroz",
+      "rol": "Madre de Juana Quiroz",
+      "fecha": "Mencionada en 1879",
+      "nota": "Figura como madre de Juana en el matrimonio parroquial.",
+      "fuentes": [
+        "matSanto79"
+      ],
+      "eventos": []
+    },
+    "luisaMilesi": {
+      "nombre": "Luisa Milesi",
+      "rol": "Esposa de Pascual Caino",
+      "fecha": "n. c. 1878",
+      "nota": "Italiana, de 17 años al casarse en San Javier. Conviene cotejar la grafía del nombre del padre en su bautismo.",
+      "fuentes": [
+        "matPasc95"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1878",
+          "Italia",
+          [
+            "matPasc95"
+          ]
+        ]
+      ]
     }
   },
   "familias": [
@@ -9328,7 +9592,8 @@
         "fsHC",
         "indHC",
         "matHC08",
-        "defHC63"
+        "defHC63",
+        "bautIgn11"
       ],
       "eventos": [
         [
@@ -9485,7 +9750,13 @@
         "cateSt"
       ],
       "hijos": [
-        "angelaC"
+        "angelaC",
+        "itDom53",
+        "itFel55",
+        "itSantoC",
+        "itFrancescaC",
+        "itPas62",
+        "itPascSF"
       ],
       "fuentes": [
         "ang1850",
@@ -9495,7 +9766,16 @@
         "defAngela31",
         "bautHnos86",
         "defGiac00",
-        "defCate06"
+        "defCate06",
+        "domC53",
+        "felC55",
+        "santoC57",
+        "fraC59",
+        "pasC62",
+        "pasC64",
+        "pasC66",
+        "matSanto79",
+        "matPasc95"
       ],
       "eventos": [
         [
@@ -9508,10 +9788,7 @@
           ]
         ]
       ],
-      "pistas": [
-        "itSantoC",
-        "itFrancescaC"
-      ]
+      "nota": "El nacimiento de Angiola se leyó en el original italiano. Para los hermanos se distingue entre índices de nacimientos y bodas argentinas. La identificación de Felice Antonio es probable."
     },
     {
       "progenitores": [
@@ -9868,6 +10145,67 @@
       "fuentes": [
         "procCate50"
       ]
+    },
+    {
+      "progenitores": [
+        "itSantoC",
+        "juanaQuiroz"
+      ],
+      "hijos": [],
+      "lateral": true,
+      "fuentes": [
+        "matSanto79"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "9 AUG 1879",
+          "San Roque, Corrientes, Argentina",
+          [
+            "matSanto79"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "itPascSF",
+        "luisaMilesi"
+      ],
+      "hijos": [],
+      "lateral": true,
+      "fuentes": [
+        "matPasc95"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "22 JUN 1895",
+          "San Javier, Santa Fe, Argentina",
+          [
+            "matPasc95"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "gerQuiroz"
+      ],
+      "hijos": [
+        "juanaQuiroz"
+      ],
+      "lateral": true,
+      "fuentes": [
+        "matSanto79"
+      ],
+      "madre_unica": true
     }
   ],
   "equivalenciasEnEstudio": {
