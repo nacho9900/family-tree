@@ -226,5 +226,80 @@
       "nacCaino25",
       "procCaino50"
     ]
+  ],
+  "eduC": [
+    "Empleado",
+    [
+      "defEdu67"
+    ]
+  ],
+  "ignC": [
+    "Médico en Federal, según la familia",
+    [
+      "memFederal"
+    ]
+  ],
+  "gabF": [
+    "Teniente primero del Ejército en 1908",
+    [
+      "expFal08"
+    ]
+  ],
+  "juanAmO": [
+    "Capitán y alcalde de primer voto en La Rioja",
+    [
+      "allendeO",
+      "andesO"
+    ]
+  ],
+  "andresO": [
+    "Maestre de campo y teniente de gobernador",
+    [
+      "antiguosO"
+    ]
+  ],
+  "andSev": [
+    "General en la época colonial, según Allende Navarro",
+    [
+      "antiguosO"
+    ]
+  ],
+  "gregorioB": [
+    "Gobernador del Paraguay, según Allende Navarro",
+    [
+      "antiguosO"
+    ]
+  ],
+  "generalO": [
+    "General al frente de la expedición de 1810",
+    [
+      "gralO",
+      "parentO"
+    ]
+  ],
+  "leonorHer": [
+    "Religiosa dominica",
+    [
+      "famOcampo",
+      "leonorO"
+    ]
+  ],
+  "rubenGob": [
+    "Gobernador de La Rioja",
+    [
+      "sagO"
+    ]
+  ],
+  "jaminGob": [
+    "Gobernador de La Rioja",
+    [
+      "sagO"
+    ]
+  ],
+  "nicoDav": [
+    "Jefe del Batallón de Famatina y gobernador de La Rioja",
+    [
+      "ayroloD"
+    ]
   ]
 }

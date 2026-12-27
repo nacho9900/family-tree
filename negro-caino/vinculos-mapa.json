@@ -12,6 +12,9 @@
  ["La Carlota", "elias camila", 1916, "Residencia · 1916", "sara16", "hecho"],
  ["La Carlota", "norberto", 1963, "Nacimiento de su hijo Fabián · 1963", "mh", "pista"],
  ["Federal", "sara juan", 2016, "Mención en el acta de su hijo Norberto · 2016", "nor", "pista"],
+ ["Victoria", "benF encB", 1875, "Padres en el bautismo de Gabriel Ángel Falco · 1875", "bautFal75", "pista"],
+ ["La Rioja", "agustinHL benO", 1878, "Padres del novio en la boda de Agustín Segundo Herrera · 1878", "matHer78", "pista"],
+ ["Gualeguaychú", "gabF", 1919, "Posible destino militar en el Regimiento 10 · 1919", "ejercito19", "pista"],
  ["La Carlota", "carmenJ teodomiraP", 1897, "Residencia · 1897", "wen97", "hecho"],
  ["Río Cuarto", "carmenJ teodomiraP", 1892, "Residencia · 1892–1893", "jaime92 pab93", "hecho"],
  ["San Pedro", "novioZ", 1890, "Óleo y crisma · 1890", "zar90", "hecho"],
@@ -35,5 +38,8 @@
  ["La Paz", "mariaM", 1895, "Villa La Paz · origen probable", "mj12", "pista"],
  ["La Paz · Entre Ríos", "angelaC corMag octC", 1895, "Censo del departamento · 1895", "censoAC", "hecho"],
  ["Novello", "lucia", 1871, "Residencia · 1871", "lu71", "hecho"],
- ["Colón", "pierreFG rosePacot", 1870, "Nacimiento atribuido a su hijo Pedro Mauricio · 1870", "mhGal mhHijosG", "pista"]
+ ["Colón", "pierreFG rosePacot", 1870, "Nacimiento atribuido a su hijo Pedro Mauricio · 1870", "mhGal mhHijosG", "pista"],
+ ["San Juan", "agustinHL", 1867, "Permiso de sepultura · 27 dic 1867", "sepHL67", "hecho"],
+ ["San Juan", "amarantoO solanaD", 1846, "Padres de Benjamina en el acta de matrimonio · 1846", "matHL46", "pista"],
+ ["Nogoyá", "ignC rosaF inesR", 1967, "Mención en la defunción de Ignacio Eduardo Caino · 1967", "defEdu67", "pista"]
 ]

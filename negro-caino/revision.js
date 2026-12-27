@@ -139,7 +139,8 @@ $('logState').onchange=renderLog;
 $('research').addEventListener('click',e=>{
  const b=e.target.closest('[data-find],[data-clear-log]');
  if(!b)return;
- const filters={joseFG:'José Fernando Galvan',claudinaS:'Claudina Sosa',angelaC:'Caino',ignC:'Ignacio Caino',gotardo:'Gotardo',juan:'Juan Negro',sara:'Sara',camila:'Jaime',juana:'La Morra',giovanni:'Giovanni',berg:'Bergui',giacomoC:'Giacomo',pedroM:'Mangisch',franSt:'Stoppello',itPascSF:'Pascual Caino'};
+ const filters={joseFG:'José Fernando Galvan',claudinaS:'Claudina Sosa',angelaC:'Caino',ignC:'Ignacio Caino',gotardo:'Gotardo',juan:'Juan Negro',sara:'Sara',camila:'Jaime',juana:'La Morra',giovanni:'Giovanni',berg:'Bergui',giacomoC:'Giacomo',pedroM:'Mangisch',franSt:'Stoppello',itPascSF:'Pascual Caino',
+  rosaF:'Falco',gabF:'Falco',estH:'Herrera',benO:'Ocampo',juanAmO:'Amaranto'};
  $('filterLog').value=filters[b.dataset.find]||'';
  $('logState').value='';
  renderLog();openBook('log');

@@ -8,11 +8,15 @@
       "frFrancoisGarin",
       "frClaudineGalley",
       "frPierreBouvet",
-      "frNathalieDentand"
+      "frNathalieDentand",
+      "gregorioB",
+      "petronilaI"
     ],
     [
       "frJosephGarin",
-      "frLouiseBouvet"
+      "frLouiseBouvet",
+      "andSev",
+      "marianaB"
     ],
     [
       "etienneB",
@@ -24,7 +28,13 @@
       "szPeterG",
       "szAnnaS",
       "szFZ",
-      "szKS"
+      "szKS",
+      "andresO",
+      "aureliaV",
+      "alvaroL",
+      "josefaC",
+      "javierD",
+      "rosaDelM"
     ],
     [
       "grpadre",
@@ -51,7 +61,15 @@
       "boscoA",
       "pasqualeCast",
       "vittoriaCast",
-      "pasqualeSt"
+      "pasqualeSt",
+      "andHer",
+      "lorMed",
+      "xavLi",
+      "aureSar",
+      "juanAmO",
+      "transitoL",
+      "ramonD",
+      "solanaV"
     ],
     [
       "mattia",
@@ -80,7 +98,15 @@
       "feliceC",
       "angCast",
       "franSt",
-      "domGa"
+      "domGa",
+      "franHerr",
+      "casiLima",
+      "amarantoO",
+      "solanaD",
+      "pedroCar",
+      "isaVill",
+      "joseMoral",
+      "rosaGord"
     ],
     [
       "avo",
@@ -102,7 +128,11 @@
       "hermL",
       "domRot",
       "giacomoC",
-      "cateSt"
+      "cateSt",
+      "agustinHL",
+      "benO",
+      "nicolasCar",
+      "cesariaM"
     ],
     [
       "giovanni",
@@ -4249,10 +4279,11 @@
       "rol": "Abuelo materno de Ignacio",
       "fecha": "1944 – 1967",
       "fuentes": [
+        "defEdu67",
         "mhC",
         "testimonioDirecto"
       ],
-      "nota": "Ignacio confirmó que Eduardo es su abuelo materno e hijo de Ignacio Caino y Rosa Encarnación Falco Ballesteros. El árbol familiar indica que falleció en un accidente en Nogoyá a los 23 años y fue enterrado en Federal. Falta la partida o una crónica contemporánea.",
+      "nota": "La familia lo recuerda como Eduardo Ignacio. Su partida de defunción dice Ignacio Eduardo, nacido en Paraná, empleado, casado con Inés Carolina Rodríguez e hijo de Ignacio Caino y Rosa Encarnación Falco. Murió en Nogoyá a los 23 años. La familia sitúa su entierro en Federal.",
       "investigacion": [
         "diarioER"
       ],
@@ -4261,9 +4292,10 @@
         [
           "BIRT",
           "27 FEB 1944",
-          "",
+          "Paraná, Entre Ríos, Argentina",
           [
-            "mhC"
+            "mhC",
+            "defEdu67"
           ]
         ],
         [
@@ -4271,6 +4303,7 @@
           "18 SEP 1967",
           "Nogoyá, Entre Ríos, Argentina",
           [
+            "defEdu67",
             "mhC"
           ]
         ],
@@ -4285,12 +4318,22 @@
       ],
       "hechos": [
         [
-          "18 sep 1967",
-          "Nogoyá y Federal",
-          "La ficha distingue el lugar del fallecimiento del lugar del entierro. Las noticias de esos días podrían aportar otras referencias familiares.",
+          "27 feb 1944",
+          "Paraná",
+          "La fecha completa viene del árbol. La partida de defunción documenta la ciudad natal y la edad.",
           "mhC",
-          "diarioER"
+          "defEdu67"
+        ],
+        [
+          "18 sep 1967",
+          "Sanatorio Urquiza de Nogoyá",
+          "El registro se labró al día siguiente. Los nombres de ambos padres y de Inés permiten reconocerlo pese al orden de los nombres. La familia recuerda un accidente.",
+          "defEdu67",
+          "mhC"
         ]
+      ],
+      "variantes": [
+        "Ignacio Eduardo /Caino/"
       ]
     },
     "inesR": {
@@ -4300,7 +4343,8 @@
       "fuentes": [
         "mhInes",
         "mhC",
-        "testimonioDirecto"
+        "testimonioDirecto",
+        "defEdu67"
       ],
       "nota": "Ignacio confirmó que Inés es su abuela materna e hija de Pedro Alberto Secundino Rodriguez y Juana Inés Simona Leiva. Se conserva solo el año.",
       "breve": "Inés C. Rodriguez",
@@ -4329,6 +4373,8 @@
       "rol": "Bisabuelo materno de Ignacio",
       "fecha": "n. 1910",
       "fuentes": [
+        "defEdu67",
+        "memFederal",
         "bautIgn11",
         "defHC63",
         "mhHC",
@@ -4338,7 +4384,9 @@
       ],
       "nota": "La partida de bautismo sitúa el nacimiento el 11 de noviembre de 1910. Sus padres eran Horacio, escrito Oracio, y Corina Barrios. El año 1911 corresponde al bautismo. En 1963 declaró la muerte de Horacio un Ignacio Caino de 52 años.",
       "investigacion": [
-        "pasajeC"
+        "pasajeC",
+        "librosFederal",
+        "distFederal"
       ],
       "eventos": [
         [
@@ -4357,6 +4405,14 @@
           [
             "bautIgn11"
           ]
+        ],
+        [
+          "RESI",
+          "",
+          "Federal, Entre Ríos, Argentina",
+          [
+            "memFederal"
+          ]
         ]
       ],
       "hechos": [
@@ -4366,19 +4422,33 @@
           "El asiento inferior de la imagen 415 da por separado el día del nacimiento y el del bautismo. Los lugares de origen de los padres coinciden con la boda de 1908.",
           "bautIgn11",
           "matHC08"
+        ],
+        [
+          "Sin fecha",
+          "La vida en Federal",
+          "La familia recuerda que Rosa e Ignacio vivían en Federal. Él era el médico del pueblo. El recuerdo no precisa dónde se casaron.",
+          "memFederal"
+        ],
+        [
+          "19 sep 1967",
+          "Nombrados como padres",
+          "La partida de su hijo en Nogoyá nombra a Ignacio Caino y a Rosa Encarnación Falco. No indica el domicilio de los padres.",
+          "defEdu67"
         ]
       ]
     },
     "rosaF": {
       "nombre": "Rosa Encarnación Falco Ballesteros",
       "rol": "Bisabuela materna de Ignacio",
-      "fecha": "Salta · Córdoba",
+      "fecha": "Salta · Federal · Córdoba",
       "fuentes": [
+        "defEdu67",
+        "memFederal",
         "mhFal",
         "mhC",
         "testimonioDirecto"
       ],
-      "nota": "El árbol refiere Salta como lugar de nacimiento, Córdoba como lugar de fallecimiento y Granadero Baigorria para el entierro. Sin fechas comprobadas.",
+      "nota": "Vivió con Ignacio Caino en Federal. En la defunción de su hijo aparece como Rosa Encarnación Falco. El árbol familiar agrega Ballesteros y la vincula con Gabriel Ángel Falco y María Esther Herrera. La boda de esa pareja está documentada. Aún falta una partida de Rosa que nombre a sus padres.",
       "breve": "Rosa Falco",
       "apellido": "Falco Ballesteros",
       "eventos": [
@@ -4388,6 +4458,14 @@
           "Salta, Argentina",
           [
             "mhFal"
+          ]
+        ],
+        [
+          "RESI",
+          "",
+          "Federal, Entre Ríos, Argentina",
+          [
+            "memFederal"
           ]
         ],
         [
@@ -4406,6 +4484,37 @@
             "mhFal"
           ]
         ]
+      ],
+      "hechos": [
+        [
+          "Árbol familiar",
+          "Salta, Córdoba y Granadero Baigorria",
+          "El árbol familiar indica nacimiento en Salta, fallecimiento en Córdoba y entierro en Granadero Baigorria. No precisa fechas.",
+          "mhFal"
+        ],
+        [
+          "Sin fecha",
+          "La vida en Federal",
+          "La familia recuerda que Rosa e Ignacio vivían en Federal. Él era el médico del pueblo. El recuerdo no precisa dónde se casaron.",
+          "memFederal"
+        ],
+        [
+          "19 sep 1967",
+          "Nombrados como padres",
+          "La partida de su hijo en Nogoyá nombra a Ignacio Caino y a Rosa Encarnación Falco. No indica el domicilio de los padres.",
+          "defEdu67"
+        ]
+      ],
+      "variantes": [
+        "Rosa Encarnación /Falco/"
+      ],
+      "investigacion": [
+        "librosFederal",
+        "distFederal",
+        "archivoEj",
+        "memFal",
+        "expFal08",
+        "matFal08"
       ]
     },
     "anibalC": {
@@ -5133,9 +5242,15 @@
       "rol": "Tatarabuelo de Ignacio",
       "fecha": "n. 1875",
       "fuentes": [
-        "mhFal"
+        "bautFal75",
+        "expFal08",
+        "matFal08",
+        "defEst19",
+        "ejercito19",
+        "mhFal",
+        "memFal"
       ],
-      "nota": "La ficha lo sitúa en Victoria y registra su boda en La Rioja.",
+      "nota": "Fue teniente primero del Ejército. Lo bautizaron Gabriel Ángel en Victoria. Al casarse se presentó como Ángel Gabriel y firmó Ángel G. Falco. Coinciden sus padres y la ciudad natal. Es muy probable que fuera el mayor que en 1919 comandaba un batallón en Gualeguaychú.",
       "breve": "Gabriel Á. Falco",
       "eventos": [
         [
@@ -5143,6 +5258,7 @@
           "18 MAR 1875",
           "Victoria, Entre Ríos, Argentina",
           [
+            "bautFal75",
             "mhFal"
           ]
         ],
@@ -5151,54 +5267,164 @@
           "1 APR 1875",
           "Victoria, Entre Ríos, Argentina",
           [
+            "bautFal75",
             "mhFal"
           ]
+        ],
+        [
+          "RESI",
+          "29 APR 1908",
+          "Campo de Mayo, Buenos Aires, Argentina",
+          [
+            "expFal08",
+            "matFal08"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Ángel Gabriel /Falco/",
+        "Ángel G. /Falco/"
+      ],
+      "investigacion": [
+        "archivoEj",
+        "cenFal95",
+        "ejercito18",
+        "ejercito22"
+      ],
+      "hechos": [
+        [
+          "18 mar 1875",
+          "Victoria, Entre Ríos",
+          "Benito Falco y Encarnación Ballestero lo llevaron a bautizar el 1 de abril.",
+          "bautFal75"
+        ],
+        [
+          "1895",
+          "¿Un primer destino en Zárate?",
+          "Un entrerriano de 20 años se llama Ángel G. Falco. El censo carece de datos de los padres para identificarlo.",
+          "cenFal95"
+        ],
+        [
+          "29 abr – 1 may 1908",
+          "Del expediente a la boda",
+          "Domiciliado en Campo de Mayo, declaró su grado antes de casarse en San Francisco, en la capital riojana.",
+          "expFal08",
+          "matFal08"
+        ],
+        [
+          "1918",
+          "Un posible destino en Córdoba",
+          "El segundo batallón del Regimiento 13 figura bajo un mayor Ángel Falco, sin inicial.",
+          "ejercito18"
+        ],
+        [
+          "1919",
+          "El mayor de Gualeguaychú",
+          "El nombre del jefe del primer batallón del Regimiento 10 coincide con su firma y con el del esposo en el acta de María Esther, de esa ciudad y año.",
+          "ejercito19",
+          "defEst19"
+        ],
+        [
+          "1922",
+          "Una pista en Tucumán",
+          "Una lista del Regimiento 19 menciona al teniente coronel Ángel G. Falco. El legajo diría si se trata del mismo oficial.",
+          "ejercito22",
+          "archivoEj"
         ]
       ]
     },
     "estH": {
       "nombre": "María Esther Herrera",
       "rol": "Tatarabuela de Ignacio",
-      "fecha": "† 1919",
+      "fecha": "1884 – 1919",
       "fuentes": [
-        "mhFal"
+        "bautEst84",
+        "expFal08",
+        "matFal08",
+        "defEst19",
+        "mhFal",
+        "hermanosHerr"
       ],
-      "nota": "Procedente de La Rioja según el árbol. La fecha de fallecimiento se repite sin fecha en otra entrada de la misma ficha.",
+      "nota": "La anotación al margen de su bautismo registra su matrimonio con Ángel G. Falco. Su muerte se inscribió un día después de ocurrida. Tanto el expediente de 1908 como el acta de 1919 identifican a sus padres.",
       "breve": "María E. Herrera",
       "eventos": [
         [
           "BIRT",
-          "",
+          "OCT 1884",
           "La Rioja, Argentina",
           [
-            "mhFal"
+            "bautEst84",
+            "matFal08"
+          ]
+        ],
+        [
+          "BAPM",
+          "5 NOV 1884",
+          "Iglesia Matriz, La Rioja, Argentina",
+          [
+            "bautEst84"
           ]
         ],
         [
           "DEAT",
-          "25 APR 1919",
+          "24 APR 1919",
           "Gualeguaychú, Entre Ríos, Argentina",
           [
-            "mhFal"
+            "defEst19"
           ]
+        ]
+      ],
+      "variantes": [
+        "María Ester /Herrera/"
+      ],
+      "hechos": [
+        [
+          "5 nov 1884",
+          "Una nota al margen",
+          "Tenía once días al bautizarla. Años después se anotó allí la fecha de su matrimonio.",
+          "bautEst84"
+        ],
+        [
+          "1 may 1908",
+          "Iglesia de San Francisco",
+          "Se casó con Ángel Gabriel Falco. La iglesia figura en la partida de San Nicolás de Bari.",
+          "matFal08"
+        ],
+        [
+          "24 abr 1919",
+          "Gualeguaychú",
+          "El acta del 25 dice que falleció el día anterior. Le atribuye 31 años, aunque por su bautismo tenía 34.",
+          "defEst19",
+          "bautEst84"
         ]
       ]
     },
     "benF": {
       "nombre": "Benito Falco",
       "rol": "Padre de Gabriel",
-      "fecha": "Italia",
+      "fecha": "Italia · † antes del 29 abr 1908",
       "fuentes": [
-        "mhFal"
+        "bautFal75",
+        "expFal08",
+        "matFal08"
       ],
-      "nota": "Datos del árbol familiar. Falta cotejar la filiación con una partida.",
+      "nota": "El bautismo de Gabriel lo identifica como italiano. El expediente de 1908 dice que ambos padres habían fallecido.",
       "eventos": [
         [
           "BIRT",
           "",
           "Italia",
           [
+            "bautFal75",
             "mhFal"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 29 APR 1908",
+          "",
+          [
+            "expFal08"
           ]
         ]
       ]
@@ -5206,34 +5432,95 @@
     "encB": {
       "nombre": "Encarnación Ballestero",
       "rol": "Madre de Gabriel",
-      "fecha": "Sin fecha",
+      "fecha": "† antes del 29 abr 1908",
       "fuentes": [
-        "mhFal"
+        "bautFal75",
+        "expFal08",
+        "matFal08"
       ],
-      "nota": "Datos del árbol familiar. Falta cotejar la filiación con una partida.",
-      "breve": "E. Ballestero"
+      "nota": "En Victoria figura como Ballestero, de esa parroquia. En el expediente de 1908 aparece como Ballesteros. Ya había fallecido para entonces.",
+      "breve": "E. Ballestero",
+      "variantes": [
+        "Encarnación /Ballesteros/"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 29 APR 1908",
+          "",
+          [
+            "expFal08"
+          ]
+        ]
+      ]
     },
     "aguO": {
-      "nombre": "Agustín Segundo Ocampo Herrera",
+      "nombre": "Agustín Segundo Herrera",
       "rol": "Padre de María Esther",
-      "fecha": "Sin fecha",
+      "fecha": "San Juan",
       "fuentes": [
+        "matHer78",
+        "bautEst84",
+        "expFal08",
+        "defEst19",
         "mhFal"
       ],
-      "nota": "Datos del árbol familiar. Falta cotejar la filiación con una partida.",
-      "breve": "Agustín Ocampo",
-      "apellido": "Ocampo Herrera"
+      "nota": "En la boda se llama Agustín Herrera y es natural de San Juan. La inicial S. figura en los documentos de María Esther. El segundo nombre completo procede del árbol familiar. Ocampo era el apellido de su madre, Benjamina.",
+      "breve": "Agustín S. Herrera",
+      "apellido": "Herrera",
+      "variantes": [
+        "Agustín /Herrera/",
+        "Agustín S. /Herrera/",
+        "Agustín Segundo /Ocampo Herrera/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Provincia de San Juan, Argentina",
+          [
+            "matHer78"
+          ]
+        ]
+      ]
     },
     "rosaM": {
-      "nombre": "Rosa Del Morales Carrizo",
+      "nombre": "Rosa Ermelinda Carrizo",
       "rol": "Madre de María Esther",
-      "fecha": "Sin fecha",
+      "fecha": "n. 1861",
       "fuentes": [
+        "bautRosa61",
+        "matHer78",
+        "bautEst84",
+        "expFal08",
+        "defEst19",
         "mhFal"
       ],
-      "nota": "Datos del árbol familiar. Falta cotejar la filiación con una partida.",
+      "nota": "Nació el 29 de agosto en la capital riojana. Sus padres fueron Nicolás Bonifacio Carrizo y Cesaria del Moral. Se casó a los 16 años en Santo Domingo.",
       "breve": "Rosa Carrizo",
-      "apellido": "Del Morales Carrizo"
+      "apellido": "Carrizo",
+      "variantes": [
+        "Rosa /Carrizo/",
+        "Rosa /Del Morales Carrizo/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "29 AUG 1861",
+          "La Rioja, Argentina",
+          [
+            "bautRosa61"
+          ]
+        ],
+        [
+          "BAPM",
+          "30 AUG 1861",
+          "La Rioja, Argentina",
+          [
+            "bautRosa61"
+          ]
+        ]
+      ]
     },
     "giacomoC": {
       "nombre": "Giacomo Caino",
@@ -8520,6 +8807,764 @@
           ]
         ]
       ]
+    },
+    "agustinHL": {
+      "nombre": "Agustín Herrera Lima",
+      "rol": "Padre de Agustín Segundo",
+      "fecha": "† 1867",
+      "fuentes": [
+        "matHL46",
+        "sepHL67",
+        "matHer78",
+        "leonorO"
+      ],
+      "nota": "El marido de Benjamina figura como Agustín Herrera en la boda y el permiso de sepultura. La mención de Casimira Lima como madre explica el segundo apellido que usa la bibliografía.",
+      "investigacion": [
+        "indHL15"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "1867",
+          "",
+          [
+            "sepHL67",
+            "leonorO"
+          ]
+        ]
+      ],
+      "breve": "Agustín Herrera",
+      "apellido": "Herrera Lima",
+      "hechos": [
+        [
+          "27 dic 1867",
+          "San Juan",
+          "El párroco autorizó su sepultura. Le atribuyó unos 47 años.",
+          "sepHL67"
+        ]
+      ]
+    },
+    "benO": {
+      "nombre": "Benjamina Ocampo",
+      "rol": "Madre de Agustín Segundo",
+      "fecha": "Boda en 1846",
+      "fuentes": [
+        "matHL46",
+        "sepHL67",
+        "matHer78",
+        "famOcampo",
+        "sagO",
+        "leonorO"
+      ],
+      "nota": "Nació en La Rioja y se casó en San Juan en 1846. La familia de su hermana Isora María, religiosa dominica, permite identificar a sus padres bajo distintas grafías.",
+      "variantes": [
+        "Benjamina /Ocampos/",
+        "Benjamina /Ocampo Dávila/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Provincia de La Rioja, Argentina",
+          [
+            "matHL46"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "8 jul 1846",
+          "San Juan",
+          "La imagen 77 de La Merced nombra a Amaranto Ocampos y a Solana Doria. Su suegra se llamaba Casimira Lima.",
+          "matHL46"
+        ],
+        [
+          "27 dic 1867",
+          "La Merced",
+          "En el permiso de sepultura de Agustín Herrera reaparece el nombre de su esposa Benjamina Ocampo.",
+          "sepHL67"
+        ],
+        [
+          "23 abr 1878",
+          "La Rioja",
+          "Su hijo Agustín se casó con Rosa Carrizo en Santo Domingo.",
+          "matHer78"
+        ]
+      ]
+    },
+    "nicolasCar": {
+      "nombre": "Nicolás Bonifacio Carrizo",
+      "rol": "Padre de Rosa Ermelinda",
+      "fecha": "n. 1828",
+      "fuentes": [
+        "bautNic28",
+        "matCar55",
+        "bautRosa61",
+        "matHer78"
+      ],
+      "nota": "En su bautismo recibió seis nombres. Los nombres de los padres y el matrimonio de 1855 permiten reconocer a Nicolás Bonifacio en el bautismo de su hija.",
+      "variantes": [
+        "José Nicolás Nereo Bonifacio de la Ascensión /Carrizo/",
+        "Nicolás /Carriso/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "14 MAY 1828",
+          "La Rioja, Argentina",
+          [
+            "bautNic28"
+          ]
+        ],
+        [
+          "BAPM",
+          "14 MAY 1828",
+          "La Rioja, Argentina",
+          [
+            "bautNic28"
+          ]
+        ]
+      ],
+      "breve": "Nicolás Carrizo"
+    },
+    "cesariaM": {
+      "nombre": "Cesaria del Moral",
+      "rol": "Madre de Rosa Ermelinda",
+      "fecha": "Boda en 1855",
+      "fuentes": [
+        "matCar55",
+        "bautRosa61",
+        "matHer78"
+      ],
+      "nota": "Se casó con Nicolás Carrizo en 1855. Su nombre reaparece al bautizar y al casar a su hija Rosa.",
+      "apellido": "del Moral"
+    },
+    "pedroCar": {
+      "nombre": "Pedro Antonio Carrizo",
+      "rol": "Padre de Nicolás Bonifacio",
+      "fecha": "Citado en 1828",
+      "fuentes": [
+        "bautNic28",
+        "matCar55"
+      ],
+      "nota": "El asiento de 1828 escribe Carriso y la boda de Nicolás abrevia Antonio.",
+      "variantes": [
+        "Pedro Antonio /Carriso/"
+      ],
+      "breve": "Pedro Carrizo"
+    },
+    "isaVill": {
+      "nombre": "Isabel Josefa Nicolasa Villafañe",
+      "rol": "Madre de Nicolás Bonifacio",
+      "fecha": "Citada en 1828",
+      "fuentes": [
+        "bautNic28",
+        "matCar55"
+      ],
+      "nota": "En el bautismo de su hijo se leen los tres nombres de pila. En la boda de Nicolás figura como Isabel Villafañe.",
+      "breve": "Isabel Villafañe"
+    },
+    "joseMoral": {
+      "nombre": "José Manuel del Moral",
+      "rol": "Padre de Cesaria",
+      "fecha": "Citado en 1855",
+      "fuentes": [
+        "matCar55"
+      ],
+      "nota": "El matrimonio de su hija nombra a José Manuel y a Rosa Gordillo.",
+      "breve": "José del Moral",
+      "apellido": "del Moral"
+    },
+    "rosaGord": {
+      "nombre": "Rosa Gordillo",
+      "rol": "Madre de Cesaria",
+      "fecha": "Citada en 1855",
+      "fuentes": [
+        "matCar55"
+      ],
+      "nota": "La partida de 1855 la identifica como madre de Cesaria del Moral."
+    },
+    "franHerr": {
+      "nombre": "Francisco Herrera",
+      "rol": "Padre de Agustín Herrera Lima",
+      "fecha": "Boda en 1809",
+      "fuentes": [
+        "matLi09",
+        "matHL46",
+        "indHL15"
+      ],
+      "nota": "En 1809 se lee Errera, natural de la ciudad de La Rioja. En la boda de Agustín vuelve a aparecer con Casimira Lima.",
+      "variantes": [
+        "Francisco /Errera/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "La Rioja, Argentina",
+          [
+            "matLi09"
+          ]
+        ]
+      ]
+    },
+    "casiLima": {
+      "nombre": "María Casimira Lima",
+      "rol": "Madre de Agustín Herrera Lima",
+      "fecha": "Boda en 1809",
+      "fuentes": [
+        "matLi09",
+        "matHL46",
+        "indHL15"
+      ],
+      "nota": "Natural de la ciudad de San Juan. Como madre del novio en 1846 se la identifica por su segundo nombre.",
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "San Juan, Argentina",
+          [
+            "matLi09"
+          ]
+        ]
+      ],
+      "breve": "Casimira Lima"
+    },
+    "andHer": {
+      "nombre": "Andrés Herrera",
+      "rol": "Padre de Francisco Herrera",
+      "fecha": "Boda del hijo · 1809",
+      "fuentes": [
+        "matLi09"
+      ],
+      "nota": "La partida del 16 de marzo de 1809 en San Juan identifica a los padres de los dos novios.",
+      "variantes": [
+        "Andrés /Errera/"
+      ]
+    },
+    "lorMed": {
+      "nombre": "María Lorenza Medina",
+      "rol": "Madre de Francisco Herrera",
+      "fecha": "Boda del hijo · 1809",
+      "fuentes": [
+        "matLi09"
+      ],
+      "nota": "La partida del 16 de marzo de 1809 en San Juan identifica a los padres de los dos novios."
+    },
+    "xavLi": {
+      "nombre": "Xavier Lima",
+      "rol": "Padre de María Casimira Lima",
+      "fecha": "Boda de la hija · 1809",
+      "fuentes": [
+        "matLi09"
+      ],
+      "nota": "La partida del 16 de marzo de 1809 en San Juan identifica a los padres de los dos novios.",
+      "variantes": [
+        "Javier /Lima/"
+      ]
+    },
+    "aureSar": {
+      "nombre": "Aurelia Sarmiento",
+      "rol": "Madre de María Casimira Lima",
+      "fecha": "Boda de la hija · 1809",
+      "fuentes": [
+        "matLi09"
+      ],
+      "nota": "La partida del 16 de marzo de 1809 en San Juan identifica a los padres de los dos novios."
+    },
+    "amarantoO": {
+      "nombre": "Juan Santiago Amaranto Ocampo",
+      "rol": "Padre de Benjamina",
+      "fecha": "baut. 1795",
+      "fuentes": [
+        "matHL46",
+        "famOcampo",
+        "sagO",
+        "allendeO"
+      ],
+      "nota": "La partida de Benjamina dice Amaranto Ocampos. Allende Navarro lo distingue de su padre por el bautismo del 22 de mayo de 1795 y el matrimonio con Solana.",
+      "variantes": [
+        "Amaranto /Ocampos/",
+        "Juan Santiago Amaranto /Ortiz de Ocampo/"
+      ],
+      "eventos": [
+        [
+          "BAPM",
+          "22 MAY 1795",
+          "La Rioja, Argentina",
+          [
+            "allendeO"
+          ]
+        ]
+      ],
+      "breve": "J. S. Amaranto Ocampo"
+    },
+    "solanaD": {
+      "nombre": "Francisca Solana de Brizuela y Doria",
+      "rol": "Madre de Benjamina",
+      "fecha": "Boda en 1824",
+      "fuentes": [
+        "matHL46",
+        "famOcampo",
+        "boixD",
+        "allendeO",
+        "sagO"
+      ],
+      "nota": "Solana Doria en la boda de Benjamina, Francisca Solana Dávila en otros estudios. El apellido Brizuela y Doria también aparece en la generación de su padre José Ramón.",
+      "variantes": [
+        "Solana /Doria/",
+        "Francisca Solana /Dávila/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Provincia de La Rioja, Argentina",
+          [
+            "allendeO"
+          ]
+        ]
+      ],
+      "breve": "Solana Dávila",
+      "apellido": "de Brizuela y Doria"
+    },
+    "juanAmO": {
+      "nombre": "Juan Amaranto Ortiz de Ocampo y Villafañe",
+      "rol": "Abuelo paterno de Benjamina",
+      "fecha": "baut. 1761",
+      "fuentes": [
+        "allendeO",
+        "andesO",
+        "sagO",
+        "parentO"
+      ],
+      "nota": "El capitán de esta rama es el padre de Juan Santiago Amaranto y hermano del general Francisco Antonio. Tenía en Anguinán una finca donde se producían vino y cereales.",
+      "variantes": [
+        "Juan Amaranto /Ortiz de Ocampo y Villafañe Guzmán/"
+      ],
+      "eventos": [
+        [
+          "BAPM",
+          "7 NOV 1761",
+          "La Rioja, Argentina",
+          [
+            "allendeO"
+          ]
+        ]
+      ],
+      "breve": "Juan A. Ocampo",
+      "apellido": "Ortiz de Ocampo y Villafañe",
+      "hechos": [
+        [
+          "7 nov 1761",
+          "La Rioja",
+          "Allende Navarro sitúa en esta fecha el bautismo del capitán. Su hijo, también llamado Amaranto, fue bautizado en 1795.",
+          "allendeO"
+        ],
+        [
+          "1795",
+          "Un nombramiento al que renunció",
+          "Sobre Monte lo designó subdelegado de Hacienda y comandante de armas. Renunció cuando estaba por viajar a Salta. Su hermano Domingo sí ejerció la comandancia en 1811.",
+          "andesO"
+        ],
+        [
+          "1798",
+          "El tabaco de Salta",
+          "La investigación histórica reconstruye un proceso por comercio ilegal de tabaco en Famatina. La apertura de la causa no acredita una condena.",
+          "andesO"
+        ],
+        [
+          "1809",
+          "El Cabildo de La Rioja",
+          "Figura como alcalde de primer voto.",
+          "andesO"
+        ]
+      ]
+    },
+    "transitoL": {
+      "nombre": "María del Tránsito de Luna y Cárdenas",
+      "rol": "Abuela paterna de Benjamina",
+      "fecha": "Boda en 1791",
+      "fuentes": [
+        "allendeO",
+        "sagO",
+        "parentO"
+      ],
+      "nota": "Fue la primera esposa de Juan Amaranto. El hijo Juan Santiago Amaranto pertenece a este matrimonio. En 1799 el capitán volvió a casarse con María del Carmen, hermana de María del Tránsito.",
+      "variantes": [
+        "María del Tránsito /de Luna y Carmona/"
+      ],
+      "breve": "Tránsito de Luna",
+      "apellido": "de Luna y Cárdenas"
+    },
+    "ramonD": {
+      "nombre": "José Ramón Brizuela y Doria",
+      "rol": "Abuelo materno de Benjamina",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "boixD",
+        "allendeO",
+        "ayroloD"
+      ],
+      "nota": "Llamado también Ramón Dávila. Sus hermanos Nicolás y Miguel Gregorio participaron en la vida política y militar riojana.",
+      "variantes": [
+        "José Ramón /Dávila/"
+      ],
+      "breve": "Ramón Dávila",
+      "apellido": "Brizuela y Doria"
+    },
+    "solanaV": {
+      "nombre": "Solana Villafañe",
+      "rol": "Abuela materna de Benjamina",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "boixD",
+        "allendeO"
+      ],
+      "nota": "La madre de Francisca Solana figura también como Solana de Villafañe Guzmán.",
+      "variantes": [
+        "Solana /de Villafañe Guzmán/"
+      ]
+    },
+    "andresO": {
+      "nombre": "Andrés Nicolás Ortiz de Ocampo y Bazán",
+      "rol": "Padre del capitán Juan Amaranto",
+      "fecha": "Boda en 1753",
+      "fuentes": [
+        "antiguosO",
+        "andesO",
+        "parentO"
+      ],
+      "nota": "La historia familiar distingue al maestre de campo de su padre Andrés, el sevillano, y de su medio hermano homónimo. Casó con María Aurelia en 1753.",
+      "variantes": [
+        "Andrés /Ortiz de Ocampo y Bazán de Tejeda/"
+      ],
+      "breve": "Andrés N. Ocampo",
+      "apellido": "Ortiz de Ocampo y Bazán"
+    },
+    "aureliaV": {
+      "nombre": "María Aurelia Andrea Villafañe y Dávila",
+      "rol": "Madre del capitán Juan Amaranto",
+      "fecha": "Boda en 1753",
+      "fuentes": [
+        "andesO",
+        "parentO"
+      ],
+      "nota": "El estudio de la revista Andes menciona catorce hijos del matrimonio, entre ellos Juan Amaranto, Domingo y Francisco Antonio.",
+      "breve": "Aurelia Villafañe",
+      "apellido": "Villafañe y Dávila"
+    },
+    "alvaroL": {
+      "nombre": "Álvaro de Luna y Cárdenas",
+      "rol": "Padre de María del Tránsito",
+      "fecha": "Siglo XVIII",
+      "fuentes": [
+        "allendeO"
+      ],
+      "nota": "Allende Navarro lo identifica al describir la primera boda de Juan Amaranto.",
+      "breve": "Álvaro de Luna",
+      "apellido": "de Luna y Cárdenas"
+    },
+    "josefaC": {
+      "nombre": "Josefa de Carmona y Toledo Pimentel",
+      "rol": "Madre de María del Tránsito",
+      "fecha": "Siglo XVIII",
+      "fuentes": [
+        "allendeO"
+      ],
+      "nota": "Allende Navarro la identifica al describir la primera boda de Juan Amaranto.",
+      "breve": "Josefa de Carmona",
+      "apellido": "de Carmona y Toledo Pimentel"
+    },
+    "javierD": {
+      "nombre": "Francisco Javier Brizuela y Doria",
+      "rol": "Padre de José Ramón",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "boixD",
+        "ayroloD"
+      ],
+      "nota": "La tesis de Boixadós y el estudio de Ayrolo documentan la familia formada con Rosa del Moral.",
+      "breve": "F. J. Brizuela",
+      "apellido": "Brizuela y Doria"
+    },
+    "rosaDelM": {
+      "nombre": "Rosa del Moral",
+      "rol": "Madre de José Ramón",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "boixD",
+        "ayroloD"
+      ],
+      "nota": "Es la madre de los hermanos Brizuela y Doria, también conocidos como Dávila. Otra rama riojana del árbol tiene el mismo apellido, sin vínculo demostrado.",
+      "apellido": "del Moral"
+    },
+    "andSev": {
+      "nombre": "Andrés Ortiz de Ocampo",
+      "rol": "Abuelo paterno del capitán Juan Amaranto",
+      "fecha": "Boda en 1714",
+      "fuentes": [
+        "antiguosO",
+        "parentO"
+      ],
+      "nota": "Según Allende Navarro nació en Sevilla, pasó por Guamanga y Potosí y se casó en Asunción en 1714. Luego se estableció en La Rioja. Su hijo Andrés fue maestre de campo.",
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Sevilla, España",
+          [
+            "antiguosO"
+          ]
+        ]
+      ],
+      "breve": "Andrés Ocampo",
+      "apellido": "Ortiz de Ocampo"
+    },
+    "marianaB": {
+      "nombre": "Mariana Bazán de Pedraza",
+      "rol": "Abuela paterna del capitán Juan Amaranto",
+      "fecha": "Boda en 1714",
+      "fuentes": [
+        "antiguosO",
+        "parentO"
+      ],
+      "nota": "Su matrimonio en Asunción enlaza a los Ortiz de Ocampo con los Bazán de Pedraza.",
+      "breve": "Mariana Bazán",
+      "apellido": "Bazán de Pedraza"
+    },
+    "gregorioB": {
+      "nombre": "Juan Gregorio Bazán de Pedraza",
+      "rol": "Padre de Mariana",
+      "fecha": "Boda en 1689",
+      "fuentes": [
+        "antiguosO"
+      ],
+      "nota": "Allende Navarro lo identifica como el cuarto de su nombre y gobernador del Paraguay. Ubica su matrimonio con Petronila en Buenos Aires.",
+      "breve": "J. Gregorio Bazán",
+      "apellido": "Bazán de Pedraza"
+    },
+    "petronilaI": {
+      "nombre": "Petronila de Izarra Gaete y Hurtado de Mendoza",
+      "rol": "Madre de Mariana",
+      "fecha": "Boda en 1689",
+      "fuentes": [
+        "antiguosO"
+      ],
+      "nota": "La genealogía publicada en Chile remite a su matrimonio con Juan Gregorio en Buenos Aires el 15 de diciembre de 1689. Falta cotejar el asiento.",
+      "breve": "Petronila Izarra",
+      "apellido": "de Izarra Gaete y Hurtado de Mendoza"
+    },
+    "generalO": {
+      "nombre": "Francisco Antonio Ortiz de Ocampo",
+      "rol": "Hermano de Juan Amaranto y tío abuelo de Benjamina",
+      "fecha": "† 1840",
+      "fuentes": [
+        "parentO",
+        "andesO",
+        "gralO",
+        "antiguosO"
+      ],
+      "nota": "En 1810 comandó la Primera Expedición Auxiliadora al Perú. La línea hacia Rosa pasa por su hermano Juan Amaranto.",
+      "eventos": [
+        [
+          "DEAT",
+          "1840",
+          "",
+          [
+            "antiguosO"
+          ]
+        ]
+      ],
+      "breve": "Francisco Ocampo",
+      "apellido": "Ortiz de Ocampo",
+      "hechos": [
+        [
+          "1810",
+          "Primera Expedición Auxiliadora",
+          "El Ejército lo recuerda al frente de la expedición al Perú. Consultá su parentesco en los cuadros de Saguier.",
+          "gralO",
+          "parentO"
+        ]
+      ]
+    },
+    "leonorHer": {
+      "nombre": "Isora María Ocampo",
+      "rol": "Hermana de Benjamina",
+      "fecha": "Sor Leonor",
+      "fuentes": [
+        "famOcampo",
+        "leonorO"
+      ],
+      "nota": "Fue sor Leonor de Santa María. Las notas de su autobiografía ayudaron a localizar a la familia Herrera Ocampo en San Juan.",
+      "variantes": [
+        "Sor Leonor de Santa María"
+      ]
+    },
+    "rubenGob": {
+      "nombre": "Rubén Ocampo",
+      "rol": "Hermano de Benjamina",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "famOcampo",
+        "sagO"
+      ],
+      "nota": "Los estudios sobre la familia lo sitúan entre los hijos de Amaranto y Francisca Solana."
+    },
+    "jaminGob": {
+      "nombre": "Jamín Ocampo",
+      "rol": "Hermano de Benjamina",
+      "fecha": "La Rioja",
+      "fuentes": [
+        "famOcampo",
+        "sagO"
+      ],
+      "nota": "Los estudios sobre la familia lo sitúan entre los hijos de Amaranto y Francisca Solana."
+    },
+    "nicoDav": {
+      "nombre": "Nicolás Dávila",
+      "rol": "Hermano de José Ramón y tío abuelo de Benjamina",
+      "fecha": "1817 · Copiapó",
+      "fuentes": [
+        "ayroloD",
+        "boixD"
+      ],
+      "nota": "En febrero de 1817 llegó a Copiapó al mando del Batallón de Famatina. Su hermano José Ramón fue abuelo materno de Benjamina."
+    },
+    "miguelDav": {
+      "nombre": "Miguel Gregorio Dávila",
+      "rol": "Hermano de José Ramón y tío abuelo de Benjamina",
+      "fecha": "† 1823",
+      "fuentes": [
+        "ayroloD",
+        "boixD"
+      ],
+      "nota": "Murió en el combate de El Puesto en 1823.",
+      "eventos": [
+        [
+          "DEAT",
+          "1823",
+          "El Puesto, Provincia de La Rioja, Argentina",
+          [
+            "boixD",
+            "ayroloD"
+          ]
+        ]
+      ]
+    },
+    "ameliaHer": {
+      "nombre": "Amelia Rosa Herrera",
+      "rol": "Hermana de María Esther según FamilySearch",
+      "fecha": "baut. 1879",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo la vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "12 FEB 1879",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
+    },
+    "elisaHer": {
+      "nombre": "Elisa Herrera",
+      "rol": "Hermana de María Esther según FamilySearch",
+      "fecha": "baut. 1881",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo la vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "24 JUN 1881",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
+    },
+    "julioHer": {
+      "nombre": "Julio Sixto Herrera",
+      "rol": "Hermano de María Esther según FamilySearch",
+      "fecha": "baut. 1889",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo lo vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "23 APR 1889",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
+    },
+    "teofiloHer": {
+      "nombre": "Teófilo Julio Herrera",
+      "rol": "Hermano de María Esther según FamilySearch",
+      "fecha": "baut. 1891",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo lo vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "5 JAN 1891",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
+    },
+    "eduardoHer": {
+      "nombre": "Eduardo Herrera",
+      "rol": "Hermano de María Esther según FamilySearch",
+      "fecha": "baut. 1893",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo lo vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "29 APR 1893",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
+    },
+    "jorgeHer": {
+      "nombre": "Jorge Silvestre Herrera",
+      "rol": "Hermano de María Esther según FamilySearch",
+      "fecha": "baut. 1895",
+      "fuentes": [
+        "hermanosHerr"
+      ],
+      "nota": "El índice de bautismo lo vincula a la familia Herrera Carrizo. Falta leer la imagen de este asiento.",
+      "eventos": [
+        [
+          "BAPM",
+          "19 JAN 1895",
+          "Provincia de La Rioja, Argentina",
+          [
+            "hermanosHerr"
+          ]
+        ]
+      ]
     }
   },
   "familias": [
@@ -9517,7 +10562,8 @@
       ],
       "fuentes": [
         "mhC",
-        "mhInes"
+        "mhInes",
+        "defEdu67"
       ]
     },
     {
@@ -9531,7 +10577,9 @@
         "angelC"
       ],
       "fuentes": [
-        "mhC"
+        "mhC",
+        "defEdu67",
+        "memFederal"
       ]
     },
     {
@@ -9707,18 +10755,28 @@
         "rosaF"
       ],
       "fuentes": [
-        "mhFal"
+        "mhFal",
+        "matFal08",
+        "expFal08",
+        "defEst19"
       ],
       "eventos": [
         [
           "MARR",
           "1 MAY 1908",
-          "La Rioja, Argentina",
+          "San Francisco, La Rioja, Argentina",
           [
-            "mhFal"
+            "matFal08",
+            "expFal08",
+            "bautEst84"
           ]
         ]
-      ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ],
+      "por_verificar": true,
+      "nota": "El matrimonio consta en la parroquia. La filiación de Rosa procede del árbol familiar."
     },
     {
       "progenitores": [
@@ -9729,7 +10787,9 @@
         "gabF"
       ],
       "fuentes": [
-        "mhFal"
+        "bautFal75",
+        "expFal08",
+        "matFal08"
       ]
     },
     {
@@ -9738,10 +10798,33 @@
         "rosaM"
       ],
       "hijos": [
-        "estH"
+        "estH",
+        "ameliaHer",
+        "elisaHer",
+        "julioHer",
+        "teofiloHer",
+        "eduardoHer",
+        "jorgeHer"
       ],
       "fuentes": [
-        "mhFal"
+        "bautEst84",
+        "matHer78",
+        "expFal08",
+        "defEst19",
+        "hermanosHerr"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "23 APR 1878",
+          "Santo Domingo, La Rioja, Argentina",
+          [
+            "matHer78"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
       ]
     },
     {
@@ -10206,6 +11289,301 @@
         "matSanto79"
       ],
       "madre_unica": true
+    },
+    {
+      "progenitores": [
+        "agustinHL",
+        "benO"
+      ],
+      "hijos": [
+        "aguO"
+      ],
+      "fuentes": [
+        "matHer78",
+        "matHL46",
+        "sepHL67"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "8 JUL 1846",
+          "San Juan, Argentina",
+          [
+            "matHL46"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "nicolasCar",
+        "cesariaM"
+      ],
+      "hijos": [
+        "rosaM"
+      ],
+      "fuentes": [
+        "bautRosa61",
+        "matHer78",
+        "matCar55"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "14 JUL 1855",
+          "La Rioja, Argentina",
+          [
+            "matCar55"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "pedroCar",
+        "isaVill"
+      ],
+      "hijos": [
+        "nicolasCar"
+      ],
+      "fuentes": [
+        "bautNic28",
+        "matCar55"
+      ]
+    },
+    {
+      "progenitores": [
+        "joseMoral",
+        "rosaGord"
+      ],
+      "hijos": [
+        "cesariaM"
+      ],
+      "fuentes": [
+        "matCar55"
+      ]
+    },
+    {
+      "progenitores": [
+        "franHerr",
+        "casiLima"
+      ],
+      "hijos": [
+        "agustinHL"
+      ],
+      "fuentes": [
+        "matHL46",
+        "matLi09"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "16 MAR 1809",
+          "San Juan, Argentina",
+          [
+            "matLi09"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "andHer",
+        "lorMed"
+      ],
+      "hijos": [
+        "franHerr"
+      ],
+      "fuentes": [
+        "matLi09"
+      ]
+    },
+    {
+      "progenitores": [
+        "xavLi",
+        "aureSar"
+      ],
+      "hijos": [
+        "casiLima"
+      ],
+      "fuentes": [
+        "matLi09"
+      ]
+    },
+    {
+      "progenitores": [
+        "amarantoO",
+        "solanaD"
+      ],
+      "hijos": [
+        "benO",
+        "leonorHer",
+        "rubenGob",
+        "jaminGob"
+      ],
+      "fuentes": [
+        "matHL46",
+        "famOcampo",
+        "sagO",
+        "leonorO"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "1824",
+          "",
+          [
+            "famOcampo"
+          ]
+        ]
+      ],
+      "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
+    },
+    {
+      "progenitores": [
+        "juanAmO",
+        "transitoL"
+      ],
+      "hijos": [
+        "amarantoO"
+      ],
+      "fuentes": [
+        "allendeO",
+        "sagO"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "14 MAY 1791",
+          "",
+          [
+            "allendeO"
+          ]
+        ]
+      ],
+      "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
+    },
+    {
+      "progenitores": [
+        "ramonD",
+        "solanaV"
+      ],
+      "hijos": [
+        "solanaD"
+      ],
+      "fuentes": [
+        "boixD",
+        "allendeO"
+      ]
+    },
+    {
+      "progenitores": [
+        "andresO",
+        "aureliaV"
+      ],
+      "hijos": [
+        "juanAmO",
+        "generalO"
+      ],
+      "fuentes": [
+        "parentO",
+        "andesO",
+        "antiguosO"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "1753",
+          "",
+          [
+            "andesO"
+          ]
+        ]
+      ],
+      "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
+    },
+    {
+      "progenitores": [
+        "alvaroL",
+        "josefaC"
+      ],
+      "hijos": [
+        "transitoL"
+      ],
+      "fuentes": [
+        "allendeO"
+      ]
+    },
+    {
+      "progenitores": [
+        "javierD",
+        "rosaDelM"
+      ],
+      "hijos": [
+        "ramonD",
+        "nicoDav",
+        "miguelDav"
+      ],
+      "fuentes": [
+        "boixD",
+        "ayroloD"
+      ]
+    },
+    {
+      "progenitores": [
+        "andSev",
+        "marianaB"
+      ],
+      "hijos": [
+        "andresO"
+      ],
+      "fuentes": [
+        "antiguosO",
+        "parentO"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "1714",
+          "Asunción, Paraguay",
+          [
+            "antiguosO"
+          ]
+        ]
+      ],
+      "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
+    },
+    {
+      "progenitores": [
+        "gregorioB",
+        "petronilaI"
+      ],
+      "hijos": [
+        "marianaB"
+      ],
+      "fuentes": [
+        "antiguosO"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "15 DEC 1689",
+          "Buenos Aires, Argentina",
+          [
+            "antiguosO"
+          ]
+        ]
+      ],
+      "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
     }
   ],
   "equivalenciasEnEstudio": {

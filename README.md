@@ -52,6 +52,12 @@ En [Lauria, en 1850](https://antenati.cultura.gov.it/ark:/12657/an_ua18898103/5Y
 
 El dato que permite seguir a la familia en La Paz está en dos imágenes seguidas. El [bautismo de Horacio](https://www.familysearch.org/ark:/61903/3:1:939F-V31V-X) nombra a su madre Angela. En la [página siguiente](https://www.familysearch.org/ark:/61903/3:1:939F-V31G-N), Santiago y Catalina apadrinaron a otro hijo de Angela ese mismo día. El [acta de defunción de Santiago](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7JF) continúa en [la imagen 342](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7T7). El índice lo llama Cano. Conviene abrir las imágenes y leer también los asientos contiguos.
 
+### Cómo identificar a una persona cuando se invierten sus nombres
+
+En **Ramas → Centrar en Rosa Falco**, abrí la ficha de Rosa y elegí **Los militares de la familia de Rosa**. El [bautismo de Victoria](https://www.familysearch.org/ark:/61903/3:1:939F-VS9H-R) llama Gabriel Ángel al niño. En [su expediente matrimonial](https://www.familysearch.org/ark:/61903/3:1:939X-HSS7-23), el teniente primero declara Ángel Gabriel y firma Ángel G. Falco. El lugar de origen y ambos padres coinciden. El [almanaque de 1919, p. 178](https://upload.wikimedia.org/wikipedia/commons/9/94/Almanaque_del_Mensajero_1919.pdf#page=194) permite buscarlo también por grado y regimiento.
+
+La [partida de defunción de Ignacio Eduardo Caino en Nogoyá](https://www.familysearch.org/ark:/61903/3:1:3QHJ-MQ7D-CZ8R) identifica a Rosa Encarnación Falco e Ignacio Caino como sus padres. La familia lo recuerda como Eduardo Ignacio. Falta la partida que identifique a los padres de Rosa. Para seguir investigando, conviene distinguir qué relación acredita cada documento y conservar ambos órdenes de nombres en el buscador.
+
 ## Aportar un hallazgo
 
 Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.

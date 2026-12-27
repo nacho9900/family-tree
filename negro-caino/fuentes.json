@@ -1368,7 +1368,7 @@
     "titulo": "De Rosana a Eduardo Ignacio Caino",
     "lugar": "MyHeritage · Negro Caino · Nogoyá y Federal",
     "texto": "Rosana aparece como hija de Eduardo Ignacio Caino e Inés Carolina Rodriguez y hermana de Rosa María Inés. Eduardo figura como hijo de Ignacio Caino y Rosa Encarnación Falco Ballesteros. El árbol registra la muerte de Eduardo en un accidente en Nogoyá el 18 de septiembre de 1967 y el entierro en Federal.",
-    "nota": "Las fichas del árbol ORMACHE también asocian a Eduardo con la misma pareja. Los árboles pueden compartir información. Falta una partida civil.",
+    "nota": "El acta 136 de Nogoyá confirma a los padres y la esposa y da sus nombres en el orden Ignacio Eduardo. Las circunstancias del accidente y el entierro proceden del árbol familiar. El bautismo o la partida de nacimiento de Eduardo siguen pendientes.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -1400,7 +1400,7 @@
     "titulo": "Falco, Ballestero y Herrera",
     "lugar": "MyHeritage · Negro Caino · Victoria, La Rioja y Salta",
     "texto": "Rosa Encarnación Falco Ballesteros figura como hija de Gabriel Ángel Falco y María Esther Herrera. La boda de sus padres aparece en La Rioja el 1 de mayo de 1908. Los abuelos indicados son Benito Falco, Encarnación Ballestero, Agustín Segundo Ocampo Herrera y Rosa Del Morales Carrizo.",
-    "nota": "El nombre compuesto de Rosa y las variantes Ballestero y Ballesteros se mantienen separados del apellido asignado a su madre.",
+    "nota": "Se conserva la grafía del árbol. Las actas de 1878 y 1908 sitúan los apellidos Ocampo y del Moral una generación más atrás. La partida del hijo de Rosa la llama Rosa Encarnación Falco.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -2268,5 +2268,475 @@
     "enlace": "https://www.familysearch.org/ark:/61903/1:1:XWT9-BNY5",
     "rotulo": "Ver el índice en FamilySearch",
     "nota": "Índice consultado. Por edad, localidad y filiación podría ser Domenica Caino. Las proclamas no demuestran la celebración de la boda."
+  },
+  "memFederal": {
+    "titulo": "Rosa e Ignacio en Federal",
+    "lugar": "Testimonio familiar · Federal, Entre Ríos",
+    "texto": "La familia recuerda que Rosa Encarnación Falco Ballesteros e Ignacio Caino vivieron en Federal, donde él era el médico del pueblo.",
+    "nota": "El testimonio no precisa dónde se casaron, cuándo llegaron ni si alguno de ellos ya vivía allí al casarse."
+  },
+  "memFal": {
+    "titulo": "El recuerdo de un militar",
+    "lugar": "Tradición oral · Rama Falco Ballesteros",
+    "texto": "La familia de Ignacio recordaba a un militar entre los antepasados de Rosa Encarnación. El recuerdo no incluía su nombre o su rango.",
+    "nota": "El expediente de 1908 permite identificar a un oficial de la familia. También hay referencias a militares de generaciones anteriores por la línea Herrera y Ocampo."
+  },
+  "bautFal75": {
+    "titulo": "Gabriel Ángel Falco · Nacimiento y bautismo",
+    "lugar": "Victoria, Entre Ríos · Nuestra Señora de Aránzazu · 1 abr 1875 · p. 140, partida 512, imagen 293",
+    "texto": "Gabriel Ángel nació el 18 de marzo y fue bautizado el 1 de abril. El asiento identifica a Benito Falco, italiano, y a Encarnación Ballestero, de esta parroquia.",
+    "nota": "En 1908 invierte los nombres. Victoria y los mismos padres permiten reconocerlo. La indicación parroquial de Encarnación no precisa su lugar de nacimiento.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939F-VS9H-R",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XNKW-K22"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "cenFal95": {
+    "titulo": "Ángel G. Falco · Un candidato en el censo",
+    "lugar": "Zárate, Buenos Aires · Segundo censo nacional, 1895 · sección 06 urbana, pieza 5203, imagen 348 de 466, renglón 3",
+    "texto": "Ángel G. Falco, soltero de 20 años, figura como entrerriano. En la columna de ocupaciones hay marcas de repetición en un grupo de militares.",
+    "nota": "La edad, las iniciales y la provincia encajan. No hay padres identificados y la lectura del oficio depende de los renglones anteriores. Queda como pista.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-69T7-PLP",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:MWCW-C6J"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "expFal08": {
+    "titulo": "Ángel Gabriel Falco · La declaración del teniente",
+    "lugar": "La Rioja · San Nicolás de Bari · Informaciones matrimoniales 1890–1922 · 29 abr 1908 · imagen 546 de 872, derecha",
+    "texto": "El novio se presenta como «Ángel Gabriel Falco, soltero, Teniente 1º del Ejército de línea de la Nación». Nació en Victoria, vivía en Campo de Mayo y era hijo de Benito Falco y Encarnación Ballesteros, ambos fallecidos. Firma Ángel G. Falco.",
+    "nota": "María Ester Herrera, de La Rioja, era hija de Agustín S. Herrera y Rosa Carrizo. La imagen permite resolver la lectura Ballerderos del índice.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HSS7-23",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:X472-SX82"
+      ],
+      [
+        "Continuación del expediente",
+        "https://www.familysearch.org/ark:/61903/3:1:939X-HSSW-WQ"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matFal08": {
+    "titulo": "Ángel Falco y María Esther Herrera · Matrimonio",
+    "lugar": "La Rioja · San Nicolás de Bari · Matrimonios 1905–1928 · folio 106, partida 254, imagen 60 de 524, arriba a la derecha",
+    "texto": "Se casaron el 1 de mayo de 1908 en la iglesia de San Francisco. El novio era natural de Victoria y vecino de Campo de Mayo. La novia era natural de la capital riojana. La partida identifica a los padres de ambos.",
+    "nota": "El libro pertenece a San Nicolás de Bari. La iglesia donde se celebró la boda figura en el propio asiento. El mismo enlace quedó anotado en el bautismo de María Esther.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-419Z-3Z",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "lectura_original": true
+  },
+  "ejercito18": {
+    "titulo": "Mayor Ángel Falco · Regimiento 13 · Córdoba",
+    "lugar": "Almanaque del Mensajero 1918 · El Ejército Argentino · p. 180",
+    "texto": "La nómina de Infantería consigna al mayor Ángel Falco al frente del segundo batallón del Regimiento 13, en Córdoba.",
+    "nota": "Falta la inicial del segundo nombre. La identidad queda como hipótesis hasta consultar el legajo.",
+    "enlace": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Almanaque_del_mensajero1918.pdf#page=196",
+    "rotulo": "Consultar el almanaque completo · PDF",
+    "procedencia": "Almanaque del Mensajero 1918 · El Ejército Argentino · p. 180 · Wikimedia Commons · Recorte de la nómina de infantería",
+    "lectura_original": true
+  },
+  "ejercito19": {
+    "titulo": "Mayor Ángel G. Falco · Regimiento 10 · Gualeguaychú",
+    "lugar": "Almanaque del Mensajero 1919 · El Ejército Argentino · p. 178",
+    "texto": "El primer batallón del Regimiento 10 de Infantería, en Gualeguaychú, figura a cargo del mayor Ángel G. Falco. El jefe del regimiento era el teniente coronel Carlos Smith.",
+    "nota": "El nombre coincide con la firma de 1908 y con el esposo de María Esther Herrera en la defunción de 1919, en la misma ciudad. Es una identificación muy probable. El almanaque no da la fecha de ascenso.",
+    "enlace": "https://upload.wikimedia.org/wikipedia/commons/9/94/Almanaque_del_Mensajero_1919.pdf#page=194",
+    "rotulo": "Consultar el almanaque completo · PDF",
+    "procedencia": "Almanaque del Mensajero 1919 · El Ejército Argentino · p. 178 · Wikimedia Commons · Recorte de la nómina de infantería",
+    "lectura_original": true
+  },
+  "ejercito22": {
+    "titulo": "Teniente coronel Ángel G. Falco · Posible destino en Tucumán",
+    "lugar": "Regimiento 19 de Infantería · Lista histórica de jefes",
+    "texto": "La recopilación registra a un teniente coronel Ángel G. Falco a partir del 20 de marzo de 1922. El siguiente jefe figura el 5 de marzo de 1923.",
+    "nota": "Fuente secundaria sin datos personales. Contrastar el destino y el grado con un escalafón o el legajo del oficial.",
+    "enlace": "https://es.scribd.com/document/614257449/13923590-Argentina-Infantry-Regiments",
+    "rotulo": "Ver la lista de jefes"
+  },
+  "archivoEj": {
+    "titulo": "Cómo localizar la foja de servicios de Falco",
+    "lugar": "Ministerio de Defensa · Archivo General del Ejército",
+    "texto": "El archivo conserva legajos y escalafones. La identificación más precisa para una consulta es Gabriel Ángel o Ángel Gabriel Falco, nacido en Victoria el 18 de marzo de 1875, teniente primero en 1908.",
+    "nota": "Consulta pendiente. Pedir destinos, ascensos y, si los hubiera, registros de familiares. Interesan las guarniciones entre el matrimonio y la muerte de su esposa.",
+    "enlace": "https://www.argentina.gob.ar/defensa/archivos-abiertos/instituciones-de-archivo/archivo-general-del-ejercito",
+    "rotulo": "Consultar el archivo oficial",
+    "otros": [
+      [
+        "Cuadro de clasificación del archivo",
+        "https://www.argentina.gob.ar/defensa/archivos-abiertos/instituciones%20de%20archivo/archivo-general-del-ejercito/cuadro-de-clasificacion-age"
+      ]
+    ]
+  },
+  "bautEst84": {
+    "titulo": "María Esther Herrera · Una boda escrita al margen",
+    "lugar": "La Rioja · Iglesia Matriz · 5 nov 1884 · folio 252, imagen 133 de 216, izquierda",
+    "texto": "El sacerdote bautizó a María Esther, de once días, hija de Agustín Herrera y Rosa Carrizo. Al margen consta su matrimonio con Ángel G. Falco el 1 de mayo de 1908.",
+    "nota": "Los once días sitúan el nacimiento a fines de octubre. Se conserva el mes sin fijar el día. La anotación marginal enlaza este bautismo con los dos documentos matrimoniales.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-F3S6-X9",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XNQN-TH3"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "defEst19": {
+    "titulo": "María Esther Herrera de Falco · Defunción",
+    "lugar": "Gualeguaychú, Entre Ríos · Registro Civil · 25 abr 1919 · folio 81, acta 162, imagen 93 de 302",
+    "texto": "El 25 de abril se inscribió el fallecimiento ocurrido a las tres de la tarde del «día de ayer». María Esther murió el 24 de abril de 1919. El acta nombra a su esposo Ángel G. Falco y a sus padres Agustín S. Herrera y Rosa Carrizo.",
+    "nota": "El declarante le atribuyó 31 años. El bautismo de 1884 indica que tenía 34. La coincidencia de los padres, el marido y la nota marginal permite mantener la identificación.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QD-9ZRL",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:WYBW-7V3Z"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matHer78": {
+    "titulo": "Agustín Herrera y Rosa Carrizo · Los cuatro abuelos",
+    "lugar": "La Rioja · San Nicolás de Bari · Matrimonios 1871–1905 · folio 93, imágenes 101 y 102 de 564",
+    "texto": "El 23 de abril de 1878, en Santo Domingo, se casaron Agustín Herrera, natural de San Juan e hijo de Agustín Herrera, ya difunto, y Benjamina Ocampo, y Rosa Carrizo, hija de Nicolás Carrizo y Cesaria del Moral.",
+    "nota": "Ocampo y del Moral son los apellidos de las madres de los novios. Las dos imágenes reproducen el mismo folio, aunque tengan índices diferentes.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-H99F-W4",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XS3H-S8MJ"
+      ],
+      [
+        "Segunda toma del folio 93",
+        "https://www.familysearch.org/ark:/61903/3:1:939X-H99F-H5"
+      ],
+      [
+        "Segundo índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XS3H-6N25"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "bautRosa61": {
+    "titulo": "Rosa Ermelinda Carrizo · Bautismo",
+    "lugar": "La Rioja · Iglesia Matriz · 30 ago 1861 · folio 29, imagen 35 de 205, segundo asiento izquierdo",
+    "texto": "Rosa Ermelinda había nacido el día anterior, 29 de agosto. El acta identifica a Nicolás Bonifacio Carrizo y a Cesaria del Moral como padres.",
+    "nota": "El índice transcribe Morel. El matrimonio de sus padres y el suyo permiten comparar la grafía del Moral.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-F3LH-S",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XN4K-2V7"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matCar55": {
+    "titulo": "Nicolás Carrizo y Cesaria del Moral · Matrimonio",
+    "lugar": "La Rioja · Viceparroquia de San Nicolás · 14 jul 1855 · imagen 32, abajo a la izquierda",
+    "texto": "Nicolás Carrizo era hijo de Pedro Antonio Carrizo e Isabel Villafañe. Cesaria del Moral era hija de José Manuel del Moral y Rosa Gordillo.",
+    "nota": "La partida de 1828 desarrolla los nombres del novio y de su madre. Los nombres de los dos contrayentes reaparecen al bautizar a Rosa Ermelinda.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9396-CXYP",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "lectura_original": true
+  },
+  "bautNic28": {
+    "titulo": "Nicolás Bonifacio Carrizo · El nombre completo",
+    "lugar": "La Rioja · Iglesia Matriz · 14 may 1828 · imagen 43 de 177, abajo a la derecha",
+    "texto": "José Nicolás Nereo Bonifacio de la Ascensión nació y fue bautizado el 14 de mayo. Se identifica a sus padres como Pedro Antonio Carriso e Isabel Josefa Nicolasa Villafañe.",
+    "nota": "La grafía Carrizo predomina después. Nicolás aparece en la boda de 1855 y Nicolás Bonifacio en el bautismo de su hija en 1861.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-F3SL-49",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XN3B-VMG"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "famOcampo": {
+    "titulo": "Benjamina, hermana de sor Leonor de Santa María",
+    "lugar": "Arancibia · Itinerantes, UNSTA · p. 18, notas 24–27",
+    "texto": "Benjamina pertenecía a la familia de Juan Santiago Amaranto Ocampo y Francisca Solana Dávila, casados en 1824. Entre sus hermanos aparecen Isora María, futura sor Leonor, Rubén y Jamín.",
+    "nota": "El estudio y las notas de la autobiografía permiten seguir la rama bajo las variantes Ocampo, Ortiz de Ocampo, Dávila y Brizuela y Doria.",
+    "enlace": "https://revistas.unsta.edu.ar/index.php/Itinerantes/article/download/129/146/#page=11",
+    "rotulo": "Ver el artículo · p. 18"
+  },
+  "leonorO": {
+    "titulo": "Benjamina Ocampo y Agustín Herrera Lima",
+    "lugar": "Autobiografía de sor Leonor de Santa María · edición anotada · notas 34 y 74",
+    "texto": "La nota 34 identifica al marido de Benjamina como Agustín Herrera Lima. Sitúa su boda en San Juan en 1846. La nota 74 señala la muerte de Agustín en 1867.",
+    "nota": "El matrimonio de 1846 y el permiso de sepultura de 1867 se localizaron en los libros de San Juan. La redacción de las dos partidas se puede comparar con estas notas.",
+    "enlace": "https://sorleonordesantamaria.com/wp-content/uploads/2023/10/Autobiografia-de-Sor-Leonor.pdf#page=37",
+    "rotulo": "Leer la nota 34",
+    "otros": [
+      [
+        "Ver la nota 74",
+        "https://sorleonordesantamaria.com/wp-content/uploads/2023/10/Autobiografia-de-Sor-Leonor.pdf#page=66"
+      ]
+    ]
+  },
+  "sagO": {
+    "titulo": "Los dos Amaranto y la familia Herrera Lima",
+    "lugar": "Eduardo R. Saguier · Cuadros genealógicos de La Rioja · LR-VI y LR-VII",
+    "texto": "El cuadro LR-VII identifica a Benjamina Ocampo Dávila como esposa de Agustín Herrera Lima en 1846. Su padre Amaranto, de 1795, desciende de Juan Amaranto Ortiz de Ocampo y María del Tránsito de Luna.",
+    "nota": "Las fechas de la boda de Juan Amaranto difieren entre los cuadros, 1790 y 1791. Allende Navarro da día y mes de 1791. La partida original sigue pendiente.",
+    "enlace": "https://www.er-saguier.org/obras/udhielal/pdfs/Tomo_03/02-CDR_RJA.pdf#page=10",
+    "rotulo": "Ver el cuadro LR-VII",
+    "otros": [
+      [
+        "Cuadro LR-VI",
+        "https://www.er-saguier.org/obras/udhielal/pdfs/Tomo_03/02-CDR_RJA.pdf#page=9"
+      ]
+    ]
+  },
+  "allendeO": {
+    "titulo": "El capitán Juan Amaranto y sus hijos",
+    "lugar": "Fernando Allende Navarro · Apuntes genealógicos de las familias Navarro y Ocampo · Santiago de Chile, 1959 · III A, pp. 27–28",
+    "texto": "El autor atribuye a Juan Amaranto el grado de capitán y un bautismo riojano del 7 de noviembre de 1761. Con María del Tránsito de Luna tuvo a Juan Santiago Amaranto, bautizado el 22 de mayo de 1795, luego casado con Solana de Brizuela y Doria.",
+    "nota": "El libro identifica también a los padres de María del Tránsito y de Solana. El cargo de comandante de armas requiere un matiz. Un estudio sobre La Rioja documenta que Juan Amaranto renunció a la designación de 1795.",
+    "enlace": "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F55826%2F2%2F180833.pdf&origen=BDigital#page=21",
+    "rotulo": "Leer la sección III A · Biblioteca del Congreso de Chile",
+    "otros": [
+      [
+        "Hojear el libro",
+        "https://www.bcn.cl/Books/Apuntes_genealogicos_de_las_familias_Navarro_y_Ocampo/index.html"
+      ]
+    ]
+  },
+  "andesO": {
+    "titulo": "La finca de Anguinán y el nombramiento de 1795",
+    "lugar": "Andes · Universidad Nacional de Salta · notas 51 a 55",
+    "texto": "Juan Amaranto tenía una finca en Anguinán, donde producía vino y cereales. En 1795 renunció a un nombramiento de subdelegado de Hacienda y comandante de armas. En 1798 afrontó un proceso por comercio ilegal de tabaco salteño. En 1809 era alcalde de primer voto en La Rioja.",
+    "nota": "El proceso documenta una acusación. El estudio distingue a Juan Amaranto de su hermano Domingo, comandante de armas en 1811. Identifica a Francisco Antonio como otro de los hermanos.",
+    "enlace": "https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/175/4331?inline=1",
+    "rotulo": "Leer el estudio · buscar Anguinán"
+  },
+  "parentO": {
+    "titulo": "Los hermanos Ortiz de Ocampo",
+    "lugar": "Eduardo R. Saguier · Revista de Historia de América 110 · cuadros I y II",
+    "texto": "El capitán Juan Amaranto y el general Francisco Antonio eran hijos de Andrés Nicolás Ortiz de Ocampo y Bazán y María Aurelia de Villafañe y Dávila. Por esa vía el general era tío abuelo de Benjamina.",
+    "nota": "El cuadro distingue las dos generaciones de Andrés. Para seguir a esta familia importa también distinguir al medio hermano del mismo nombre.",
+    "enlace": "https://bibliotecadigital.inah.gob.mx/janium/Documentos/IPGH/REHIAM_00_0110_1990_P155.pdf#page=33",
+    "rotulo": "Ver los cuadros genealógicos",
+    "otros": [
+      [
+        "Saguier · nota 175",
+        "https://www.er-saguier.org/obras/udhielal/pdfs/Tomo_07/0-BUR-07.pdf#page=30"
+      ]
+    ]
+  },
+  "antiguosO": {
+    "titulo": "De Sevilla a Asunción y La Rioja",
+    "lugar": "Allende Navarro · Apuntes genealógicos de las familias Navarro y Ocampo · secciones I y II, pp. 21–26",
+    "texto": "El autor sitúa el matrimonio del general Andrés Ortiz de Ocampo, sevillano, con Mariana Bazán de Pedraza en Asunción en 1714. Identifica a su hijo Andrés como maestre de campo. Los padres de Mariana se habrían casado en Buenos Aires en 1689.",
+    "nota": "Son referencias bibliográficas para localizar los documentos. El 19 de junio de 1714 corresponde a la aprobación de la información de soltería, sin precisar el día de la boda.",
+    "enlace": "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F55826%2F2%2F180833.pdf&origen=BDigital#page=17",
+    "rotulo": "Consultar las secciones I y II"
+  },
+  "gralO": {
+    "titulo": "Francisco Antonio Ortiz de Ocampo en 1810",
+    "lugar": "Ejército Argentino · Historia del Servicio Religioso",
+    "texto": "Francisco Ortiz de Ocampo estuvo al frente de la Primera Expedición Auxiliadora al Perú en 1810.",
+    "nota": "La fuente militar documenta la expedición. El parentesco con el capitán Juan Amaranto procede de los estudios genealógicos.",
+    "enlace": "https://www.argentina.gob.ar/noticias/29-de-noviembre-dia-del-servicio-religioso-del-ejercito",
+    "rotulo": "Ver la publicación del Ejército"
+  },
+  "boixD": {
+    "titulo": "Los Brizuela y Doria de La Rioja",
+    "lugar": "Roxana Boixadós · Tesis doctoral, Universidad de Buenos Aires, 2003 · cuadro III/3b",
+    "texto": "El cuadro identifica a José Ramón Brizuela y Doria y Solana Villafañe como padres de Francisca Solana. José Ramón fue hijo de Francisco Javier Brizuela y Doria y Rosa del Moral.",
+    "nota": "Ramón también figura como Dávila. La generación y los cónyuges permiten distinguir a las dos Solanas.",
+    "enlace": "https://repositorio.filo.uba.ar/server/api/core/bitstreams/c1087d19-ab96-4ad5-ae8c-9a908fb2897d/content#page=190",
+    "rotulo": "Ver el cuadro de la UBA",
+    "otros": [
+      [
+        "La Rioja en la época de la Independencia · UNLP",
+        "https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.1023/pr.1023.pdf#page=8"
+      ]
+    ]
+  },
+  "ayroloD": {
+    "titulo": "Nicolás Dávila en el cruce de los Andes",
+    "lugar": "Valentina Ayrolo · Quinto Sol, 2022 · notas 37 y 38",
+    "texto": "Los hermanos José Ramón, Nicolás y Miguel Gregorio fueron hijos de Francisco Javier Brizuela y Doria y Rosa del Moral. Nicolás mandó el Batallón de Famatina que llegó a Copiapó en febrero de 1817.",
+    "nota": "Nicolás y Miguel Gregorio eran tíos abuelos de Benjamina por la línea de su madre, Francisca Solana.",
+    "enlace": "https://cerac.unlpam.edu.ar/index.php/quintosol/es/article/view/5891",
+    "rotulo": "Consultar el artículo"
+  },
+  "defEdu67": {
+    "titulo": "Ignacio Eduardo Caino · La partida que nombra a Rosa",
+    "lugar": "Nogoyá, Entre Ríos · Defunciones de 1967 · 19 sep, folio 68, acta 136, imagen 75 de 197, abajo · DGS 108475018",
+    "texto": "La partida dice Ignacio Eduardo Caino, empleado, de 23 años, nacido en Paraná, hijo de Ignacio Caino y Rosa Encarnación Falco y casado con Inés Carolina Rodríguez. Falleció el 18 de septiembre de 1967 en el Sanatorio Urquiza de Nogoyá.",
+    "nota": "El índice automático asignó el número 56. El original dice ciento treinta y seis. En la familia se usan los nombres en el orden Eduardo Ignacio. La partida menciona una lesión, pero no relata las circunstancias del accidente que recuerda la familia.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-MQ7D-CZ8R",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:65RP-KW9H"
+      ],
+      [
+        "Índice del padre",
+        "https://www.familysearch.org/ark:/61903/1:1:65RP-KW9C"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "librosFederal": {
+    "titulo": "Hasta dónde llegan los libros de Federal",
+    "lugar": "Santa Rosa de Lima · FamilySearch · Registros parroquiales de Entre Ríos",
+    "texto": "El visor de esta parroquia ofrece matrimonios de 1909 a 1929. Los tres tomos de bautismos llegan hasta 1921. La historia local recoge la actividad parroquial desde 1903.",
+    "nota": "Para años posteriores hay que recurrir a otros libros. Federal es la residencia recordada por la familia. Paraná es el lugar de nacimiento de su hijo según la partida de Nogoyá. Se desconoce dónde se casaron.",
+    "enlace": "https://www.familysearch.org/es/search/image/index?cc=1974185&owc=W4DN-C19%3A1596512338%3Fcc%3D1974185",
+    "rotulo": "Ver Federal y elegir Santa Rosa de Lima",
+    "otros": [
+      [
+        "Historia de la parroquia · Federal al Día",
+        "https://federalaldia.com.ar/2021/12/12/1936-14-de-diciembre-2021-85-anos-de-nuestra-parroquia-santa-rosa-de-lima/"
+      ],
+      [
+        "Registro Civil de Entre Ríos · FamilySearch",
+        "https://www.familysearch.org/es/search/collection/3006904"
+      ]
+    ]
+  },
+  "distFederal": {
+    "titulo": "Federal en los archivos de Concordia",
+    "lugar": "Federal al Día · 15 sep 2024 · Ley 5169, artículo 3",
+    "texto": "Antes de la creación del departamento Federal en septiembre de 1972, el antiguo distrito Federal pertenecía a Concordia. Hoy lleva el nombre de Francisco Ramírez.",
+    "nota": "En los inventarios históricos conviene buscar por Concordia y por distrito Federal, además de la localidad. La jurisdicción por sí sola no acredita ninguna propiedad.",
+    "enlace": "https://federalaldia.com.ar/2024/09/15/el-departamento-federal-cumple-hoy-52-anos/",
+    "rotulo": "Ver la transcripción del artículo 3",
+    "otros": [
+      [
+        "Mapoteca provincial · Entre Ríos",
+        "https://portal.entrerios.gov.ar/seguridadyjusticia/pf/mapoteca/7721"
+      ]
+    ]
+  },
+  "matHL46": {
+    "titulo": "Benjamina Ocampo y Agustín Herrera · Boda en San Juan",
+    "lugar": "San Juan · Nuestra Señora de la Merced · Matrimonios 1844–1854 · 8 jul 1846 · imagen 77 de 199, arriba a la derecha",
+    "texto": "Agustín Herrera figura como hijo de Francisco Herrera y Casimira Lima. Benjamina, natural de La Rioja, era hija de Amaranto Ocampos y Solana Doria. El nombre de Solana se puede comparar con el de la madrina al final de la partida.",
+    "nota": "El índice automático lee Sabrina. La grafía de Solana al final del acta y las genealogías de los Ocampo permiten resolver la lectura. Esta boda une la familia sanjuanina con la riojana.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HF96-VX",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:6V7Z-DMXR"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "sepHL67": {
+    "titulo": "Agustín Herrera · Sepultura",
+    "lugar": "San Juan · Nuestra Señora de la Merced · Defunciones 1867–1870 · 27 dic 1867 · imagen 32 de 207, primera partida a la derecha",
+    "texto": "La autorización de sepultura del 27 de diciembre identifica a Agustín Herrera como esposo de Benjamina Ocampo y le atribuye unos 47 años.",
+    "nota": "La fecha corresponde al permiso de sepultura. La edad aproximada daría un nacimiento hacia 1820. El bautismo de Juan Agustín en 1815 queda como candidato.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HN32-V",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:6KC9-RPZQ"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matLi09": {
+    "titulo": "Francisco Errera y María Casimira Lima · Matrimonio",
+    "lugar": "San Juan · Nuestra Señora de la Merced · 16 mar 1809 · imagen 254 de 261, primera partida a la derecha",
+    "texto": "El novio era natural de la ciudad de La Rioja, hijo de Andrés Errera y María Lorenza Medina. La novia era natural de San Juan, hija de Xavier Lima y Aurelia Sarmiento.",
+    "nota": "El rótulo del tomo llega a 1808. La partida dice mil ochocientos nueve. En 1846 el apellido del padre de Agustín aparece con H. Coinciden el nombre de ambos padres y la ciudad.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-DW9F-HN",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:6VRH-8LQG"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "indHL15": {
+    "titulo": "Un posible bautismo de Agustín",
+    "lugar": "San Juan · 20 ago 1815 · Índice de bautismos",
+    "texto": "El índice contiene un Juan Agustín Herrera Lima, hijo de Francisco Herrera y Casimira Lima. También aparecen José Teodoro en 1819 y Escolástica de Jesús en 1825.",
+    "nota": "La edad al morir de Agustín difiere unos cinco años de este bautismo. Se deja sin trasladar la fecha a la ficha hasta distinguir a los hermanos.",
+    "enlace": "https://www.familysearch.org/ark:/61903/1:1:XNKK-MRN",
+    "rotulo": "Consultar el índice",
+    "otros": [
+      [
+        "José Teodoro",
+        "https://www.familysearch.org/ark:/61903/1:1:XNKK-SPJ"
+      ],
+      [
+        "Escolástica de Jesús",
+        "https://www.familysearch.org/ark:/61903/1:1:XNKK-QR7"
+      ]
+    ]
+  },
+  "hermanosHerr": {
+    "titulo": "Los hijos de Agustín Herrera y Rosa Carrizo",
+    "lugar": "La Rioja · FamilySearch · Perfiles e índices de bautismo de 1879 a 1895",
+    "texto": "Los perfiles familiares reúnen a María Esther con Amelia Rosa, Elisa, Julio Sixto, Teófilo Julio, Eduardo y Jorge Silvestre. Se conservan los enlaces a los índices para cotejar cada asiento.",
+    "nota": "Estas fechas son de bautismo. La relación de los hermanos se mantiene como dato de índice. El matrimonio de Elisa con Lorenzo Racedo figura el 11 de mayo de 1904.",
+    "enlace": "https://www.familysearch.org/ark:/61903/4:1:KHXD-HHW",
+    "rotulo": "Ver el perfil de Agustín",
+    "otros": [
+      [
+        "Perfil de Rosa Ermelinda",
+        "https://www.familysearch.org/ark:/61903/4:1:KGXM-HJH"
+      ],
+      [
+        "Amelia Rosa",
+        "https://www.familysearch.org/ark:/61903/1:1:XN31-8NB"
+      ],
+      [
+        "Elisa",
+        "https://www.familysearch.org/ark:/61903/1:1:XN31-J5J"
+      ],
+      [
+        "Julio Sixto",
+        "https://www.familysearch.org/ark:/61903/1:1:XNQJ-6JJ"
+      ],
+      [
+        "Teófilo Julio",
+        "https://www.familysearch.org/ark:/61903/1:1:XNQJ-G9B"
+      ],
+      [
+        "Eduardo",
+        "https://www.familysearch.org/ark:/61903/1:1:XNQJ-18D"
+      ],
+      [
+        "Jorge Silvestre",
+        "https://www.familysearch.org/ark:/61903/1:1:XNQV-V5M"
+      ],
+      [
+        "Matrimonio de Elisa",
+        "https://www.familysearch.org/ark:/61903/1:1:XS3H-KJV4"
+      ]
+    ]
   }
 }

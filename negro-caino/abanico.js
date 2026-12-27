@@ -29,7 +29,7 @@ function rememberBranch(id,inherited='negro'){
 rememberBranch('ignacio');
 // El último componente del lugar es el país actual. Una residencia o un apellido
 // no prueban el lugar de nacimiento. La defunción sólo agrega una segunda bandera.
-const flags={Francia:'🇫🇷',Suiza:'🇨🇭',Italia:'🇮🇹',Argentina:'🇦🇷'};
+const flags={Francia:'🇫🇷',Suiza:'🇨🇭',Italia:'🇮🇹',Argentina:'🇦🇷',España:'🇪🇸'};
 function countries(id){
  const events=P[id].eventos||[];
  const country=type=>events.find(e=>e[0]===type)?.[2]?.split(',').pop().trim();

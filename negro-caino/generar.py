@@ -10,6 +10,10 @@ def read(file):
     return (root / file).read_text(encoding="utf8")
 data = json.loads(read("familia.json"))
 sources = json.loads(read("fuentes.json"))
+# Los detalles orales reservados se incluyen en la copia familiar.
+for source in sources.values():
+    if extra := source.pop("nota_local", None):
+        source["nota"] = (source.get("nota", "") + " " + extra).strip()
 people = data["personas"]
 cuaderno = json.loads(read("investigacion.json"))
 revisar(data, sources, cuaderno)
