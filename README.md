@@ -36,7 +36,7 @@ El comando crea otra carpeta con el visor, la [guía de archivos](docs/investiga
 
 Al actualizar `negro-caino/index.html` en `main`, [GitHub Actions](https://github.com/nacho9900/family-tree/actions/workflows/pages.yml) publica ese archivo en GitHub Pages. El enlace es público y permite descargar los datos de la edición compartida. La publicación automática está limitada al repositorio original y queda desactivada en los forks.
 
-- **Árbol** abre el abanico con los colores de las ramas. Se puede ampliar con el trackpad, elegir a una persona, cambiar el centro y revisar sus vínculos, fechas, oficios y documentos.
+- **Árbol** abre el abanico con los colores de las ramas. Usá la rueda del mouse o pellizcá en el trackpad para ampliar sobre una persona. Arrastrá para moverte. Si preferís desplazarte con dos dedos, desactivá **Vista → Zoom con la rueda**. Podés elegir a una persona, cambiar el centro y revisar sus vínculos, fechas, oficios y documentos.
 - **Mapa** permite explorar los puntos y la densidad por hexágonos, distinguir nacimientos de otras menciones y recorrer los lugares asociados con cada persona.
 - **Personajes** reúne historias como las de [Francisco Antonio Ortiz de Ocampo](https://nacho9900.github.io/family-tree/#personajes/francisco-ortiz-de-ocampo) y [sor Leonor de Santa María](https://nacho9900.github.io/family-tree/#personajes/sor-leonor). Podés filtrar por línea directa o colateral, abrir el parentesco con Ignacio, consultar los documentos y copiar el enlace de cada historia.
 - **Fuentes** conserva las lecturas y los enlaces a los originales. Esta edición pública no incluye los escaneos privados de documentos, las credenciales ni enlaces privados a cuentas.

@@ -448,12 +448,23 @@ const fanResize=new ResizeObserver(()=>sizeFan());
 fanResize.observe(viewport);
 fanResize.observe($('fanHeader'));
 window.addEventListener('scroll',()=>{origin=null},{passive:true});
+// El navegador puede enviar la rueda y el deslizamiento vertical como el mismo
+// evento. El pellizco sigue ampliando incluso si se elige desplazar con dos dedos.
+const wheelZoom=$('wheelZoom');
+const wheelPreference='abanico.zoomConRueda';
+try{wheelZoom.checked=localStorage.getItem(wheelPreference)!=='off'}catch{}
+wheelZoom.onchange=()=>{
+ try{localStorage.setItem(wheelPreference,wheelZoom.checked?'on':'off')}catch{}
+};
 viewport.addEventListener('wheel',event=>{
- const unit=event.deltaMode===1?16:event.deltaMode===2?frame.height:1;
  event.preventDefault();
  if(gesture)return;
- if(event.ctrlKey){
-  zoomFan(fanZoom*Math.exp(-event.deltaY*unit*.012),localPoint(event));
+ const unit=event.deltaMode===1?16:event.deltaMode===2?frame.h:1;
+ const vertical=wheelZoom.checked&&!event.shiftKey&&Math.abs(event.deltaY)>Math.abs(event.deltaX);
+ if(event.ctrlKey||vertical){
+  const dy=event.deltaY*unit;
+  const step=event.ctrlKey?-dy*.012:clamp(-dy*.002,.22);
+  zoomFan(fanZoom*Math.exp(step),localPoint(event));
  }else if(fanZoom>1){
   const horizontal=event.shiftKey&&!event.deltaX;
   const dx=horizontal?event.deltaY:event.deltaX,dy=horizontal?0:event.deltaY;

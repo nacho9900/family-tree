@@ -483,16 +483,17 @@ body:has(#map.expanded){overflow:hidden}
  </div>
  <div id="fanSettings" class="fanMenu" aria-label="Opciones de vista" role="group" hidden>
   <label class="pendingControl"><input type="checkbox" id="markPending" checked>Marcar pendientes con rayas</label>
+  <label class="pendingControl"><input type="checkbox" id="wheelZoom" checked>Zoom con la rueda</label>
   <button id="generations">Ver 5 generaciones</button>
   <button data-notebook="links">Revisar vínculos</button>
   <button data-notebook="press">Hemeroteca</button>
   <button data-doc="verd72">Matrimonio Negro y Ravinale · 1872 ↗</button>
-  <p id="zoomHelp">Pellizcá para ampliar. Arrastrá o deslizá dos dedos para moverte. Tocá el porcentaje para volver a encuadrar.</p>
+  <p id="zoomHelp">Usá la rueda o pellizcá sobre la persona que querés ver. Arrastrá para moverte. Si preferís desplazarte con dos dedos, desactivá el zoom con la rueda. Tocá el porcentaje para volver al 100 %.</p>
  </div>
  <div id="fanNotices">
   <div id="studyNotice" hidden>El bautismo documenta a Sara y a sus padres. Los ocho antepasados en estudio dependen de identificar a las parejas de 1912 y 1888. <button class="link" data-center="sara">Ocultar hipótesis</button></div>
  </div>
- <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Pellizcá con el trackpad o usá las teclas más y menos para ampliar o reducir.">
+ <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Usá la rueda, el pellizco del trackpad o las teclas más y menos para ampliar o reducir.">
   <div id="fanSurface"><svg id="chart" role="group" xmlns="http://www.w3.org/2000/svg"></svg></div>
  </div>
  <div id="fanBottom" class="fanRow">
@@ -1410,12 +1411,23 @@ const fanResize=new ResizeObserver(()=>sizeFan());
 fanResize.observe(viewport);
 fanResize.observe($('fanHeader'));
 window.addEventListener('scroll',()=>{origin=null},{passive:true});
+// El navegador puede enviar la rueda y el deslizamiento vertical como el mismo
+// evento. El pellizco sigue ampliando incluso si se elige desplazar con dos dedos.
+const wheelZoom=$('wheelZoom');
+const wheelPreference='abanico.zoomConRueda';
+try{wheelZoom.checked=localStorage.getItem(wheelPreference)!=='off'}catch{}
+wheelZoom.onchange=()=>{
+ try{localStorage.setItem(wheelPreference,wheelZoom.checked?'on':'off')}catch{}
+};
 viewport.addEventListener('wheel',event=>{
- const unit=event.deltaMode===1?16:event.deltaMode===2?frame.height:1;
  event.preventDefault();
  if(gesture)return;
- if(event.ctrlKey){
-  zoomFan(fanZoom*Math.exp(-event.deltaY*unit*.012),localPoint(event));
+ const unit=event.deltaMode===1?16:event.deltaMode===2?frame.h:1;
+ const vertical=wheelZoom.checked&&!event.shiftKey&&Math.abs(event.deltaY)>Math.abs(event.deltaX);
+ if(event.ctrlKey||vertical){
+  const dy=event.deltaY*unit;
+  const step=event.ctrlKey?-dy*.012:clamp(-dy*.002,.22);
+  zoomFan(fanZoom*Math.exp(step),localPoint(event));
  }else if(fanZoom>1){
   const horizontal=event.shiftKey&&!event.deltaX;
   const dx=horizontal?event.deltaY:event.deltaX,dy=horizontal?0:event.deltaY;
