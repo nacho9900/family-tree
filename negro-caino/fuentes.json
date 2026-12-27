@@ -749,7 +749,7 @@
   "mhSara": {
     "titulo": "Sara, Elias y Camila en el árbol familiar",
     "lugar": "MyHeritage · Negro Caino · Familia inmediata",
-    "texto": "La ficha de Sara Zarate, esposa de Juan Negro, identifica a Elias Zarate y Camila Jaime como sus padres. Las fichas de los dos la muestran como hija. Son tres vistas del mismo árbol familiar. La partida de Sara Luisa de 1916 coincide en los tres nombres. Queda por contrastarla con el matrimonio Negro–Zárate. Los tres hijos que se atribuyen a Sara son Norberto Arnaldo, Nancy y Nelson Osvaldo Negro.",
+    "texto": "La ficha de Sara Zarate, esposa de Juan Negro, identifica a Elias Zarate y Camila Jaime como sus padres. Las fichas de los dos la muestran como hija. Son tres vistas del mismo árbol familiar. La partida de Sara Luisa de 1916 coincide en los tres nombres. Queda por cotejar el bautismo con la partida de matrimonio de Sara y Juan. Los tres hijos que se atribuyen a Sara son Norberto Arnaldo, Nancy y Nelson Osvaldo Negro.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage",
     "otros": []
@@ -4347,5 +4347,13 @@
         "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-VS7"
       ]
     ]
+  },
+  "testimonioBodaSara": {
+    "titulo": "Matrimonio de Sara Zárate y Juan Negro",
+    "lugar": "Familia Negro Caino · Testimonio familiar",
+    "texto": "Ignacio confirmó que sus bisabuelos Sara Zárate y Juan Negro se casaron, según le contó su familia.",
+    "nota": "Quedan por documentar la fecha y el lugar de la boda. La partida podría ayudar a identificar a la novia con la niña bautizada en La Carlota en 1916.",
+    "procedencia": "Relato familiar transmitido por Ignacio",
+    "tipo": "testimonio"
   }
 }

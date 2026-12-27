@@ -643,7 +643,7 @@
       "nombre": "Juan Negro",
       "rol": "Bisabuelo de Ignacio",
       "fecha": "n. 1910",
-      "nota": "Ignacio confirmó que Juan era hijo de Giuseppe. Los árboles familiares identifican a Juana Garabello como madre. La defunción de Norberto nombra a Juan como su padre.",
+      "nota": "Juan se casó con Sara Zárate, según el testimonio familiar. Ignacio confirmó que Juan era hijo de Giuseppe. Los árboles familiares identifican a Juana Garabello como madre. La defunción de Norberto nombra a Juan como su padre.",
       "hechos": [
         [
           "1910",
@@ -699,20 +699,22 @@
       "fuentes": [
         "fsSara",
         "testimonioNegro",
-        "testimonioDirecto"
+        "testimonioDirecto",
+        "testimonioBodaSara"
       ]
     },
     "sara": {
       "nombre": "Sara Luisa Zárate",
       "rol": "Bisabuela de Ignacio",
-      "fecha": "1915 · Identificación probable",
-      "nota": "Ignacio confirmó que Sara Zárate era la madre de Norberto. Es muy probable que la Sara Zárate que formó familia con Juan Negro sea Sara Luisa. El bautismo coincide en su nombre y en los dos padres que indicó la familia. El acta de Norberto y el edicto de Nelso nombran a Sara y a Juan, sin el segundo nombre de ella. Falta una partida que conecte ambas etapas de su vida.",
+      "fecha": "1915 · Nacimiento probable",
+      "nota": "La familia confirmó que Sara Zárate se casó con Juan Negro y fue la madre de Norberto. Es muy probable que la niña bautizada como Sara Luisa en La Carlota sea ella. El nombre y los de sus padres coinciden con el árbol familiar. El acta de Norberto y el edicto de Nelso nombran a Sara y a Juan, sin el segundo nombre de ella.",
       "fuentes": [
         "sara16",
         "mhSara",
         "testimonioAR",
         "fsSara",
-        "testimonioDirecto"
+        "testimonioDirecto",
+        "testimonioBodaSara"
       ],
       "eventos": [
         [
@@ -12008,8 +12010,20 @@
         "nor",
         "mhSara",
         "nelso24",
-        "fsSara"
-      ]
+        "fsSara",
+        "testimonioBodaSara"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "",
+          "",
+          [
+            "testimonioBodaSara"
+          ]
+        ]
+      ],
+      "nota": "La familia confirmó de palabra el matrimonio de Juan Negro y Sara Zárate. Se desconocen la fecha y el lugar de la boda."
     },
     {
       "progenitores": [
