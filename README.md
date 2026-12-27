@@ -69,6 +69,14 @@ En la [rama de Ramona Ahumada](https://nacho9900.github.io/family-tree/#ramona-a
 
 También conviene leer los márgenes. En el [bautismo de José Fernando Galván de 1906](https://www.familysearch.org/ark:/61903/3:1:939D-KG5Y-8) se anotaron el nombre de su esposa, la localidad y la fecha de su boda de 1964. El [original de la ficha militar](https://www.familysearch.org/ark:/61903/3:1:3QHJ-SQ2P-2W41) permite corregir la provincia que proponía el índice automático.
 
+### Sara Luisa Zárate y los dos Carmen Jaime
+
+En [la historia de Sara](https://nacho9900.github.io/family-tree/#historia-sara) se pueden cotejar el [matrimonio de febrero de 1912](https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-VS7), el [bautismo de María Adela](https://www.familysearch.org/ark:/61903/3:1:S3HT-6PYS-RMM) y el [de Sara](https://www.familysearch.org/ark:/61903/3:1:S3HY-65H5-T). Elías y Camila eran padrinos de una hija de Pedro y Juana, los padres del novio. Esa coincidencia familiar permite proponer a los [cuatro abuelos](https://nacho9900.github.io/family-tree/#sara-zarate) con identidad probable.
+
+Al buscar una familia que se mudó, compará la clase, el lugar de nacimiento y la oficina de enrolamiento de los hermanos. Revisá la localidad escrita dentro del acta. En el [bautismo de Ricardo Jaime](https://www.familysearch.org/ark:/61903/3:1:S3HY-X389-8XN), el catálogo indica Bell Ville y el manuscrito ubica la ceremonia y el domicilio en Santa Eufemia.
+
+La vista ampliada usa `equivalenciasEnEstudio` para explorar el matrimonio de Ulapes de 1888 y la posibilidad de que el padre de Camila fuera el novio de mayo de 1912. El GEDCOM mantiene esas familias separadas.
+
 ### De Saladillo a Irlanda
 
 La [boda de Santiago Evers y Marcela Brennan](https://nacho9900.github.io/family-tree/#boda-evers) muestra por qué conviene revisar la página entera del diario. El índice separaba a los novios y fechaba el anuncio en 1869. En la [Hemeroteca de la Biblioteca Nacional](https://hemerotecadigital.bn.gob.ar/collection/001197809/prensa/year/1881), el ejemplar 3390 del 26 de junio de 1881 los reúne en las últimas dos líneas de la entrada de San Nicolás. La noticia aporta parroquia y día. El aviso en inglés de [The Standard](https://archive.org/details/TheStandard_BuenosAires_18810626) identifica a James Evers de Saladillo y menciona al mismo celebrante que la partida.

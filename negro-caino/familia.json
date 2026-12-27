@@ -147,6 +147,10 @@
       "ravinale",
       "luigi",
       "maria",
+      "pedroZ",
+      "juanaP",
+      "carmenJ",
+      "teodomiraP",
       "abrahamR",
       "claraS",
       "mauricioG",
@@ -748,6 +752,15 @@
           "sara16"
         ],
         [
+          "La Carlota",
+          "Los cuatro abuelos probables",
+          "La boda de 1912 nombra a Pedro Zárate y Juana Pereira por Elías, y a Carmen S. Jaime y Teodomira Pereira por la novia. En 1914, Elías y Camila aparecen juntos en el bautismo de una hija de Pedro y Juana. El bautismo de Sara nombra a sus padres, sin enumerar a los abuelos.",
+          "zar12",
+          "adelaZ",
+          "sara16",
+          "confZ"
+        ],
+        [
           "4 abr 1938",
           "Nacimiento de Nelso Osvaldo",
           "El edicto de Federal sitúa el nacimiento de su hijo en la provincia de Córdoba y escribe el apellido de Sara con tilde.",
@@ -766,7 +779,12 @@
         "zar12",
         "adelaZ",
         "libSara",
-        "idxZ"
+        "idxZ",
+        "milZ99",
+        "milZ01",
+        "vicZ04",
+        "ricJ06",
+        "histEuf"
       ],
       "identidad": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta."
     },
@@ -1768,72 +1786,55 @@
     "elias": {
       "nombre": "Elías Zárate",
       "rol": "Padre de Sara Luisa · Rama Zárate",
-      "fecha": "La Carlota · 1916",
-      "nota": "El bautismo de Sara Luisa confirma su nombre y el de Camila Jaime. Es probable que sea el novio de 1912, nacido en San Alberto en 1889. Su ficha de 1912 se mantiene separada porque la partida de Sara no enumera a los abuelos.",
+      "fecha": "1889 · San Alberto, Córdoba",
+      "nota": "En el bautismo de Sara figura con Camila Jaime. Probablemente es el novio de 1912, hijo de Pedro Zárate y Juana Pereira. Dos años después, Elías y Camila fueron padrinos de María Adela, hija de una pareja con esos mismos nombres.",
       "fuentes": [
         "sara16",
-        "mhSara"
+        "mhSara",
+        "zar90",
+        "milZ",
+        "zar12",
+        "adelaZ",
+        "confZ",
+        "franZ"
       ],
       "variantes": [
         "Elias /Zarate/"
       ],
       "investigacion": [
-        "zar12",
-        "zar90",
-        "milZ",
-        "adelaZ",
-        "franZ",
         "uMat",
         "hZ99"
       ],
       "hechos": [
         [
-          "31 mar 1916",
-          "Bautismo de Sara Luisa",
-          "La partida identifica a Elías Zárate y Camila Jaime como padres y registra su domicilio familiar en La Carlota.",
+          "1889–1890",
+          "De San Alberto a La Carlota",
+          "El novio de febrero nació el 20 de julio de 1889. El 9 de marzo de 1890 le impusieron óleo y crisma en San Pedro. La ficha de enrolamiento lo sitúa después en La Carlota. La fecha de la ceremonia no es la de su bautismo previo.",
+          "zar90",
+          "milZ",
+          "zar12"
+        ],
+        [
+          "17 feb 1912",
+          "La boda que más coincide",
+          "Los dos novios vivían en La Carlota. La edad de Elías y su lugar de origen concuerdan con la partida de San Pedro. El nombre de la novia es la principal diferencia con los bautismos posteriores.",
+          "zar12",
+          "zar90",
           "sara16"
-        ]
-      ]
-    },
-    "camila": {
-      "nombre": "Camila Jaime",
-      "rol": "Madre de Sara Luisa · Rama Zárate",
-      "fecha": "La Carlota · 1916",
-      "nota": "El sacerdote escribió Camila Jaime en el bautismo de Sara Luisa, igual que en los bautismos de 1913 y 1914. La novia de febrero de 1912 figura como Jamila C. Jaime. Se conserva aparte esa grafía hasta verificar la identidad.",
-      "fuentes": [
-        "sara16",
-        "mhSara"
-      ],
-      "investigacion": [
-        "zar12",
-        "franZ",
-        "adelaZ",
-        "confZ",
-        "jaime92",
-        "idxJaime",
-        "pab93",
-        "wen97",
-        "del19"
-      ],
-      "hechos": [
+        ],
+        [
+          "22 jul 1914",
+          "Padrinos de María Adela",
+          "Elías Zárate y Camila Jaime apadrinaron a la hija de Pedro Zárate y Juana Pereira, los nombres de los padres del novio de 1912.",
+          "adelaZ",
+          "zar12"
+        ],
         [
           "31 mar 1916",
           "Bautismo de Sara Luisa",
           "La partida identifica a Elías Zárate y Camila Jaime como padres y registra su domicilio familiar en La Carlota.",
           "sara16"
         ]
-      ]
-    },
-    "novioZ": {
-      "nombre": "Elías Zarate",
-      "rol": "En estudio · Novio de La Carlota",
-      "estudio": "carlota",
-      "fecha": "20 jul 1889 · San Alberto, Córdoba",
-      "nota": "Tenía 22 años cuando se casó en La Carlota. Coinciden su edad, sus padres y su origen con el asiento de San Pedro y la ficha de enrolamiento. El sacerdote le impuso óleo y crisma el 9 de marzo de 1890, después de un bautismo previo.",
-      "fuentes": [
-        "zar90",
-        "milZ",
-        "zar12"
       ],
       "eventos": [
         [
@@ -1847,20 +1848,51 @@
           ]
         ]
       ],
-      "investigacion": [
-        "franZ",
-        "adelaZ",
-        "confZ"
-      ]
+      "identidad": "El nacimiento y la boda se atribuyen por la identificación probable del padre de Sara con el novio de febrero de 1912."
     },
-    "noviaJ": {
-      "nombre": "Jamila C. Jaime",
-      "rol": "En estudio · Novia de La Carlota",
-      "estudio": "carlota",
+    "camila": {
+      "nombre": "Camila Jaime",
+      "rol": "Madre de Sara Luisa · Rama Zárate",
       "fecha": "Hacia 1890–1891 · Río Cuarto, Córdoba",
-      "nota": "Declaró 21 años al casarse el 17 de febrero de 1912. El nombre en el manuscrito parece Jamila C. Jaime. Es probable que sea la Camila Jaime que aparece en los bautismos de 1913 y 1914 junto a Elías.",
+      "nota": "La madre de Sara figura como Camila Jaime. En la boda de Elías, en 1912, el nombre parece Jamila C. Jaime. Los bautismos de 1913, 1914 y 1916 y las confirmaciones de la misma parroquia permiten proponer que era la misma mujer.",
       "fuentes": [
-        "zar12"
+        "sara16",
+        "mhSara",
+        "zar12",
+        "adelaZ",
+        "confZ",
+        "franZ"
+      ],
+      "investigacion": [
+        "jaime92",
+        "idxJaime",
+        "pab93",
+        "wen97",
+        "del19",
+        "civilRC"
+      ],
+      "hechos": [
+        [
+          "17 feb 1912",
+          "La boda que más coincide",
+          "Los dos novios vivían en La Carlota. La edad de Elías y su lugar de origen concuerdan con la partida de San Pedro. El nombre de la novia es la principal diferencia con los bautismos posteriores.",
+          "zar12",
+          "zar90",
+          "sara16"
+        ],
+        [
+          "22 jul 1914",
+          "Padrinos de María Adela",
+          "Elías Zárate y Camila Jaime apadrinaron a la hija de Pedro Zárate y Juana Pereira, los nombres de los padres del novio de 1912.",
+          "adelaZ",
+          "zar12"
+        ],
+        [
+          "31 mar 1916",
+          "Bautismo de Sara Luisa",
+          "La partida identifica a Elías Zárate y Camila Jaime como padres y registra su domicilio familiar en La Carlota.",
+          "sara16"
+        ]
       ],
       "eventos": [
         [
@@ -1872,46 +1904,74 @@
           ]
         ]
       ],
-      "investigacion": [
-        "franZ",
-        "adelaZ",
-        "confZ",
-        "jaime92",
-        "idxJaime"
-      ]
+      "variantes": [
+        "Jamila C. /Jaime/",
+        "Camila /Jaimes/"
+      ],
+      "identidad": "Río Cuarto es el origen declarado por la novia de febrero de 1912. La identificación con la madre de Sara es probable."
     },
     "pedroZ": {
-      "nombre": "Pedro Zarate",
-      "rol": "En estudio · Padre de Elías",
-      "estudio": "carlota",
-      "fecha": "San Alberto y La Carlota",
-      "nota": "Lo nombran como padre de Elías tanto la partida de San Pedro como el matrimonio de 1912. Un Pedro Zárate y una Juana Pereira aparecen también como padres de María Adela en 1914. Cuatro bautismos en Río Cuarto mencionan a una pareja de estos nombres procedente de La Rioja. La boda de Ulapes de 1888 es una pista sólida, pendiente de confirmar con una partida que reúna a Elías y sus abuelos.",
+      "nombre": "Pedro Zárate",
+      "rol": "Padre de Elías · Identificación probable",
+      "fecha": "San Alberto · Río Cuarto · La Carlota",
+      "nota": "Las partidas de Elías y de María Adela nombran a Pedro y Juana. Los bautismos de cinco hijos en Río Cuarto sitúan el origen de la pareja en La Rioja. Pedro Segundo y Cipriano se enrolaron luego en La Carlota, como Elías. La identificación con los novios de Ulapes sigue en estudio.",
       "fuentes": [
         "zar90",
         "zar12",
-        "milZ"
+        "milZ",
+        "milZ99",
+        "milZ01",
+        "vicZ04",
+        "adelaZ",
+        "hZ01",
+        "hZ99",
+        "hZ97"
       ],
       "investigacion": [
         "uMat",
         "uExp",
-        "hZ97",
-        "hZ99",
-        "hZ01",
         "mj12",
-        "adelaZ",
-        "confZ"
+        "confZ",
+        "censoZ95",
+        "lasa89",
+        "lasa18"
+      ],
+      "variantes": [
+        "Pedro /Zarate/"
+      ],
+      "hechos": [
+        [
+          "1897–1904",
+          "Los padrinos de Río Cuarto",
+          "Lorenzo Lasa apadrinó probablemente a Pedro Segundo en 1899. En 1901 y 1904 aparece con su esposa, Dorotea Arrondo, en los bautismos de Cipriano y Vicenta Dorotea.",
+          "hZ99",
+          "hZ01",
+          "vicZ04"
+        ],
+        [
+          "1914",
+          "Los padrinos de La Carlota",
+          "Al bautizar a María Adela, Pedro y Juana declararon vivir en La Carlota. Los padrinos fueron Elías Zárate y Camila Jaime.",
+          "adelaZ"
+        ]
       ]
     },
     "juanaP": {
       "nombre": "Juana Pereira",
-      "rol": "En estudio · Madre de Elías",
-      "estudio": "carlota",
-      "fecha": "San Alberto y La Carlota",
-      "nota": "En los registros parroquiales figura como Pereira. La ficha de enrolamiento de su hijo escribe Pereyra. En San Pedro también se nombra a Dolores Pereira, madrina de Elías. Cuatro bautismos en Río Cuarto mencionan a una pareja de estos nombres procedente de La Rioja. La boda de Ulapes de 1888 es una pista sólida, pendiente de confirmar con una partida que reúna a Elías y sus abuelos.",
+      "rol": "Madre de Elías · Identificación probable",
+      "fecha": "San Alberto · Río Cuarto · La Carlota",
+      "nota": "Las partidas de Elías y de María Adela nombran a Pedro y Juana. Los bautismos de cinco hijos en Río Cuarto sitúan el origen de la pareja en La Rioja. Pedro Segundo y Cipriano se enrolaron luego en La Carlota, como Elías. La identificación con los novios de Ulapes sigue en estudio.",
       "fuentes": [
         "zar90",
         "zar12",
-        "milZ"
+        "milZ",
+        "milZ99",
+        "milZ01",
+        "vicZ04",
+        "adelaZ",
+        "hZ01",
+        "hZ99",
+        "hZ97"
       ],
       "variantes": [
         "Juana /Pereyra/"
@@ -1919,54 +1979,127 @@
       "investigacion": [
         "uMat",
         "uExp",
-        "hZ97",
-        "hZ99",
-        "hZ01",
         "mj12",
-        "adelaZ",
-        "confZ"
+        "confZ",
+        "censoZ95",
+        "lasa89",
+        "lasa18"
+      ],
+      "hechos": [
+        [
+          "1897–1904",
+          "Los padrinos de Río Cuarto",
+          "Lorenzo Lasa apadrinó probablemente a Pedro Segundo en 1899. En 1901 y 1904 aparece con su esposa, Dorotea Arrondo, en los bautismos de Cipriano y Vicenta Dorotea.",
+          "hZ99",
+          "hZ01",
+          "vicZ04"
+        ],
+        [
+          "1914",
+          "Los padrinos de La Carlota",
+          "Al bautizar a María Adela, Pedro y Juana declararon vivir en La Carlota. Los padrinos fueron Elías Zárate y Camila Jaime.",
+          "adelaZ"
+        ]
       ]
     },
     "carmenJ": {
       "nombre": "Carmen S. Jaime",
-      "rol": "En estudio · Padre de la novia",
-      "estudio": "carlota",
-      "fecha": "Mencionado en 1912",
-      "nota": "El acta de matrimonio de su hija lo nombra junto a Teodomira Pereira. El bautismo de Francisco Javier en Río Cuarto aporta una pista sobre San Javier, Córdoba. La partida de Wenceslao sitúa a una pareja de esos nombres en La Carlota y señala Villa de la Paz como procedencia.",
+      "rol": "Padre de Camila · Identificación probable",
+      "fecha": "San Javier · Río Cuarto · Santa Eufemia",
+      "nota": "Los registros de los hijos sitúan a Carmen y Teodomira en Río Cuarto, La Carlota y Santa Eufemia. En 1897 se precisó su origen en Villa de la Paz, San Javier. No se ha comprobado si este Carmen volvió a casarse en 1912 con María Zárate.",
       "fuentes": [
-        "zar12"
-      ],
-      "investigacion": [
+        "zar12",
         "jaime92",
         "pab93",
         "ete94",
         "ros95",
         "wen97",
+        "delJ99",
         "del19",
+        "milJ91",
+        "milJ96",
+        "milJ01",
+        "milJ03",
+        "evaJ04",
+        "ricJ06"
+      ],
+      "investigacion": [
         "mj12",
+        "idxBell",
         "pj89",
-        "pj94"
+        "pj94",
+        "civilRC"
+      ],
+      "variantes": [
+        "Carmen /Jaime/"
+      ],
+      "hechos": [
+        [
+          "1895–1899",
+          "Una madrina de apellido Zárate",
+          "El nombre Rosario Zárate se repite en los bautismos de María del Rosario, Wenceslao y Delfina. Ya aparecía en la familia Jaime muchos años antes de la boda de Elías.",
+          "ros95",
+          "wen97",
+          "delJ99"
+        ],
+        [
+          "1903–1906",
+          "La familia en Santa Eufemia",
+          "Vicente nació en Santa Eufemia según su enrolamiento. Allí bautizaron a Evaristo y a Ricardo. El último asiento dice expresamente que los padres vivían en Santa Eufemia.",
+          "milJ03",
+          "evaJ04",
+          "ricJ06"
+        ]
       ]
     },
     "teodomiraP": {
       "nombre": "Teodomira Pereira",
-      "rol": "En estudio · Madre de la novia",
-      "estudio": "carlota",
-      "fecha": "Mencionada en 1912",
-      "nota": "En el asiento de matrimonio se lee Teodomira Pereira. En Río Cuarto se documenta a una Teodomira Pereyra junto a Carmen Jaime en 1892. No se conoce un parentesco entre ella y Juana Pereira. La partida de Wenceslao sitúa a una pareja de esos nombres en La Carlota y señala Villa de la Paz como procedencia.",
+      "rol": "Madre de Camila · Identificación probable",
+      "fecha": "San Javier · Río Cuarto · Santa Eufemia",
+      "nota": "Los registros de los hijos sitúan a Carmen y Teodomira en Río Cuarto, La Carlota y Santa Eufemia. En 1897 se precisó su origen en Villa de la Paz, San Javier. La boda de Delfina sugiere que Teodomira había fallecido para 1919. Se desconoce su parentesco con Juana Pereira, si lo hubo.",
       "fuentes": [
-        "zar12"
-      ],
-      "investigacion": [
+        "zar12",
         "jaime92",
         "pab93",
         "ete94",
         "ros95",
         "wen97",
+        "delJ99",
         "del19",
+        "milJ91",
+        "milJ96",
+        "milJ01",
+        "milJ03",
+        "evaJ04",
+        "ricJ06"
+      ],
+      "investigacion": [
         "mj12",
+        "idxBell",
         "pj89",
-        "pj94"
+        "pj94",
+        "civilRC"
+      ],
+      "variantes": [
+        "Teodomira /Pereyra/"
+      ],
+      "hechos": [
+        [
+          "1895–1899",
+          "Una madrina de apellido Zárate",
+          "El nombre Rosario Zárate se repite en los bautismos de María del Rosario, Wenceslao y Delfina. Ya aparecía en la familia Jaime muchos años antes de la boda de Elías.",
+          "ros95",
+          "wen97",
+          "delJ99"
+        ],
+        [
+          "1903–1906",
+          "La familia en Santa Eufemia",
+          "Vicente nació en Santa Eufemia según su enrolamiento. Allí bautizaron a Evaristo y a Ricardo. El último asiento dice expresamente que los padres vivían en Santa Eufemia.",
+          "milJ03",
+          "evaJ04",
+          "ricJ06"
+        ]
       ]
     },
     "pedroU": {
@@ -2139,29 +2272,68 @@
     "marianoM": {
       "nombre": "Mariano Jaime",
       "rol": "En estudio · Padre de Carmen en la boda de mayo",
-      "fecha": "Mencionado en 1912",
+      "fecha": "c. 1826 – 1891",
       "estudio": "mayo12",
-      "nota": "La boda de Carmen lo nombra junto a Rosario Zabala. Las dos bodas del albañil Pablo Jaime dan los mismos nombres. Falta confirmar que fueran los mismos padres.",
+      "nota": "Jornalero, vecino de Río Cuarto. Su defunción lo identifica como viudo de Rosario Zabala e hijo de Ubaldo. El matrimonio de 1858 nombra a una Ferreyra como madre. La conexión con Sara depende de identificar al Carmen que se casó en mayo de 1912.",
       "fuentes": [
-        "mj12"
+        "mj12",
+        "marJ58",
+        "defJ91"
       ],
       "investigacion": [
         "pj89",
         "pj94"
+      ],
+      "variantes": [
+        "Mariano /Jaimes/",
+        "Mariano /Jaymes/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1826",
+          "Córdoba, Argentina",
+          [
+            "defJ91"
+          ]
+        ],
+        [
+          "DEAT",
+          "3 FEB 1891",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "defJ91"
+          ]
+        ]
       ]
     },
     "rosarioM": {
       "nombre": "Rosario Zabala",
       "rol": "En estudio · Madre de Carmen en la boda de mayo",
-      "fecha": "Mencionada en 1912",
+      "fecha": "Casada en 1858 · fallecida antes de 1891",
       "estudio": "mayo12",
-      "nota": "El asiento de mayo nombra a Rosario y Mariano. En los matrimonios de Pablo, posible hermano del novio, el apellido figura como Zabala y Sabala.",
+      "nota": "El acta de 1858 parece decir que Rosario era hija natural de Jesús Sabala. Se conserva esa lectura en la nota sin asignarle padre o madre. Mariano figura viudo en febrero de 1891. La boda de Pablo ya la daba por fallecida en 1889.",
       "fuentes": [
-        "mj12"
+        "mj12",
+        "marJ58",
+        "defJ91"
       ],
       "investigacion": [
         "pj89",
         "pj94"
+      ],
+      "variantes": [
+        "Rosario /Sabala/"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 3 FEB 1891",
+          "",
+          [
+            "defJ91"
+          ]
+        ]
       ]
     },
     "franciscoL": {
@@ -11074,6 +11246,548 @@
         ]
       ],
       "nota_nombre": "En el acta argentina figura como María Palmer. Mary Palmer es la forma que aparece en la probable partida de matrimonio de Milltown."
+    },
+    "mariaZ95": {
+      "nombre": "María Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1895",
+      "fuentes": [
+        "hZ97",
+        "mj12"
+      ],
+      "nota": "El libro señala que ya había recibido un bautismo privado. La novia de mayo de 1912 tenía los mismos padres y una edad compatible. Se conservan las dos identidades por separado.",
+      "eventos": [
+        [
+          "BIRT",
+          "13 MAY 1895",
+          "",
+          [
+            "hZ97"
+          ]
+        ],
+        [
+          "BAPM",
+          "6 OCT 1897",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ97"
+          ]
+        ]
+      ]
+    },
+    "fclaroZ": {
+      "nombre": "Francisco Claro Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1897",
+      "fuentes": [
+        "hZ97"
+      ],
+      "nota": "Los asientos consecutivos 521 y 522 nombran a los mismos padres, de La Rioja, para Francisco Claro y María.",
+      "eventos": [
+        [
+          "BIRT",
+          "12 AUG 1897",
+          "",
+          [
+            "hZ97"
+          ]
+        ],
+        [
+          "BAPM",
+          "6 OCT 1897",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ97"
+          ]
+        ]
+      ]
+    },
+    "pedro2Z": {
+      "nombre": "Pedro Segundo Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1899",
+      "fuentes": [
+        "hZ99",
+        "milZ99",
+        "vicZ04"
+      ],
+      "nota": "Su padrino parece ser Lorenzo Lasa. La clase militar, el lugar y ambos padres coinciden con el bautismo. Se enroló en Villa Carlota.",
+      "eventos": [
+        [
+          "BIRT",
+          "29 JUN 1899",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ99",
+            "milZ99"
+          ]
+        ],
+        [
+          "BAPM",
+          "4 OCT 1899",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ99"
+          ]
+        ]
+      ]
+    },
+    "cipZ": {
+      "nombre": "Cipriano Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1901",
+      "fuentes": [
+        "hZ01",
+        "milZ01",
+        "vicZ04"
+      ],
+      "nota": "Lorenzo Lasa y Dorotea Arrondo fueron sus padrinos. Nació en Río Cuarto y se enroló en La Carlota.",
+      "eventos": [
+        [
+          "BIRT",
+          "11 JUN 1901",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ01",
+            "milZ01"
+          ]
+        ],
+        [
+          "BAPM",
+          "31 AUG 1901",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "hZ01"
+          ]
+        ]
+      ]
+    },
+    "vicDorZ": {
+      "nombre": "Vicenta Dorotea Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1904",
+      "fuentes": [
+        "vicZ04",
+        "hZ01",
+        "lasa89",
+        "lasa18"
+      ],
+      "nota": "El asiento 106 da el origen riojano de sus padres. Sus padrinos fueron Lorenzo Lasa y Dorotea Arrondo, que ya habían apadrinado a Cipriano en 1901.",
+      "eventos": [
+        [
+          "BIRT",
+          "22 JAN 1904",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "vicZ04"
+          ]
+        ],
+        [
+          "BAPM",
+          "24 FEB 1904",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "vicZ04"
+          ]
+        ]
+      ]
+    },
+    "hortZ": {
+      "nombre": "José Hortencio Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "Clase 1907",
+      "fuentes": [
+        "milZ07"
+      ],
+      "nota": "La ficha militar de la clase 1907 lo da como hijo de Pedro Zárate y Juana Pereyra, nacido y enrolado en La Carlota. Se busca su bautismo.",
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1907",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "milZ07"
+          ]
+        ]
+      ],
+      "pista": true
+    },
+    "adelaZ14": {
+      "nombre": "María Adela Zárate",
+      "rol": "Familia de Elías Zárate",
+      "fecha": "n. 1914",
+      "fuentes": [
+        "adelaZ",
+        "confZ",
+        "zar12"
+      ],
+      "nota": "Sus padrinos fueron Elías Zárate y Camila Jaime. En el libro de confirmaciones aparece junto a los hijos de las dos parejas de 1912. Su lugar de nacimiento no figura en el bautismo.",
+      "eventos": [
+        [
+          "BIRT",
+          "27 MAY 1914",
+          "",
+          [
+            "adelaZ"
+          ]
+        ],
+        [
+          "BAPM",
+          "22 JUL 1914",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "adelaZ"
+          ]
+        ]
+      ]
+    },
+    "javierJ": {
+      "nombre": "Francisco Javier Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1891",
+      "fuentes": [
+        "jaime92",
+        "milJ91"
+      ],
+      "nota": "El enrolamiento precisa que nació en Río Cuarto y vivía en La Carlota. Su padrino fue Juan Oviedo.",
+      "eventos": [
+        [
+          "BIRT",
+          "3 DEC 1891",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "jaime92",
+            "milJ91"
+          ]
+        ],
+        [
+          "BAPM",
+          "4 FEB 1892",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "jaime92"
+          ]
+        ]
+      ]
+    },
+    "pabloJ93": {
+      "nombre": "Pablo Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1893",
+      "fuentes": [
+        "pab93"
+      ],
+      "nota": "En su bautismo, los padres, naturales de San Javier, residían en Río Cuarto. Otro Pablo, el albañil casado en 1889, pertenecía a la generación anterior.",
+      "eventos": [
+        [
+          "BIRT",
+          "1 JAN 1893",
+          "",
+          [
+            "pab93"
+          ]
+        ],
+        [
+          "BAPM",
+          "18 MAR 1893",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "pab93"
+          ]
+        ]
+      ]
+    },
+    "eteJ": {
+      "nombre": "Etelvina Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1894",
+      "fuentes": [
+        "ete94"
+      ],
+      "nota": "Su bautismo permite situar a los Jaime en la parroquia de La Carlota en 1894, después de los de Francisco Javier y Pablo en Río Cuarto.",
+      "eventos": [
+        [
+          "BIRT",
+          "5 SEP 1894",
+          "",
+          [
+            "ete94"
+          ]
+        ],
+        [
+          "BAPM",
+          "1 NOV 1894",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "ete94"
+          ]
+        ]
+      ]
+    },
+    "rosJ": {
+      "nombre": "María del Rosario Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1895",
+      "fuentes": [
+        "ros95",
+        "wen97",
+        "delJ99"
+      ],
+      "nota": "Rosario Zárate figura como madrina. El nombre se repite en los bautismos de Wenceslao y Delfina.",
+      "eventos": [
+        [
+          "BIRT",
+          "11 SEP 1895",
+          "",
+          [
+            "ros95"
+          ]
+        ],
+        [
+          "BAPM",
+          "10 OCT 1895",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "ros95"
+          ]
+        ]
+      ]
+    },
+    "wenJ": {
+      "nombre": "Wenceslao Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1896",
+      "fuentes": [
+        "wen97",
+        "milJ96"
+      ],
+      "nota": "La partida indica Villa de la Paz como procedencia de sus padres. Su enrolamiento dice Juárez Celman y Villa Carlota. La ubicación del nacimiento se conserva a escala provincial en el mapa.",
+      "eventos": [
+        [
+          "BIRT",
+          "30 DEC 1896",
+          "Juárez Celman, Córdoba, Argentina",
+          [
+            "wen97",
+            "milJ96"
+          ]
+        ],
+        [
+          "BAPM",
+          "24 MAR 1897",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "wen97"
+          ]
+        ]
+      ]
+    },
+    "delJ": {
+      "nombre": "Delfina Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1898",
+      "fuentes": [
+        "delJ99",
+        "del19",
+        "ros95",
+        "wen97"
+      ],
+      "nota": "Su madrina fue Rosario Zárate. Al casarse el 30 de julio de 1919 en La Carlota declaró 21 años y dio los mismos padres.",
+      "eventos": [
+        [
+          "BIRT",
+          "4 JUN 1898",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "delJ99",
+            "del19"
+          ]
+        ],
+        [
+          "BAPM",
+          "20 APR 1899",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "delJ99"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "30 jul 1919",
+          "Matrimonio en La Carlota",
+          "El primer asiento del libro identifica a Delfina como hija de Carmen Jaime y Teodomira Pereira. La anotación junto a su madre parece indicar que ya había fallecido.",
+          "del19"
+        ]
+      ]
+    },
+    "luisJ": {
+      "nombre": "Luis del Tránsito Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "Clase 1901",
+      "fuentes": [
+        "milJ01"
+      ],
+      "nota": "La clase 1901 apunta al año de nacimiento. La ficha nombra a Carmen Jaime y Teodomira Pereyra y sitúa su nacimiento y enrolamiento en Villa Carlota.",
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1901",
+          "La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "milJ01"
+          ]
+        ]
+      ]
+    },
+    "vicJ": {
+      "nombre": "Vicente Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "Clase 1903",
+      "fuentes": [
+        "milJ03",
+        "ricJ06"
+      ],
+      "nota": "Nació en Santa Eufemia y se enroló en Villa Carlota. La clase 1903 es una referencia aproximada para el nacimiento.",
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1903",
+          "Santa Eufemia, Juárez Celman, Córdoba, Argentina",
+          [
+            "milJ03"
+          ]
+        ]
+      ]
+    },
+    "evaJ": {
+      "nombre": "Evaristo Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1904",
+      "fuentes": [
+        "evaJ04"
+      ],
+      "nota": "El libro está catalogado en Bell Ville, pero el sacerdote escribió Santa Eufemia como lugar de la ceremonia.",
+      "eventos": [
+        [
+          "BIRT",
+          "22 OCT 1904",
+          "",
+          [
+            "evaJ04"
+          ]
+        ],
+        [
+          "BAPM",
+          "27 NOV 1904",
+          "Santa Eufemia, Juárez Celman, Córdoba, Argentina",
+          [
+            "evaJ04"
+          ]
+        ]
+      ]
+    },
+    "ricJ": {
+      "nombre": "Ricardo Jaime",
+      "rol": "Familia de Camila Jaime",
+      "fecha": "n. 1906",
+      "fuentes": [
+        "ricJ06",
+        "confZ"
+      ],
+      "nota": "Sus padres vivían en Santa Eufemia. Hay otro Ricardo Jaime, hijo de María Zárate, en las confirmaciones de La Carlota.",
+      "eventos": [
+        [
+          "BIRT",
+          "19 JAN 1906",
+          "",
+          [
+            "ricJ06"
+          ]
+        ],
+        [
+          "BAPM",
+          "25 MAR 1906",
+          "Santa Eufemia, Juárez Celman, Córdoba, Argentina",
+          [
+            "ricJ06"
+          ]
+        ]
+      ]
+    },
+    "ubaldoJ": {
+      "nombre": "Ubaldo Jaime",
+      "rol": "En estudio · Padre de Mariano",
+      "fecha": "Citado en 1858 y 1891",
+      "estudio": "mayo12",
+      "nota": "Su nombre figura en el matrimonio y la defunción de Mariano, esposo de Rosario Zabala.",
+      "variantes": [
+        "Ubaldo /Jaimes/",
+        "Ubaldo /Yaimes/"
+      ],
+      "fuentes": [
+        "marJ58",
+        "defJ91"
+      ]
+    },
+    "ferreyraJ": {
+      "nombre": "Natividad Ferreyra",
+      "rol": "En estudio · Madre de Mariano",
+      "fecha": "1858 · Lectura probable",
+      "estudio": "mayo12",
+      "nota_nombre": "El nombre parece Natividad. Otro índice de la misma imagen lo transcribe como Trinidad.",
+      "nota": "El apellido se lee Ferreyra. En la defunción de Mariano el lugar reservado al nombre de su madre lleva las iniciales N. N.",
+      "variantes": [
+        "Trinidad /Ferreyra/"
+      ],
+      "fuentes": [
+        "marJ58",
+        "defJ91"
+      ]
+    },
+    "pabloM89": {
+      "nombre": "Pablo Jaime",
+      "rol": "En estudio · Posible hermano de Carmen",
+      "fecha": "Albañil · 1889 y 1894",
+      "estudio": "mayo12",
+      "nota": "Hijo de Mariano Jaime y Rosario Zabala. La segunda boda lo identifica como viudo de Adela Moyano y corrobora los nombres de los padres. La edad declarada varía.",
+      "fuentes": [
+        "pj89",
+        "pj94"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1865",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "pj89",
+            "pj94"
+          ]
+        ]
+      ]
+    },
+    "margM": {
+      "nombre": "Margarita Jaime",
+      "rol": "En estudio · Familia de la boda de mayo",
+      "fecha": "Confirmación · La Carlota",
+      "estudio": "mayo12",
+      "nota": "El asiento 5216 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. La hoja carece de fecha visible.",
+      "fuentes": [
+        "confZ",
+        "mj12"
+      ]
+    },
+    "ricM": {
+      "nombre": "Ricardo Jaime",
+      "rol": "En estudio · Familia de la boda de mayo",
+      "fecha": "Confirmación · La Carlota",
+      "estudio": "mayo12",
+      "nota": "El asiento 5226 indica dos años de edad. Los padres son Carmen Jaime y María Zárate. La hoja carece de fecha visible.",
+      "fuentes": [
+        "confZ",
+        "mj12"
+      ]
     }
   },
   "familias": [
@@ -11399,61 +12113,86 @@
       ],
       "fuentes": [
         "sara16",
-        "mhSara"
+        "mhSara",
+        "zar12",
+        "adelaZ",
+        "confZ",
+        "franZ"
       ],
       "pistas": [
         "franciscoL"
       ],
-      "nota": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta."
+      "nota": "La fecha de nacimiento y el bautismo corresponden a Sara Luisa Zárate. La identificación con Sara Zárate, esposa de Juan Negro, es muy probable y está pendiente de una partida de la vida adulta. La atribución de la boda de febrero de 1912 a los padres de Sara es probable. La novia figura como Jamila C. Jaime.",
+      "eventos": [
+        [
+          "MARR",
+          "17 FEB 1912",
+          "Nuestra Señora de la Merced, La Carlota, Juárez Celman, Córdoba, Argentina",
+          [
+            "zar12",
+            "adelaZ",
+            "sara16"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso · identificación probable"
+      ]
     },
     {
-      "lateral": true,
       "progenitores": [
         "pedroZ",
         "juanaP"
       ],
       "hijos": [
-        "novioZ"
+        "elias",
+        "mariaZ95",
+        "fclaroZ",
+        "pedro2Z",
+        "cipZ",
+        "vicDorZ",
+        "adelaZ14"
       ],
       "fuentes": [
         "zar12",
         "zar90",
-        "milZ"
+        "milZ",
+        "adelaZ",
+        "milZ99",
+        "milZ01",
+        "vicZ04"
+      ],
+      "nota": "La filiación de los novios de febrero de 1912 consta en su matrimonio. El vínculo con Sara depende de la identificación probable de los novios con sus padres.",
+      "pistas": [
+        "hortZ"
       ]
     },
     {
-      "lateral": true,
       "progenitores": [
         "carmenJ",
         "teodomiraP"
       ],
       "hijos": [
-        "noviaJ"
+        "camila",
+        "javierJ",
+        "pabloJ93",
+        "eteJ",
+        "rosJ",
+        "wenJ",
+        "delJ",
+        "luisJ",
+        "vicJ",
+        "evaJ",
+        "ricJ"
       ],
       "fuentes": [
-        "zar12"
-      ]
-    },
-    {
-      "lateral": true,
-      "progenitores": [
-        "novioZ",
-        "noviaJ"
+        "zar12",
+        "jaime92",
+        "wen97",
+        "delJ99",
+        "ricJ06"
       ],
-      "hijos": [],
-      "fuentes": [
-        "zar12"
-      ],
-      "eventos": [
-        [
-          "MARR",
-          "17 FEB 1912",
-          "Nuestra Señora de la Merced, La Carlota, Córdoba, Argentina",
-          [
-            "zar12"
-          ]
-        ]
-      ]
+      "nota": "La filiación de los novios de febrero de 1912 consta en su matrimonio. El vínculo con Sara depende de la identificación probable de los novios con sus padres."
     },
     {
       "lateral": true,
@@ -11512,11 +12251,31 @@
         "rosarioM"
       ],
       "hijos": [
-        "carmenM"
+        "carmenM",
+        "pabloM89"
       ],
       "fuentes": [
-        "mj12"
-      ]
+        "mj12",
+        "marJ58",
+        "defJ91",
+        "pj89",
+        "pj94"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "2 MAR 1858",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "marJ58",
+            "defJ91"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ],
+      "nota": "El apellido de Rosario varía entre Sabala y Zabala. La conexión con el padre de Camila sigue abierta."
     },
     {
       "lateral": true,
@@ -11524,9 +12283,13 @@
         "carmenM",
         "mariaM"
       ],
-      "hijos": [],
+      "hijos": [
+        "margM",
+        "ricM"
+      ],
       "fuentes": [
-        "mj12"
+        "mj12",
+        "confZ"
       ],
       "eventos": [
         [
@@ -13317,12 +14080,26 @@
         "irJ33"
       ],
       "nota": "El acta 62 de 1881 documenta la filiación. La boda de 1830 en Milltown y el bautismo de James en 1833 son atribuciones probables."
+    },
+    {
+      "lateral": true,
+      "progenitores": [
+        "ubaldoJ",
+        "ferreyraJ"
+      ],
+      "hijos": [
+        "marianoM"
+      ],
+      "fuentes": [
+        "marJ58",
+        "defJ91"
+      ],
+      "nota": "La lectura del nombre de la madre es provisional."
     }
   ],
   "equivalenciasEnEstudio": {
-    "elias": "novioZ",
-    "camila": "noviaJ",
     "pedroZ": "pedroU",
-    "juanaP": "juanaU"
+    "juanaP": "juanaU",
+    "carmenJ": "carmenM"
   }
 }

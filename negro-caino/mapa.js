@@ -114,6 +114,7 @@ function mapInfo(p){
  const related=p.area?places.filter(q=>q!==p&&q.country===p.country&&(p.area==='País'||q.area==='País')):[];
  townPanel('<div class="label">'+esc(p.region)+'</div><h2>'+esc(geoLabel(p))+'</h2><div class="geoMeta">'+esc(geoDates(p))+'</div><p>'+esc(p.note)+'</p>'+
   ((p.country==='Irlanda'||p.region.endsWith(' · Irlanda'))?'<button class="link" data-notebook="notes" data-story="historiaIrlanda">Ver el vínculo con Milltown →</button>':'')+
+  (p.refs.some(k=>['sara16','zar12','ricJ06','marJ58','uMat','wen97','mj12','zar90'].includes(k))?'<button class="link" data-notebook="notes" data-story="historiaSara">Ver la rama de Sara Luisa Zárate →</button>':'')+
   (p.refs.includes('matEv81')?'<button class="link" data-notebook="notes" data-story="bodaEvers">Ver el acta de matrimonio de 1881 →</button>':'')+
   section(p.area?p.area+' de nacimiento':'Nacieron acá',p.born)+section('Otros vínculos',others)+
   (related.length?'<div class="section">Otros orígenes en '+esc(p.country)+'</div>'+related.sort(byName).map(q=>townRow(q)).join(''):'')+
