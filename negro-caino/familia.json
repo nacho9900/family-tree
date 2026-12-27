@@ -4443,12 +4443,14 @@
       "fecha": "Salta · Federal · Córdoba",
       "fuentes": [
         "defEdu67",
+        "memOcampoMoral",
+        "matHer78",
         "memFederal",
         "mhFal",
         "mhC",
         "testimonioDirecto"
       ],
-      "nota": "Vivió con Ignacio Caino en Federal. En la defunción de su hijo aparece como Rosa Encarnación Falco. El árbol familiar agrega Ballesteros y la vincula con Gabriel Ángel Falco y María Esther Herrera. La boda de esa pareja está documentada. Aún falta una partida de Rosa que nombre a sus padres.",
+      "nota": "Vivió con Ignacio Caino en Federal. La partida de su hijo la llama Rosa Encarnación Falco. La familia también conserva el recuerdo de los apellidos Ocampo y del Moral. Ambos aparecen entre las abuelas de María Esther Herrera, a quien el árbol familiar identifica como madre de Rosa. Falta una partida de Rosa que nombre a sus padres.",
       "breve": "Rosa Falco",
       "apellido": "Falco Ballesteros",
       "eventos": [
@@ -5339,13 +5341,15 @@
       "fecha": "1884 – 1919",
       "fuentes": [
         "bautEst84",
+        "memOcampoMoral",
+        "matHer78",
         "expFal08",
         "matFal08",
         "defEst19",
         "mhFal",
         "hermanosHerr"
       ],
-      "nota": "La anotación al margen de su bautismo registra su matrimonio con Ángel G. Falco. Su muerte se inscribió un día después de ocurrida. Tanto el expediente de 1908 como el acta de 1919 identifican a sus padres.",
+      "nota": "La anotación al margen de su bautismo registra su matrimonio con Ángel G. Falco. Su muerte se inscribió un día después de ocurrida. Tanto el expediente de 1908 como el acta de 1919 identifican a sus padres. Sus dos abuelas, Benjamina Ocampo y Cesaria del Moral, llevan los apellidos que recuerda la familia.",
       "breve": "María E. Herrera",
       "eventos": [
         [
@@ -5460,6 +5464,7 @@
       "fecha": "San Juan",
       "fuentes": [
         "matHer78",
+        "memOcampoMoral",
         "bautEst84",
         "expFal08",
         "defEst19",
@@ -5490,6 +5495,7 @@
       "fecha": "n. 1861",
       "fuentes": [
         "bautRosa61",
+        "memOcampoMoral",
         "matHer78",
         "bautEst84",
         "expFal08",
@@ -8850,6 +8856,7 @@
       "fecha": "Boda en 1846",
       "fuentes": [
         "matHL46",
+        "memOcampoMoral",
         "sepHL67",
         "matHer78",
         "famOcampo",
@@ -8933,6 +8940,7 @@
       "fecha": "Boda en 1855",
       "fuentes": [
         "matCar55",
+        "memOcampoMoral",
         "bautRosa61",
         "matHer78"
       ],
