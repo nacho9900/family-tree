@@ -105,17 +105,17 @@ dialog .studyLabel{margin:20px 0 6px}
  </div>
  <div id="fanSettings" class="fanMenu" aria-label="Opciones de vista" role="group" hidden>
   <label class="pendingControl"><input type="checkbox" id="markPending" checked>Marcar pendientes con rayas</label>
-  <label class="pendingControl"><input type="checkbox" id="wheelZoom" checked>Zoom con la rueda</label>
+  <label class="pendingControl">Rueda y trackpad<select id="wheelZoom"><option value="auto">Automático</option><option value="on">Zoom vertical</option><option value="off">Desplazar</option></select></label>
   <button id="generations">Ver 5 generaciones</button>
   <button data-notebook="links">Revisar vínculos</button>
   <button data-notebook="press">Hemeroteca</button>
   <button data-doc="verd72">Matrimonio Negro y Ravinale · 1872 ↗</button>
-  <p id="zoomHelp">Usá la rueda o pellizcá sobre la persona que querés ver. Arrastrá para moverte. Si preferís desplazarte con dos dedos, desactivá el zoom con la rueda. Tocá el porcentaje para volver al 100 %.</p>
+  <p id="zoomHelp">Arrastrá o deslizá dos dedos para mover el árbol. Usá la rueda o pellizcá para acercarte. Si el gesto vertical se interpreta mal, elegí «Zoom vertical» o «Desplazar». Tocá el porcentaje para volver al centro.</p>
  </div>
  <div id="fanNotices">
   <div id="studyNotice" hidden>Los padres de Camila siguen como probables. Los ocho antepasados adicionales dependen de identificar a los novios de Ulapes y a Carmen Jaime. <button class="link" data-center="sara">Ocultar hipótesis</button></div>
  </div>
- <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Usá la rueda, el pellizco del trackpad o las teclas más y menos para ampliar o reducir.">
+ <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Arrastrá o usá las flechas para moverte. Usá la rueda, el pellizco o las teclas más y menos para el zoom. Presioná 0 para centrar.">
   <div id="fanSurface"><svg id="chart" role="group" xmlns="http://www.w3.org/2000/svg"></svg></div>
  </div>
  <div id="fanBottom" class="fanRow">
@@ -126,7 +126,7 @@ dialog .studyLabel{margin:20px 0 6px}
   </div>
   <div class="fanBar scale" role="group" aria-label="Zoom del abanico">
    <button id="smaller" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
-   <button id="fit" aria-label="Ajustar a la pantalla" title="Volver al 100 %"><span id="zoomValue">100%</span></button>
+   <button id="fit" aria-label="Ajustar a la pantalla" title="Centrar y volver al 100 %"><span id="zoomValue">100%</span></button>
    <button id="bigger" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></button>
   </div>
  </div>

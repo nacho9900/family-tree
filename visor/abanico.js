@@ -268,6 +268,7 @@ function selectSector(id){
  finishMotion();
  chart.querySelectorAll('[aria-pressed=true]').forEach(g=>g.setAttribute('aria-pressed','false'));
  if(id)chart.querySelectorAll('[data-person="'+CSS.escape(id)+'"]').forEach(g=>g.setAttribute('aria-pressed','true'));
+ copySelection();
 }
 function chooseRoot(){
  const options=Object.keys(P).filter(id=>id===data.raiz||parentsOf(id).length);
@@ -282,36 +283,66 @@ const clamp=(n,limit)=>Math.max(-limit,Math.min(limit,n));
 let offsetX=0,offsetY=0,frameId=0,restTimer=0,gesture=null,displayZoom=0;
 let frame={width:0,height:0,cx:0,cy:0},origin=null;
 
-// Al 700 % el SVG completo puede medir más de 10 000 píxeles físicos.
-// Reutilizar una única copia para desplazar sólo la parte visible durante el
-// gesto. La capa vectorial conserva los botones y vuelve a pintar al detenerse.
-const motion=document.createElement('canvas');
+// El SVG conserva la tipografía, los botones accesibles y la impresión.
+// Durante el gesto, el compositor mueve una textura ya dibujada. No se
+// repintan ni el SVG ni los píxeles del canvas en cada evento de entrada.
+const motion=document.createElement('div'),bitmap=document.createElement('canvas');
+const accent=document.createElementNS(chart.namespaceURI,'svg');
+const selected=document.createElementNS(chart.namespaceURI,'g');
 motion.id='fanMotion';
 motion.setAttribute('aria-hidden','true');
+motion.append(bitmap,accent);
 viewport.append(motion);
-const motionCtx=motion.getContext('2d');
-let snapshot=null,preview=false,revision=0,pendingSnapshot=false;
+let textureReady=false,revision=0,building=false,preview=false;
+bitmap.addEventListener('contextlost',()=>{
+ revision++;textureReady=false;building=false;
+ positionLayers();
+});
+bitmap.addEventListener('contextrestored',prepareMotion);
 function invalidateMotion(){
+ revision++;building=false;textureReady=false;
  finishMotion();
- revision++;snapshot=null;pendingSnapshot=false;
+ accent.replaceChildren(selected);
+ bitmap.width=bitmap.height=1;
+ accent.setAttribute('viewBox',chart.getAttribute('viewBox'));
+ copySelection();
+}
+function copySelection(){
+ const paths=chart.querySelectorAll('[aria-pressed=true] .sector');
+ selected.replaceChildren(...Array.from(paths,path=>path.cloneNode(false)));
+}
+// Una regla :hover sobre los sectores obliga al navegador a volver a
+// dibujar el SVG completo. Sólo el contorno cambia al pasar de persona.
+function outlineEvent(event,kind){
+ accent.querySelector('.'+kind)?.remove();
+ if(event.type.endsWith('out')||(kind==='hover'&&restTimer))return;
+ const group=event.target.closest('g[data-person]');
+ if(!group||(kind==='focus'&&!group.matches(':focus-visible')))return;
+ const border=group.querySelector('.sector').cloneNode(false);
+ border.classList.add(kind);
+ if(kind==='focus')accent.append(border);
+ else accent.prepend(border);
+}
+for(const event of ['pointerover','pointerout','focusin','focusout']){
+ chart.addEventListener(event,e=>outlineEvent(e,event.startsWith('pointer')?'hover':'focus'));
 }
 function prepareMotion(){
- if(!motionCtx||snapshot||pendingSnapshot||Math.max(frame.width,frame.height)*zoomLimit<3600)return;
+ if(textureReady||building||treeView.hidden)return;
  const token=revision;
- pendingSnapshot=true;
- const idle=window.requestIdleCallback||((f)=>setTimeout(f,250));
- idle(async()=>{
+ building=true;
+ async function build(){
   if(token!==revision)return;
-  if(treeView.hidden||restTimer){pendingSnapshot=false;return}
   let src;
   try{
-   const ratio=Math.min(3584/Math.max(artwork.width,artwork.height),Math.sqrt(12000000/(artwork.width*artwork.height)));
-   const cache=document.createElement('canvas');
-   cache.width=Math.round(artwork.width*ratio);cache.height=Math.round(artwork.height*ratio);
+   if(treeView.hidden||restTimer)return;
+   const longest=Math.max(artwork.width,artwork.height);
+   // Acotar el coste en pantallas de alta densidad y árboles pequeños.
+   const pixels=Math.min(3584,Math.ceil(Math.max(frame.width,frame.height)*Math.min(devicePixelRatio,2)*3));
+   const ratio=Math.min(pixels/longest,Math.sqrt(12000000/(artwork.width*artwork.height)));
+   const width=Math.round(artwork.width*ratio),height=Math.round(artwork.height*ratio);
    const copy=chart.cloneNode(true);
    copy.querySelectorAll('[aria-pressed=true]').forEach(g=>g.removeAttribute('aria-pressed'));
-   copy.setAttribute('width',cache.width);copy.setAttribute('height',cache.height);
-   // La imagen SVG independiente necesita también las reglas para texto, rayas y banderas.
+   copy.setAttribute('width',width);copy.setAttribute('height',height);
    const style=document.createElementNS(chart.namespaceURI,'style');
    style.textContent='svg{font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--paper:#f7f5ed;--serif:Georgia,"Times New Roman",serif}'+
     [...document.querySelector('style').sheet.cssRules].filter(r=>r.selectorText?.startsWith('#chart ')).map(r=>r.cssText).join('');
@@ -320,37 +351,42 @@ function prepareMotion(){
    const img=new Image();
    img.src=src;
    await img.decode();
-   if(token!==revision)return;
-   cache.getContext('2d').drawImage(img,0,0,cache.width,cache.height);
-   snapshot=cache;
+   if(token!==revision||treeView.hidden)return;
+   bitmap.width=width;bitmap.height=height;
+   bitmap.getContext('2d').drawImage(img,0,0,width,height);
+   textureReady=true;
+   if(!frameId)positionLayers();
   }catch{
-   // Si el navegador no decodifica el SVG local, seguir con el vector original.
+   // Si falla la copia local, el mismo control de cámara funciona sobre SVG.
+   if(token===revision)bitmap.width=bitmap.height=1;
   }finally{
    if(src)URL.revokeObjectURL(src);
+   if(token===revision)building=false;
   }
- });
-}
-function drawMotion(){
- const {w,h,width,height,cx,cy}=frame;
- const dpr=Math.min(devicePixelRatio,Math.sqrt(4500000/(w*h)));
- const pixelsX=Math.round(w*dpr),pixelsY=Math.round(h*dpr);
- if(motion.width!==pixelsX||motion.height!==pixelsY){
-  motion.width=pixelsX;motion.height=pixelsY;
  }
- motionCtx.setTransform(pixelsX/w,0,0,pixelsY/h,0,0);
- motionCtx.clearRect(0,0,w,h);
- const dw=width*fanZoom,dh=height*fanZoom;
- motionCtx.drawImage(snapshot,cx+offsetX-dw/2,cy+offsetY-dh/2,dw,dh);
- if(!preview){preview=true;viewport.classList.add('preview')}
+ if(window.requestIdleCallback)requestIdleCallback(build,{timeout:350});
+ else setTimeout(build,48);
 }
-function positionVector(){
- surface.style.transform='translate3d('+offsetX+'px,'+offsetY+'px,0) scale('+fanZoom+')';
+function positionFan(layer){
+ layer.style.transform='translate3d('+offsetX+'px,'+offsetY+'px,0) scale('+fanZoom+')';
+}
+function positionLayers(){
+ // Con píxeles suficientes se puede conservar el canvas al soltar. Para
+ // niveles de detalle superiores, volver al vector a la resolución nativa.
+ const cached=textureReady&&(!!restTimer||frame.width*fanZoom*devicePixelRatio<=bitmap.width);
+ if(preview!==cached){
+  preview=cached;
+  viewport.classList.toggle('fanCached',preview);
+ }
+ positionFan(motion);
+ // El SVG también resuelve el foco y los títulos cuando el puntero está quieto.
+ if(!preview||!restTimer)positionFan(surface);
 }
 function finishMotion(){
- if(!preview)return;
- positionVector();
- viewport.classList.remove('preview');
- preview=false;
+ clearTimeout(restTimer);
+ restTimer=0;
+ viewport.classList.remove('moving');
+ positionLayers();
 }
 function localPoint(e){
  origin??=viewport.getBoundingClientRect();
@@ -396,50 +432,65 @@ function sizeFan(reset=false){
  const cx=w/2,cy=top+(h-top-bottom)/2;
  const ratio=frame.width?width/frame.width:1;
  frame={width,height,cx,cy,w,h};
- surface.style.width=width+'px';surface.style.height=height+'px';
- surface.style.left=(cx-width/2)+'px';surface.style.top=(cy-height/2)+'px';
+ for(const layer of [surface,motion]){
+  layer.style.width=width+'px';layer.style.height=height+'px';
+  layer.style.left=(cx-width/2)+'px';layer.style.top=(cy-height/2)+'px';
+ }
  if(reset){fanZoom=1;offsetX=0;offsetY=0}
- else{offsetX*=ratio;offsetY*=ratio}
+ else{
+  offsetX=clamp(offsetX*ratio,panLimit(width*fanZoom,w));
+  offsetY=clamp(offsetY*ratio,panLimit(height*fanZoom,h));
+ }
  if(frameId)cancelAnimationFrame(frameId);
  paintFan();
  prepareMotion();
 }
 function paintFan(){
  frameId=0;
- if(snapshot&&restTimer&&$('panel').hidden&&fanZoom>2&&Math.max(frame.width,frame.height)*fanZoom>3600){
-  drawMotion();
- }else if(preview)finishMotion();
- else positionVector();
+ positionLayers();
+ const displaced=fanZoom>1||offsetX!==0||offsetY!==0;
+ if(displaced!==awayFromHome){
+  awayFromHome=displaced;
+  viewport.classList.toggle('zoomed',displaced);
+ }
  if(displayZoom===fanZoom)return;
- if((displayZoom>1)!==(fanZoom>1))viewport.classList.toggle('zoomed',fanZoom>1);
  if(!displayZoom||((displayZoom<=1)!==(fanZoom<=1)))$('smaller').disabled=fanZoom<=1;
  if(!displayZoom||((displayZoom>=zoomLimit)!==(fanZoom>=zoomLimit)))$('bigger').disabled=fanZoom>=zoomLimit;
  const pct=Math.round(100*fanZoom)+'%';
  if(zoomValue.textContent!==pct)zoomValue.textContent=pct;
  displayZoom=fanZoom;
 }
-let lastMove=0;
+let lastMove=0,awayFromHome=false;
 function restFan(){
- const wait=170-(performance.now()-lastMove);
+ const wait=150-(performance.now()-lastMove);
  if(wait>0){restTimer=setTimeout(restFan,wait);return}
- restTimer=0;
+ // Una pausa con el botón apretado sigue siendo parte del mismo arrastre.
+ if(pointers.size||gesture)return;
  finishMotion();
- viewport.classList.remove('moving');
  prepareMotion();
 }
+function releaseFan(){
+ if(!restTimer||pointers.size||gesture)return;
+ clearTimeout(restTimer);
+ restFan();
+}
+// Permite desplazar incluso al 100 % y mantiene una parte del dibujo a la vista.
+function panLimit(size,available){
+ return size/2-Math.min(size,available)*.1;
+}
 function moveFan(x,y,zoom=fanZoom){
- // Cada borde sigue al alcance del usuario sin perder el dibujo fuera del lienzo.
- x=clamp(x,frame.width*(zoom-1)/2);y=clamp(y,frame.height*(zoom-1)/2);
+ x=clamp(x,panLimit(frame.width*zoom,frame.w));
+ y=clamp(y,panLimit(frame.height*zoom,frame.h));
  if(fanZoom===zoom&&offsetX===x&&offsetY===y)return;
  offsetX=x;offsetY=y;fanZoom=zoom;
- if(frameId)return;
  lastMove=performance.now();
  if(!restTimer){
   viewport.classList.add('moving');
-  restTimer=setTimeout(restFan,180);
+  restTimer=setTimeout(restFan,155);
  }
- frameId=requestAnimationFrame(paintFan);
+ if(!frameId)frameId=requestAnimationFrame(paintFan);
 }
+function fitFan(){wheelMode='';moveFan(0,0,1)}
 function zoomFan(value,point={x:0,y:0},to=point){
  const zoom=Math.min(zoomLimit,Math.max(1,value)),ratio=zoom/fanZoom;
  moveFan(to.x-(point.x-offsetX)*ratio,to.y-(point.y-offsetY)*ratio,zoom);
@@ -448,27 +499,44 @@ const fanResize=new ResizeObserver(()=>sizeFan());
 fanResize.observe(viewport);
 fanResize.observe($('fanHeader'));
 window.addEventListener('scroll',()=>{origin=null},{passive:true});
-// El navegador puede enviar la rueda y el deslizamiento vertical como el mismo
-// evento. El pellizco sigue ampliando incluso si se elige desplazar con dos dedos.
+// El navegador entrega tanto la rueda como el deslizamiento de dos dedos
+// mediante WheelEvent. Decidir una sola vez por gesto, incluida su inercia.
 const wheelZoom=$('wheelZoom');
 const wheelPreference='abanico.zoomConRueda';
-try{wheelZoom.checked=localStorage.getItem(wheelPreference)!=='off'}catch{}
+let wheelMode='',wheelTime=-Infinity;
+try{
+ const stored=localStorage.getItem(wheelPreference);
+ if(stored==='on'||stored==='off')wheelZoom.value=stored;
+}catch{}
 wheelZoom.onchange=()=>{
- try{localStorage.setItem(wheelPreference,wheelZoom.checked?'on':'off')}catch{}
+ wheelMode='';
+ try{localStorage.setItem(wheelPreference,wheelZoom.value)}catch{}
 };
+function wheelAction(event){
+ if(event.ctrlKey||event.metaKey){wheelMode='';return 'pinch'}
+ if(event.shiftKey){wheelMode='';return 'pan'}
+ const now=performance.now();
+ if(!wheelMode||now-wheelTime>160){
+  const notch=event.deltaMode!==0||Math.abs(event.deltaY)>=40||Math.abs(event.wheelDeltaY)===120;
+  const zoom=wheelZoom.value==='on'||(wheelZoom.value==='auto'&&notch);
+  wheelMode=zoom&&!event.deltaX?'zoom':'pan';
+ }
+ wheelTime=now;
+ return wheelMode;
+}
 viewport.addEventListener('wheel',event=>{
  event.preventDefault();
- if(gesture)return;
+ if(gesture||(!event.deltaX&&!event.deltaY))return;
  const unit=event.deltaMode===1?16:event.deltaMode===2?frame.h:1;
- const vertical=wheelZoom.checked&&!event.shiftKey&&Math.abs(event.deltaY)>Math.abs(event.deltaX);
- if(event.ctrlKey||vertical){
-  const dy=event.deltaY*unit;
-  const step=event.ctrlKey?-dy*.012:clamp(-dy*.002,.22);
-  zoomFan(fanZoom*Math.exp(step),localPoint(event));
- }else if(fanZoom>1){
+ const mode=wheelAction(event);
+ if(mode==='pan'){
   const horizontal=event.shiftKey&&!event.deltaX;
   const dx=horizontal?event.deltaY:event.deltaX,dy=horizontal?0:event.deltaY;
   moveFan(offsetX-dx*unit,offsetY-dy*unit);
+ }else{
+  const dy=event.deltaY*unit;
+  const step=mode==='pinch'?-dy*.012:clamp(-dy*.002,.22);
+  zoomFan(fanZoom*Math.exp(step),localPoint(event));
  }
 },{passive:false});
 
@@ -484,7 +552,7 @@ viewport.addEventListener('gesturechange',e=>{
  const target=Math.min(zoomLimit,Math.max(1,zoom*e.scale));
  moveFan(anchor.x-(anchor.x-x)*target/zoom,anchor.y-(anchor.y-y)*target/zoom,target);
 },{passive:false});
-viewport.addEventListener('gestureend',e=>{e.preventDefault();gesture=null},{passive:false});
+viewport.addEventListener('gestureend',e=>{e.preventDefault();gesture=null;releaseFan()},{passive:false});
 
 const pointers=new Map();
 let dragged=false;
@@ -494,12 +562,11 @@ function pinch(){
 }
 viewport.addEventListener('pointerdown',e=>{
  if(e.button!==0||pointers.size>=2)return;
- if(!pointers.size)dragged=false;
+ if(!pointers.size){dragged=false;wheelMode=''}
+ // Capturar desde el inicio, aunque el cursor cruce el borde o un control.
+ viewport.setPointerCapture(e.pointerId);
  pointers.set(e.pointerId,localPoint(e));
- if(pointers.size===2){
-  dragged=true;
-  for(const pointer of pointers.keys())viewport.setPointerCapture(pointer);
- }
+ if(pointers.size===2)dragged=true;
 });
 viewport.addEventListener('pointermove',e=>{
  const old=pointers.get(e.pointerId);
@@ -514,14 +581,16 @@ viewport.addEventListener('pointermove',e=>{
   return;
  }
  const dx=pos.x-old.x,dy=pos.y-old.y;
- if(gesture||fanZoom<=1||(!dragged&&Math.hypot(dx,dy)<4))return;
- if(!dragged)viewport.setPointerCapture(e.pointerId);
+ if(gesture||(!dragged&&Math.hypot(dx,dy)<4))return;
  dragged=true;
  pointers.set(e.pointerId,pos);
  moveFan(offsetX+dx,offsetY+dy);
 });
-function endPointer(e){pointers.delete(e.pointerId)}
-for(const event of ['pointerup','pointercancel','lostpointercapture','pointerleave']){
+function endPointer(e){
+ if(e.type==='lostpointercapture'&&e.target!==viewport)return;
+ if(pointers.delete(e.pointerId))releaseFan();
+}
+for(const event of ['pointerup','pointercancel','lostpointercapture']){
  viewport.addEventListener(event,endPointer);
 }
 // Algunos motores consideran también el hueco interior del arco al pulsar
@@ -547,19 +616,20 @@ viewport.addEventListener('click',e=>{
  $('panel').classList.toggle('onTop',e.clientY>rect.top+rect.height*.54&&rect.width<=700);
  person(id);
 });
-window.addEventListener('blur',()=>{gesture=null;pointers.clear()});
+window.addEventListener('blur',()=>{gesture=null;pointers.clear();releaseFan()});
 viewport.addEventListener('keydown',e=>{
  if(e.ctrlKey||e.metaKey||e.altKey)return;
  const step=e.shiftKey?120:48;
  const arrows={ArrowRight:[-step,0],ArrowLeft:[step,0],ArrowDown:[0,-step],ArrowUp:[0,step]};
  if(e.key==='+'||e.key==='=')zoomFan(fanZoom+.5);
  else if(e.key==='-')zoomFan(fanZoom-.5);
- else if(e.key==='0')zoomFan(1);
- else if(fanZoom>1&&arrows[e.key])moveFan(offsetX+arrows[e.key][0],offsetY+arrows[e.key][1]);
+ else if(e.key==='0')fitFan();
+ else if(arrows[e.key])moveFan(offsetX+arrows[e.key][0],offsetY+arrows[e.key][1]);
  else return;
  e.preventDefault();
 });
 function showFan(id=data.raiz,study=false){
+ wheelMode='';
  nearbyOnly=false;
  exploreStudy=study;
  fanRoot=id;
@@ -581,7 +651,7 @@ $('markPending').onchange=e=>{
 };
 $('smaller').onclick=()=>zoomFan(fanZoom-.5);
 $('bigger').onclick=()=>zoomFan(fanZoom+.5);
-$('fit').onclick=()=>zoomFan(1);
+$('fit').onclick=fitFan;
 chart.addEventListener('keydown',e=>{
  const target=e.target.closest('[data-person]');
  if(target&&(e.key==='Enter'||e.key===' ')){

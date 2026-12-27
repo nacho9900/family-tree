@@ -7,22 +7,24 @@
 #tree.expanded{position:fixed;inset:0;z-index:10;height:100dvh}
 .canvas,#viewport{position:absolute;inset:0}
 .canvas{background:radial-gradient(#8f927320 .85px,transparent 1px) center/19px 19px}
-#viewport{overflow:hidden;overflow:clip;contain:strict;overflow-anchor:none;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#viewport{cursor:grab;overflow:hidden;overflow:clip;contain:strict;overflow-anchor:none;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 #viewport:focus-visible{outline:2px solid #59796f;outline-offset:-2px}
-#fanSurface{position:absolute;transform-origin:50% 50%}
-#viewport.moving #fanSurface{will-change:transform}
-#fanMotion{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
-#viewport.preview #fanMotion{opacity:1}
-#viewport.preview #fanSurface{opacity:0;will-change:auto}
-#viewport.zoomed{cursor:grab}
-#viewport.zoomed:active,#viewport.zoomed:active #chart g{cursor:grabbing}
+#fanSurface,#fanMotion{position:absolute;transform-origin:50% 50%}
+#fanMotion{pointer-events:none;contain:strict;will-change:transform}
+#fanMotion canvas,#fanMotion svg{position:absolute;inset:0;width:100%;height:100%}
+#fanMotion .sector{fill:none;stroke:#102e27;stroke-width:5;stroke-linejoin:round}
+#fanMotion .hover{stroke:#44645a;stroke-width:3.8}
+#fanMotion .focus{stroke:#bc532e}
+#viewport.moving .hover{display:none}
+#fanMotion canvas{opacity:0;transform:translateZ(0)}
+#viewport.fanCached #fanMotion canvas{opacity:1}
+#viewport.fanCached #fanSurface{opacity:0}
+#viewport.moving #chart,#viewport.moving #chart .sector{pointer-events:none}
+#viewport:active,#viewport:active #chart g{cursor:grabbing}
 #chart{display:block;width:100%;height:100%;overflow:visible}
 #chart.clean .pending{display:none}
 #chart g[data-person]{cursor:pointer;outline:none}
 #chart .sector{stroke:var(--paper);stroke-width:3.4;stroke-linejoin:round;pointer-events:visibleFill}
-#viewport:not(.moving) #chart g:hover .sector{stroke:#44645a;stroke-width:3.8}
-#chart g[aria-pressed=true] .sector{stroke:#102e27;stroke-width:5}
-#chart g:focus-visible .sector{stroke:#bc532e;stroke-width:5}
 #chart text,#chart .ornament{pointer-events:none;text-anchor:middle}
 #chart text{font-family:var(--serif)}
 #chart text.flag,.countryInfo b{font-family:"Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif;font-weight:normal}
@@ -63,6 +65,7 @@
 #fanSettings button,.pendingControl,#legend button{padding:9px 10px;width:100%;text-align:left;border-radius:8px}
 .pendingControl{cursor:pointer;gap:9px}
 .pendingControl input{width:16px;height:16px;accent-color:var(--pine);margin:0}
+#wheelZoom{max-width:58%;width:auto;height:auto;margin-left:auto;border:1px solid var(--rule);border-radius:7px;padding:4px;background:var(--card);color:var(--pine);font:inherit}
 #zoomHelp{border-top:1px solid var(--rule);margin:6px 10px 3px;padding-top:10px;font-size:13px;color:var(--muted)}
 #fanBranchMenu{left:var(--inset);bottom:calc(var(--inset) + 54px);width:368px}
 #fanBranchMenu .label{padding:9px 9px 6px}
@@ -139,6 +142,7 @@
  #fanTitle{visibility:visible!important}
  #fanSurface{position:static;width:100%!important;height:auto!important;transform:none!important;opacity:1!important}
  #fanMotion{display:none!important}
+ #chart g[aria-pressed=true] .sector{stroke:#102e27;stroke-width:5}
  #chart{height:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}
  .fanBar,#fanBottom,.fanMenu,#fanNotices,#back{display:none!important}
 }
