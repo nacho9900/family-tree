@@ -3665,8 +3665,8 @@
     "titulo": "Los pastores irlandeses del Salado",
     "lugar": "Saladillo · 1869–1870 · Universidad Nacional de La Plata",
     "texto": "En 1869 se contaban 150 irlandeses e hijos de irlandeses entre los 7.341 habitantes del partido de Saladillo. En 1870 había 1.907.500 ovejas y 149.814 vacunos. El estudio describe las formas de trabajo y de asociación entre pastores y propietarios.",
-    "nota": "María Eugenia Cruset, «La inmigración irlandesa en la frontera del Salado, Argentina», Anuario del Instituto de Historia Argentina, 21 (1), e136, 2021. Las cifras dan contexto al oficio de Santiago. Su presencia en Saladillo está documentada en las partidas familiares desde 1884.",
-    "enlace": "https://portal.amelica.org/ameli/jatsRepo/79/792180012/html/index.html",
+    "nota": "María Eugenia Cruset, «La inmigración irlandesa en la frontera del Salado, Argentina», Anuario del Instituto de Historia Argentina, 21 (1), e139, 2021. Las cifras dan contexto al oficio de Santiago. Su presencia en Saladillo está documentada en las partidas familiares en 1884.",
+    "enlace": "https://www.anuarioiha.fahce.unlp.edu.ar/article/download/aihae139/14136?inline=1",
     "rotulo": "Leer el estudio de María Eugenia Cruset"
   },
   "irCenso": {
@@ -3683,5 +3683,103 @@
       ]
     ],
     "lectura_original": true
+  },
+  "bodaEv81": {
+    "titulo": "La boda de Santiago y Marcela en La Prensa",
+    "lugar": "Buenos Aires · La Prensa · domingo 26 jun 1881 · n.º 3390 · portada, última columna",
+    "texto": "La sección «Casamientos y bautismos» recoge las ceremonias celebradas en las iglesias de la capital. En el apartado «Casamientos» se lee «San Nicolás—Día 24—Santiago Evers, irlandés, estanciero, con Marcela Berennon, argentina».",
+    "nota": "La fecha de la boda es el viernes 24 de junio de 1881. La cabecera y la columna pertenecen a la misma página. El índice automático fecha el ejemplar en 1869 y separa los nombres de la pareja. La coincidencia de los nombres, las nacionalidades y la cronología con los registros familiares permite atribuir la noticia a los padres de María Iver. El diario no identifica a los padres de los novios.",
+    "lectura_original": true,
+    "procedencia": "Biblioteca Nacional Mariano Moreno · Hemeroteca Digital · La Prensa · BNA S001197809 18810626 N3390",
+    "enlace": "https://hemerotecadigital.bn.gob.ar/render.php?url=001197809/1881/BNA_S001197809_18810626N3390.pdf&system=001197809",
+    "rotulo": "Ver la portada original en la Biblioteca Nacional (PDF, 31 MB)",
+    "otros": [
+      [
+        "Hemeroteca · junio de 1881 · n.º 3390",
+        "https://hemerotecadigital.bn.gob.ar/collection/001197809/prensa/year/1881"
+      ],
+      [
+        "Índice de prensa · Santiago Evers",
+        "https://www.myheritage.es/research/collection/argentina-names-stories-in-newspapers-from-oldnewscom/colid-12044?itemId=114199551-&action=showRecord"
+      ],
+      [
+        "Índice de prensa · Marcela",
+        "https://www.myheritage.es/research/collection/argentina-names-stories-in-newspapers-from-oldnewscom/colid-12044?itemId=114199550-&action=showRecord"
+      ]
+    ]
+  },
+  "sanNico81": {
+    "titulo": "San Nicolás de Bari · los libros de 1881",
+    "lugar": "Ciudad de Buenos Aires · Matrimonios del 24 jun 1881",
+    "texto": "En la colección parroquial de Capital Federal, San Nicolás de Bari pasa de Matrimonios 1871–1880 a Matrimonios 1890–1902. El inventario de copias del Museo del Registro Civil abarca 1858–1885, tomos 559 a 576. La lista de enlaces incluye el tomo 574 de 1882, pero no identifica el de 1881.",
+    "nota": "Buscar el asiento del 24 de junio de 1881 por fecha y parroquia entre los duplicados de la Arquidiócesis de Buenos Aires. Comprobar los nombres y el origen de los padres, los testigos y las firmas. Si falta ese año, consultar el archivo de la parroquia. El salto del catálogo no demuestra que se haya perdido el libro.",
+    "enlace": "https://www.familysearch.org/en/search/image/index?owc=MDBG-GM9%3A311514201%2C322404101%3Fcc%3D1974184&cc=MDBJ-5TL:311514201?cc=1974184",
+    "rotulo": "Ver años disponibles en San Nicolás de Bari",
+    "otros": [
+      [
+        "Inventario de los duplicados · Museo del Registro Civil",
+        "https://apellidositalianos.com.ar/museo-del-registro-civil-libros-parroquiales-anteriores-a-1886.html"
+      ],
+      [
+        "Buscar duplicados de la Arquidiócesis en FamilySearch",
+        "https://www.familysearch.org/es/records/images/search-results?creator=Arquidi%C3%B3cesis+de+Buenos+Aires&pageSize=100"
+      ],
+      [
+        "Archivo parroquial · guía del Arzobispado, pág. 3",
+        "https://www.arzbaires.org.ar/descarga/TramitesNotariaGeneral.pdf#page=3"
+      ],
+      [
+        "Índice de matrimonios · MyHeritage",
+        "https://www.myheritage.es/research/collection/argentina-marriages-1722-1911/colid-30083"
+      ]
+    ]
+  },
+  "sitioNico": {
+    "titulo": "La parroquia que estaba donde hoy se alza el Obelisco",
+    "lugar": "Ciudad de Buenos Aires · San Nicolás de Bari",
+    "texto": "El templo de San Nicolás de Bari se encontraba en el lugar que ocupa el Obelisco. Allí se celebró la última misa en agosto de 1931, medio siglo después de la boda de Santiago y Marcela.",
+    "nota": "El diario indica la parroquia. Queda por ver si el asiento especifica el templo o una capilla. La ubicación histórica permite interpretar el punto de Buenos Aires en el mapa.",
+    "enlace": "https://buenosaires.gob.ar/espacio-publico/paisaje-urbano/historia-del-obelisco",
+    "rotulo": "Leer la historia del Obelisco · Gobierno de la Ciudad"
+  },
+  "juanPEv82": {
+    "titulo": "Juan Pedro Evers · un bautismo anterior al de María",
+    "lugar": "Saladillo · 27 nov 1882 · referencia 1055 · lote G00979-9 · microfilm 1105462",
+    "texto": "El índice de bautismos de Argentina registra a Juan Pedro Evers en Saladillo, hijo de Santiago Everz y Micaela Breunan. La fecha corresponde al bautismo. La ficha no da fecha de nacimiento.",
+    "nota": "El apellido del padre, el de la madre, la parroquia y el intervalo encajan con la familia. Santiago Francisco figura como tercer hijo en 1887. El árbol colaborativo identifica a Juan Pedro como hermano de María, pero hay que leer el asiento 1055 para comprobar si la madre figura como Micaela o Marcela.",
+    "enlace": "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082?itemId=1860077-M&action=showRecord",
+    "rotulo": "Consultar la transcripción del bautismo",
+    "otros": [
+      [
+        "Árbol colaborativo · Juan Pedro Evers",
+        "https://familysearch.org/ark:/61903/4:1:G5TG-Q4Y"
+      ],
+      [
+        "Árbol colaborativo · Marcela Brenan",
+        "https://familysearch.org/ark:/61903/4:1:KGR6-9GW"
+      ],
+      [
+        "Árbol colaborativo · Santiago Evers",
+        "https://familysearch.org/ark:/61903/4:1:G5TL-1BC"
+      ],
+      [
+        "Saladillo · el libro del bautismo de María de 1884",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-X989-WZP"
+      ]
+    ]
+  },
+  "civEv": {
+    "titulo": "Dónde buscar a los abuelos de Miguel y Tomás",
+    "lugar": "Provincia de Buenos Aires · Ley 2114 de 1888 · art. 42, inc. 5",
+    "texto": "La ley provincial pedía que se anotaran en las partidas civiles de nacimiento los nombres y apellidos de los abuelos paternos y maternos. Dos búsquedas posibles son Miguel, del 21 de julio de 1891, y Tomás, del 23 de agosto de 1894.",
+    "nota": "Revisar Lobos y Saladillo con las grafías Evers, Ivers, Iver e Ibar. Los bautismos permiten acotar las fechas, pero no conocemos el partido de inscripción civil. No se han solicitado partidas.",
+    "enlace": "https://normas.gba.gob.ar/documentos/0ZeyKCqV.pdf#page=7",
+    "rotulo": "Ver la ley de 1888 · página impresa 362",
+    "otros": [
+      [
+        "Partidas del Registro Provincial de las Personas",
+        "https://gba.gob.ar/registrodelaspersonas/solicitud_de_partidas_online"
+      ]
+    ]
   }
 }

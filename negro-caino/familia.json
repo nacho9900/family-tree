@@ -10030,8 +10030,9 @@
       "nombre": "Santiago Evers",
       "rol": "Padre de María Iver",
       "fecha": "Westmeath · Irlanda",
-      "nota": "Pastor irlandés, padre de María. En el bautismo de Santiago Francisco el sacerdote precisó el condado de Westmeath, en la provincia de Leinster. Su apellido aparece como Evers, Ivers, Ibar e Iver. Se desconoce la localidad exacta.",
+      "nota": "Oriundo del condado de Westmeath, en Leinster, Irlanda. La Prensa lo llamó estanciero al anunciar su boda con Marcela en 1881. El bautismo de su hijo Santiago Francisco lo describe como pastor en 1887. Desconocemos el pueblo de origen y el nombre de sus padres.",
       "fuentes": [
+        "bodaEv81",
         "maria84",
         "santEv87",
         "evers89",
@@ -10098,6 +10099,9 @@
         "Santiago /Ibar/"
       ],
       "investigacion": [
+        "sanNico81",
+        "civEv",
+        "juanPEv82",
         "sant69",
         "westmeath",
         "irJ33",
@@ -10108,11 +10112,19 @@
       ],
       "hechos": [
         [
+          "24 jun 1881",
+          "Una boda en San Nicolás, Buenos Aires",
+          "La Prensa publicó el enlace dos días después. Identificó al novio como Santiago Evers, irlandés y estanciero, y a la novia como Marcela Berennon, argentina. La iglesia de San Nicolás de Bari estaba en el sitio del actual Obelisco.",
+          "bodaEv81",
+          "sitioNico"
+        ],
+        [
           "Saladillo",
           "El oficio de pastor",
-          "La partida de Santiago Francisco da el oficio de su padre. En los años previos a la llegada documentada de la familia, el partido contaba con casi dos millones de ovejas. En 1869 ya vivían allí 150 irlandeses e hijos de irlandeses.",
+          "En Saladillo se contaban casi dos millones de ovejas en 1870. El bautismo de Santiago Francisco menciona el trabajo de su padre como pastor. El término «estanciero» que usó el diario en 1881 no alcanza para atribuirle la propiedad de tierras.",
           "santEv87",
-          "irSal"
+          "irSal",
+          "bodaEv81"
         ],
         [
           "10 abr 1887",
@@ -10146,8 +10158,9 @@
       "nombre": "Marcela Brennan",
       "rol": "Madre de María Iver",
       "fecha": "n. c. 1851 · Lobos",
-      "nota": "El bautismo de Santiago Francisco la identifica como Marcelina Brenan, de 36 años, natural de Lobos. La boda de María y los bautismos de Patricio, Miguel y Tomás también la dan como argentina. Solo el bautismo de María dice Irlanda.",
+      "nota": "La Prensa la llama Marcela Berennon, argentina, en la noticia de su boda con Santiago Evers en 1881. El bautismo de Santiago Francisco la identifica como Marcelina Brenan, de 36 años, natural de Lobos. Solo el bautismo de María la da como irlandesa.",
       "fuentes": [
+        "bodaEv81",
         "maria84",
         "santEv87",
         "evers89",
@@ -10213,9 +10226,13 @@
         "Marcela /Branan/",
         "Marcela /Brenan/",
         "Marcelina /Brenan/",
-        "Marcelina /Branen/"
+        "Marcelina /Branen/",
+        "Marcela /Berennon/"
       ],
       "investigacion": [
+        "sanNico81",
+        "civEv",
+        "juanPEv82",
         "marcela69",
         "bessGrant",
         "irPax"
@@ -10227,6 +10244,13 @@
           "Una Marcela Brenan nació el 5 y recibió el bautismo el 26. Miguel Brenan y Ana Gillon, ambos irlandeses, figuran como sus padres. El nombre, la edad y el pueblo coinciden con la madre de los Evers. Falta otra fuente que una a sus padres con su esposo.",
           "marcela51",
           "santEv87"
+        ],
+        [
+          "24 jun 1881",
+          "Una boda en San Nicolás, Buenos Aires",
+          "La Prensa publicó el enlace dos días después. Identificó al novio como Santiago Evers, irlandés y estanciero, y a la novia como Marcela Berennon, argentina. La iglesia de San Nicolás de Bari estaba en el sitio del actual Obelisco.",
+          "bodaEv81",
+          "sitioNico"
         ],
         [
           "1884–1897",
@@ -10701,7 +10725,7 @@
       "nombre": "Miguel Brenan",
       "rol": "Probable padre de Marcela Brennan",
       "fecha": "Irlanda · citado en 1851",
-      "nota": "El bautismo de Marcela en Lobos nombra a Miguel y Ana como padres irlandeses. Queda por unir ese bautismo con el matrimonio de la madre de María.",
+      "nota": "El bautismo de Marcela en Lobos nombra a Miguel y Ana como padres irlandeses. El anuncio del casamiento de 1881 no nombra a los padres de los novios. Falta cotejar el asiento parroquial.",
       "fuentes": [
         "marcela51",
         "santEv87"
@@ -10893,6 +10917,38 @@
           "Bautismo en Saladillo",
           "Tomás nació el 23 de agosto de 1894. La familia estaba domiciliada en el partido de Saladillo en 1897. El acta llama al padre Santiago Evers, natural de Irlanda, y a la madre Marcela, natural del país, de 46 años.",
           "tomasEv97"
+        ]
+      ]
+    },
+    "juanPEv": {
+      "nombre": "Juan Pedro Evers",
+      "rol": "Posible hermano mayor de María Iver",
+      "fecha": "baut. 1882 · Saladillo",
+      "pista": true,
+      "nota": "El índice da como padres a Santiago Everz y Micaela Breunan. La parroquia, los apellidos y el año encajan. Falta leer el asiento 1055 para ver si el nombre de la madre se puede leer Marcela.",
+      "fuentes": [
+        "juanPEv82",
+        "santEv87",
+        "maria84"
+      ],
+      "eventos": [
+        [
+          "BAPM",
+          "27 NOV 1882",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "juanPEv82"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "27 nov 1882",
+          "Un posible primer hijo",
+          "María fue bautizada en 1884. El cura anotó que Santiago Francisco, nacido en 1886, era el tercer hijo. El lugar y las fechas permiten considerar a Juan Pedro como posible primogénito.",
+          "juanPEv82",
+          "maria84",
+          "santEv87"
         ]
       ]
     }
@@ -12999,13 +13055,31 @@
         "tomasEv"
       ],
       "fuentes": [
+        "bodaEv81",
         "maria84",
         "santEv87",
         "evers89",
         "miguel91",
         "tomasEv97",
         "matGalvan03"
-      ]
+      ],
+      "pistas": [
+        "juanPEv"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "24 JUN 1881",
+          "Parroquia de San Nicolás de Bari, Ciudad de Buenos Aires, Argentina",
+          [
+            "bodaEv81"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ],
+      "nota": "La fecha y la parroquia provienen de La Prensa del 26 de junio de 1881. El asiento parroquial sigue pendiente de cotejo."
     },
     {
       "progenitores": [

@@ -71,6 +71,8 @@ También conviene leer los márgenes. En el [bautismo de José Fernando Galván 
 
 ### De Saladillo a Irlanda
 
+La [boda de Santiago Evers y Marcela Brennan](https://nacho9900.github.io/family-tree/#boda-evers) muestra por qué conviene revisar la página entera del diario. El índice separaba a los novios y fechaba el anuncio en 1869. En la [Hemeroteca de la Biblioteca Nacional](https://hemerotecadigital.bn.gob.ar/collection/001197809/prensa/year/1881), el ejemplar 3390 del 26 de junio de 1881 los reúne en las últimas dos líneas de la entrada de San Nicolás. La noticia aporta parroquia y día. Para buscar a los padres de los novios, revisá los [duplicados del Registro Civil](https://apellidositalianos.com.ar/museo-del-registro-civil-libros-parroquiales-anteriores-a-1886.html) cuando falte un año en el catálogo de la parroquia.
+
 El bautismo de un hermano de María Iver permite ubicar a su padre en el [condado de Westmeath](https://nacho9900.github.io/family-tree/#westmeath). La [partida de 1887](https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-8G) aporta el oficio y el origen de Santiago Evers. Para buscar a una persona en **Cambiar centro**, probá con el apellido que figure en cualquiera de sus partidas, el nombre o el año. Las flechas recorren las coincidencias y Enter confirma la selección.
 
 Los anillos del mapa indican nacimientos de los que solo conocemos el país, la provincia o el condado. Se pueden consultar sin atribuir todos esos nacimientos a un mismo pueblo en el mapa de calor.
