@@ -137,6 +137,8 @@
       "genaraO",
       "ramonL",
       "manuelaFer",
+      "johnEv",
+      "maryPal",
       "miguelBren",
       "anaGillon"
     ],
@@ -10030,8 +10032,10 @@
       "nombre": "Santiago Evers",
       "rol": "Padre de María Iver",
       "fecha": "Westmeath · Irlanda",
-      "nota": "Oriundo del condado de Westmeath, en Leinster, Irlanda. La Prensa lo llamó estanciero al anunciar su boda con Marcela en 1881. El bautismo de su hijo Santiago Francisco lo describe como pastor en 1887. Desconocemos el pueblo de origen y el nombre de sus padres.",
+      "nota": "Hijo de Juan Evers y María Palmer, irlandeses. Santiago venía de Westmeath, en Leinster. La Prensa lo llamó estanciero en 1881. En 1887 el cura de Lobos anotó que era pastor. El bautismo de James Eivers en Milltown coincide con ambos padres, aunque las edades declaradas en Argentina varían.",
       "fuentes": [
+        "matEv81",
+        "stdEv81",
         "bodaEv81",
         "maria84",
         "santEv87",
@@ -10096,10 +10100,10 @@
       "variantes": [
         "Santiago /Ivers/",
         "Santiago /Iver/",
-        "Santiago /Ibar/"
+        "Santiago /Ibar/",
+        "James /Evers/"
       ],
       "investigacion": [
-        "sanNico81",
         "civEv",
         "juanPEv82",
         "sant69",
@@ -10112,9 +10116,19 @@
       ],
       "hechos": [
         [
+          "2 ene 1833",
+          "Un bautismo probable en Milltown",
+          "De los cuatro James de la zona que comparamos, solo el de Milltown era hijo de John Eivers y Mary Palmer. Los padres del niño se habían casado en esa parroquia el 11 de enero de 1830.",
+          "irJ33",
+          "matEv81",
+          "irJP30"
+        ],
+        [
           "24 jun 1881",
-          "Una boda en San Nicolás, Buenos Aires",
-          "La Prensa publicó el enlace dos días después. Identificó al novio como Santiago Evers, irlandés y estanciero, y a la novia como Marcela Berennon, argentina. La iglesia de San Nicolás de Bari estaba en el sitio del actual Obelisco.",
+          "Una boda en San Nicolás de Bari",
+          "En su primer matrimonio, Santiago y Marcela declararon el mismo domicilio, General Lavalle 473, en Buenos Aires. Los testigos fueron Nicolás Parle y Brígida Cormack. The Standard anunció la boda de James Evers, de Saladillo, con Marcella Brennan, de esta ciudad.",
+          "matEv81",
+          "stdEv81",
           "bodaEv81",
           "sitioNico"
         ],
@@ -10143,9 +10157,10 @@
           "tomasEv97"
         ],
         [
-          "1884–1891",
-          "Cuatro edades para Santiago",
-          "Las partidas de sus hijos le atribuyen 50 años en 1884, 45 en 1887, 46 en 1889 y 58 en 1891. El bautismo de James Eivers en Milltown en 1833 encaja mejor con la primera y la última edad. En otras tres parroquias hay candidatos que también se llamaban James.",
+          "1881–1891",
+          "Las edades de Santiago",
+          "El acta de matrimonio le da 40 años. Las partidas de sus hijos consignan 50 en 1884, 45 en 1887, 46 en 1889 y 58 en 1891. El niño bautizado en 1833 tendría unos 48 años en la boda y 58 en 1891. Por eso el año de nacimiento sigue abierto.",
+          "matEv81",
           "maria84",
           "santEv87",
           "evers89",
@@ -10157,9 +10172,11 @@
     "marcelaB": {
       "nombre": "Marcela Brennan",
       "rol": "Madre de María Iver",
-      "fecha": "n. c. 1851 · Lobos",
-      "nota": "La Prensa la llama Marcela Berennon, argentina, en la noticia de su boda con Santiago Evers en 1881. El bautismo de Santiago Francisco la identifica como Marcelina Brenan, de 36 años, natural de Lobos. Solo el bautismo de María la da como irlandesa.",
+      "fecha": "n. 1851 · Lobos",
+      "nota": "Hija de Miguel Brennan y Ana Gillon, irlandeses. En el bautismo de Lobos aparece como Marcela Brenan. En su boda con Santiago se lee Brennan y el apellido de su madre parece Gullen. En 1887, al bautizar a su hijo Santiago Francisco, figura como natural de Lobos, de 36 años.",
       "fuentes": [
+        "matEv81",
+        "stdEv81",
         "bodaEv81",
         "maria84",
         "santEv87",
@@ -10172,13 +10189,20 @@
       "eventos": [
         [
           "BIRT",
-          "ABT 1851",
+          "5 FEB 1851",
           "Lobos, Buenos Aires, Argentina",
           [
+            "marcela51",
             "santEv87",
-            "evers89",
-            "miguel91",
-            "tomasEv97"
+            "matEv81"
+          ]
+        ],
+        [
+          "BAPM",
+          "26 FEB 1851",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "marcela51"
           ]
         ],
         [
@@ -10227,10 +10251,10 @@
         "Marcela /Brenan/",
         "Marcelina /Brenan/",
         "Marcelina /Branen/",
-        "Marcela /Berennon/"
+        "Marcela /Berennon/",
+        "Marcella /Brennan/"
       ],
       "investigacion": [
-        "sanNico81",
         "civEv",
         "juanPEv82",
         "marcela69",
@@ -10240,15 +10264,18 @@
       "hechos": [
         [
           "5 y 26 feb 1851",
-          "Una niña de Lobos",
-          "Una Marcela Brenan nació el 5 y recibió el bautismo el 26. Miguel Brenan y Ana Gillon, ambos irlandeses, figuran como sus padres. El nombre, la edad y el pueblo coinciden con la madre de los Evers. Falta otra fuente que una a sus padres con su esposo.",
+          "Los padres de Marcela en dos parroquias",
+          "Nació el 5 de febrero y la bautizaron el 26 en Lobos. El matrimonio de 1881 vuelve a nombrar a Miguel y Ana, pero consigna 28 años, 4 meses y 9 días para la novia. Según su bautismo tenía 30. En 1887 coinciden tanto la edad como el pueblo.",
           "marcela51",
+          "matEv81",
           "santEv87"
         ],
         [
           "24 jun 1881",
-          "Una boda en San Nicolás, Buenos Aires",
-          "La Prensa publicó el enlace dos días después. Identificó al novio como Santiago Evers, irlandés y estanciero, y a la novia como Marcela Berennon, argentina. La iglesia de San Nicolás de Bari estaba en el sitio del actual Obelisco.",
+          "Una boda en San Nicolás de Bari",
+          "En su primer matrimonio, Santiago y Marcela declararon el mismo domicilio, General Lavalle 473, en Buenos Aires. Los testigos fueron Nicolás Parle y Brígida Cormack. The Standard anunció la boda de James Evers, de Saladillo, con Marcella Brennan, de esta ciudad.",
+          "matEv81",
+          "stdEv81",
           "bodaEv81",
           "sitioNico"
         ],
@@ -10722,16 +10749,17 @@
       ]
     },
     "miguelBren": {
-      "nombre": "Miguel Brenan",
-      "rol": "Probable padre de Marcela Brennan",
+      "nombre": "Miguel Brennan",
+      "rol": "Padre de Marcela Brennan",
       "fecha": "Irlanda · citado en 1851",
-      "nota": "El bautismo de Marcela en Lobos nombra a Miguel y Ana como padres irlandeses. El anuncio del casamiento de 1881 no nombra a los padres de los novios. Falta cotejar el asiento parroquial.",
+      "nota": "Miguel aparece como Brenan en el bautismo de Marcela y Brennan en su matrimonio. Las dos partidas lo identifican como irlandés. Falta saber si viajó en el Bess Grant en 1849.",
       "fuentes": [
+        "matEv81",
         "marcela51",
         "santEv87"
       ],
       "variantes": [
-        "Miguel /Brennan/"
+        "Miguel /Brenan/"
       ],
       "investigacion": [
         "bessGrant",
@@ -10745,17 +10773,19 @@
           "",
           "Irlanda",
           [
-            "marcela51"
+            "marcela51",
+            "matEv81"
           ]
         ]
       ]
     },
     "anaGillon": {
       "nombre": "Ana Gillon",
-      "rol": "Probable madre de Marcela Brennan",
+      "rol": "Madre de Marcela Brennan",
       "fecha": "Irlanda · citada en 1851",
-      "nota": "El cura de Lobos anotó que ella y Miguel Brenan eran naturales de Irlanda. Se investiga una posible llegada de una Anne Gillon desde Liverpool.",
+      "nota": "Ana figura como Gillon en el bautismo de Marcela. En la boda parece decir Gullen. Ambos documentos la dan como irlandesa. La lista de pasajeros de 1849 incluye a una Anne Gillon cuya identidad sigue en estudio.",
       "fuentes": [
+        "matEv81",
         "marcela51",
         "santEv87"
       ],
@@ -10771,9 +10801,13 @@
           "",
           "Irlanda",
           [
-            "marcela51"
+            "marcela51",
+            "matEv81"
           ]
         ]
+      ],
+      "variantes": [
+        "Ana /Gullen/"
       ]
     },
     "santFranEv": {
@@ -10923,18 +10957,27 @@
     "juanPEv": {
       "nombre": "Juan Pedro Evers",
       "rol": "Posible hermano mayor de María Iver",
-      "fecha": "baut. 1882 · Saladillo",
+      "fecha": "n. 1882 · baut. en Saladillo",
       "pista": true,
-      "nota": "El índice da como padres a Santiago Everz y Micaela Breunan. La parroquia, los apellidos y el año encajan. Falta leer el asiento 1055 para ver si el nombre de la madre se puede leer Marcela.",
+      "nota": "El acta 1055 nombra a Santiago Evers y Micaela Brennan, ambos irlandeses. La fecha encaja y los padrinos Pedro y María Cormack comparten apellido con una testigo de la boda. El nombre y el origen de la madre difieren de los de Marcela.",
       "fuentes": [
         "juanPEv82",
         "santEv87",
-        "maria84"
+        "maria84",
+        "matEv81"
       ],
       "eventos": [
         [
+          "BIRT",
+          "2 AUG 1882",
+          "",
+          [
+            "juanPEv82"
+          ]
+        ],
+        [
           "BAPM",
-          "27 NOV 1882",
+          "17 NOV 1882",
           "Saladillo, Buenos Aires, Argentina",
           [
             "juanPEv82"
@@ -10943,12 +10986,85 @@
       ],
       "hechos": [
         [
-          "27 nov 1882",
+          "17 nov 1882",
           "Un posible primer hijo",
           "María fue bautizada en 1884. El cura anotó que Santiago Francisco, nacido en 1886, era el tercer hijo. El lugar y las fechas permiten considerar a Juan Pedro como posible primogénito.",
           "juanPEv82",
           "maria84",
           "santEv87"
+        ]
+      ]
+    },
+    "johnEv": {
+      "nombre": "Juan Evers",
+      "rol": "Padre de Santiago Evers",
+      "fecha": "Irlanda · citado en 1881",
+      "nota": "Santiago figura como hijo de Juan Evers y María Palmer, ambos de Irlanda, en su boda de 1881. La pareja de Milltown que aparece en los libros irlandeses con los nombres John Eivers y Mary Palmer es una identificación probable.",
+      "fuentes": [
+        "matEv81",
+        "irJP30",
+        "irJ33",
+        "irBid40"
+      ],
+      "variantes": [
+        "John /Eivers/",
+        "John /Evers/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Irlanda",
+          [
+            "matEv81"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "11 ene 1830",
+          "Una boda probable en Milltown",
+          "En esta parroquia de Westmeath se casaron John Eivers y Mary Palmer. Con esos nombres figuran como padres de James el 2 de enero de 1833 y de Bidy el 26 de abril de 1840.",
+          "irJP30",
+          "irJ33",
+          "irBid40",
+          "matEv81"
+        ]
+      ]
+    },
+    "maryPal": {
+      "nombre": "María Palmer",
+      "rol": "Madre de Santiago Evers",
+      "fecha": "Irlanda · citada en 1881",
+      "nota": "Santiago figura como hijo de Juan Evers y María Palmer, ambos de Irlanda, en su boda de 1881. La pareja de Milltown que aparece en los libros irlandeses con los nombres John Eivers y Mary Palmer es una identificación probable.",
+      "fuentes": [
+        "matEv81",
+        "irJP30",
+        "irJ33",
+        "irBid40"
+      ],
+      "variantes": [
+        "Mary /Palmer/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Irlanda",
+          [
+            "matEv81"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "11 ene 1830",
+          "Una boda probable en Milltown",
+          "En esta parroquia de Westmeath se casaron John Eivers y Mary Palmer. Con esos nombres figuran como padres de James el 2 de enero de 1833 y de Bidy el 26 de abril de 1840.",
+          "irJP30",
+          "irJ33",
+          "irBid40",
+          "matEv81"
         ]
       ]
     }
@@ -13055,6 +13171,8 @@
         "tomasEv"
       ],
       "fuentes": [
+        "matEv81",
+        "stdEv81",
         "bodaEv81",
         "maria84",
         "santEv87",
@@ -13072,6 +13190,8 @@
           "24 JUN 1881",
           "Parroquia de San Nicolás de Bari, Ciudad de Buenos Aires, Argentina",
           [
+            "matEv81",
+            "stdEv81",
             "bodaEv81"
           ]
         ]
@@ -13079,7 +13199,7 @@
       "tipos_matrimonio": [
         "Religioso"
       ],
-      "nota": "La fecha y la parroquia provienen de La Prensa del 26 de junio de 1881. El asiento parroquial sigue pendiente de cotejo."
+      "nota": "San Nicolás de Bari, acta 62 del tomo 573, boleto 429. The Standard y La Prensa publicaron el casamiento el domingo siguiente."
     },
     {
       "progenitores": [
@@ -13170,10 +13290,26 @@
         "marcelaB"
       ],
       "fuentes": [
+        "matEv81",
         "marcela51",
         "santEv87"
       ],
-      "nota": "La partida de Lobos identifica a los padres de la niña. La identidad de esa niña con la esposa de Santiago es probable por edad, lugar y nombre."
+      "nota": "Los dos padres constan en el bautismo de Lobos y en el matrimonio de Buenos Aires. El apellido de Ana se lee Gillon en 1851 y parece Gullen en 1881."
+    },
+    {
+      "progenitores": [
+        "johnEv",
+        "maryPal"
+      ],
+      "hijos": [
+        "santiagoI"
+      ],
+      "fuentes": [
+        "matEv81",
+        "irJP30",
+        "irJ33"
+      ],
+      "nota": "El acta 62 de 1881 documenta la filiación. La boda de 1830 en Milltown y el bautismo de James en 1833 son atribuciones probables."
     }
   ],
   "equivalenciasEnEstudio": {

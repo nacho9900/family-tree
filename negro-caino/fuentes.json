@@ -3268,7 +3268,7 @@
     "titulo": "María Ivers, la hija de Santiago y Marcela",
     "lugar": "Saladillo · Bautismos 1881–1885 · 13 sep 1884 · imagen 688 de 803, lado izquierdo",
     "texto": "María nació el 12 de agosto de 1884. Sus padres, Santiago Ivers y Marcela Brennan, vivían en el partido de Saladillo. El párroco da 50 años al padre y 33 a la madre y anota Irlanda para ambos.",
-    "nota": "El índice transcribe Soeri. El manuscrito, la edad de la novia en 1903, el lugar y los dos nombres de los padres permiten identificar a María. Los demás registros de los hijos y la boda de María indican un origen argentino para Marcela.",
+    "nota": "El índice transcribe Soeri. El manuscrito, la edad de la novia en 1903, el lugar y los dos nombres de los padres permiten identificar a María. Los bautismos posteriores y los matrimonios de Marcela y de María indican un origen argentino para Marcela.",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-X989-WZP",
     "rotulo": "Ver la imagen en FamilySearch",
     "otros": [
@@ -3283,7 +3283,7 @@
     "titulo": "El pastor de Westmeath y su familia en Saladillo",
     "lugar": "Lobos · Nuestra Señora del Carmen · 10 abr 1887 · imágenes 334–335 de 471",
     "texto": "Santiago Francisco Evers nació en Saladillo el 31 de julio de 1886 a las once de la mañana. Era el tercer hijo del matrimonio. Su padre Santiago Evers, de 45 años, trabajaba como pastor. En los campos de origen se leen Westmeath, Leinster e Irlanda. Su madre, Marcelina Brenan, de 36, nació en Lobos, Buenos Aires. La pareja vivía en Saladillo.",
-    "nota": "El nombre del condado está escrito en la línea reservada a partido o municipio. El padre y la madre sabían leer y escribir. El año de nacimiento del padre que se infiere por la edad cambia entre partidas.",
+    "nota": "El condado figura en la línea de partido o municipio. En 1887 se indica que ambos padres sabían leer y escribir. En el matrimonio de 1881 figura que Santiago no sabía y no se completó el campo de Marcela. Las edades del padre también varían.",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-8G",
     "rotulo": "Ver la imagen en FamilySearch",
     "otros": [
@@ -3336,7 +3336,7 @@
     "titulo": "Marcela Brenan y dos padres irlandeses",
     "lugar": "Nuestra Señora del Carmen de Lobos · Bautismos, vol. 6 · 26 feb 1851 · n.º 1038 · DGS 004094317 · imagen 129",
     "texto": "Marcela nació el 5 de febrero de 1851 y fue bautizada el 26 del mismo mes. Sus padres eran Miguel Brenan y Ana Gillon, naturales de Irlanda.",
-    "nota": "La placa del volumen 6 confirma Lobos, pese a que el índice ubica la partida en Caballito. El lugar, el nombre y la edad concuerdan con la madre de los Evers. El vínculo con Miguel y Ana es probable hasta localizar una segunda partida que identifique juntos a los padres y al esposo.",
+    "nota": "El nombre de los padres coincide con la boda de 1881, con variantes en ambos apellidos. El bautismo de Santiago Francisco da a Marcela 36 años en 1887 y precisa Lobos. La edad de la novia en 1881 es dos años menor. La carátula del volumen 6 confirma Lobos, aunque el índice remite a Caballito.",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PGJ-35",
     "rotulo": "Ver la imagen en FamilySearch",
     "otros": [
@@ -3349,7 +3349,8 @@
         "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PGN-32"
       ]
     ],
-    "lectura_original": true
+    "lectura_original": true,
+    "procedencia": "Nuestra Señora del Carmen de Lobos · Bautismos, tomo 6 · FamilySearch · DGS 004094317 · imagen 129 · izquierda, asiento 1038"
   },
   "marcela69": {
     "titulo": "Marcelina Branen, de 18 años",
@@ -3393,7 +3394,7 @@
     "titulo": "De Westmeath a las pampas",
     "lugar": "Biblioteca del condado de Westmeath · Colección de historia local",
     "texto": "La biblioteca documenta la salida de pastores desde la región hacia la Argentina en el siglo XIX. Reúne estudios de Eduardo Coghlan, censos y prensa de la colectividad irlandesa. La partida de 1887 da el oficio de Santiago sin indicar para quién trabajaba.",
-    "nota": "El nombre James sirve para investigar en Irlanda. El condado abarca varias parroquias y la edad de Santiago varía mucho. Todavía faltan su localidad y los nombres de sus padres.",
+    "nota": "The Standard llamó James al novio en 1881. El nombre de su madre, María Palmer, apunta a Milltown. La localidad exacta de nacimiento de Santiago sigue abierta.",
     "enlace": "https://www.westmeathcoco.ie/en/ourservices/library/explorewestmeath/localstudies/argentinianconnection/",
     "rotulo": "Consultar la fuente",
     "otros": [
@@ -3411,7 +3412,7 @@
     "titulo": "James Eivers · Milltown, 1833",
     "lugar": "Milltown · Diócesis de Meath · 2 ene 1833 · NLI 04167/02 · imagen 30",
     "texto": "La primera inscripción de enero dice Jas., hijo de John Eivers y Mary Palmer. Los nombres de los padrinos parecen leerse «Danl. & Eliza Gillen». La última vocal del apellido resulta difícil de distinguir.",
-    "nota": "Si fue bautizado poco después de nacer, tendría 58 años en diciembre de 1891, la edad del padre de Miguel. En 1884 tendría 51 y en 1887, 54. Las otras edades y la falta de nombres de los padres en las actas argentinas impiden atribuir este bautismo a Santiago.",
+    "nota": "Es el único de los cuatro bautismos cotejados que coincide con ambos padres del acta de 1881. El condado concuerda. Este James tendría 48 años al casarse, frente a los 40 asentados, y 58 en 1891, la edad que figura entonces. La atribución es probable. No se toma el bautismo como fecha de nacimiento.",
     "enlace": "https://registers.nli.ie/registers/vtls000635245#page/30/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3426,7 +3427,7 @@
     "titulo": "James Evars · Moyvore, 1837",
     "lugar": "Moyvore · Diócesis de Meath · 30 jul 1837 · NLI 04171/04 · imagen 39",
     "texto": "El libro identifica a John y Winnefred Evars como padres de James. A continuación nombra a James Doherty y Catherine Evars. La anotación junto al día 30 dice julio de 1837.",
-    "nota": "La boda de los padres está en el mismo rollo, imagen 99. La parroquia abarcaba parte de Longford y de Westmeath. La partida no indica el pueblo del niño. En las defunciones consultadas de 1837 y 1838 no aparece una identificación segura.",
+    "nota": "La madre indicada aquí no coincide con María Palmer, nombrada en el matrimonio de Santiago en 1881. La boda de los padres está en el mismo rollo, imagen 99. La parroquia abarcaba parte de Longford y de Westmeath. La partida no indica el pueblo del niño. En las defunciones consultadas de 1837 y 1838 no aparece una identificación segura.",
     "enlace": "https://registers.nli.ie/registers/vtls000635251#page/39/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3457,7 +3458,7 @@
     "titulo": "James Evers · Kilkenny West, 1838",
     "lugar": "Kilkenny West · Diócesis de Meath · 5 abr 1838 · NLI 04171/08 · imagen 72",
     "texto": "En el segundo bautismo de abril, el día 5, se lee James, hijo de John Evers y Honor Farrell. El libro corresponde a la parroquia de Kilkenny West, en Westmeath.",
-    "nota": "Un niño de esta fecha tendría unos 45 años al nacer María en 1884 y 49 durante el bautismo de Santiago Francisco en 1887. El origen y la grafía coinciden, las edades varían. No conocemos un documento que lo sitúe en Argentina.",
+    "nota": "La madre indicada aquí no coincide con María Palmer, nombrada en el matrimonio de Santiago en 1881. Un niño de esta fecha tendría unos 45 años al nacer María en 1884 y 49 durante el bautismo de Santiago Francisco en 1887. El origen y la grafía coinciden, las edades varían. No conocemos un documento que lo sitúe en Argentina.",
     "enlace": "https://registers.nli.ie/registers/vtls000635201#page/72/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3472,7 +3473,7 @@
     "titulo": "James Eivers · Multifarnham, 1839",
     "lugar": "Multifarnham · Diócesis de Meath · 20 abr 1839 · NLI 04168/01 · imagen 64",
     "texto": "En la página derecha hay dos James anotados el día 20. El primero es hijo de John Eivers y Mary Brennan. Otro James, hijo de padres con esos nombres, figura el 17 de febrero de 1825 en la misma parroquia.",
-    "nota": "En 1869 el bautizado en 1839 tendría unos 30 años, la edad del Santiago Evers del censo de Mercedes. Aún hay que identificar al hombre del censo. El apellido de la madre irlandesa también es el de la esposa argentina de Santiago, pero son dos personas distintas.",
+    "nota": "La madre indicada aquí no coincide con María Palmer, nombrada en el matrimonio de Santiago en 1881. En 1869 el bautizado en 1839 tendría unos 30 años, la edad del Santiago Evers del censo de Mercedes. Aún hay que identificar al hombre del censo. El apellido de la madre irlandesa también es el de la esposa argentina de Santiago, pero son dos personas distintas.",
     "enlace": "https://registers.nli.ie/registers/vtls000635239#page/64/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3495,7 +3496,7 @@
     "titulo": "John Eivers y Mary Palmer se casan en Milltown",
     "lugar": "Milltown · Diócesis de Meath · 11 ene 1830 · NLI 04167/02 · imagen 19",
     "texto": "En la columna de matrimonios, el asiento del 11 de enero de 1830 reúne a John Eivers y Mary Palmer. Los dos nombres reaparecen en los bautismos de James en 1833 y de Bidy en 1840.",
-    "nota": "El mismo fotograma contiene también el bautismo de Anne Gillan en la sección del año anterior. La coincidencia de página permite comparar la escritura del párroco. La esposa de John no está identificada como antepasada de Gladys.",
+    "nota": "Los nombres de ambos esposos coinciden con los padres que declara Santiago en Buenos Aires. El bautismo de James en la misma parroquia refuerza la identificación de esta pareja. La página también contiene bautismos de 1829 en una columna distinta.",
     "enlace": "https://registers.nli.ie/registers/vtls000635245#page/19/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3510,7 +3511,7 @@
     "titulo": "Bidy Eivers, otra hija de John y Mary",
     "lugar": "Milltown · Diócesis de Meath · 26 abr 1840 · NLI 04167/02 · imagen 61",
     "texto": "Dos niñas llamadas Bidy recibieron el bautismo el mismo día. La primera es hija de John Eivers y Mary Palmer. Los padres de la segunda son distintos.",
-    "nota": "La pareja de padres y la parroquia coinciden con las de James Eivers en 1833. Esta familia sirve para buscar más documentos de Milltown sin incorporarla todavía al abanico.",
+    "nota": "Los nombres de los dos padres y la parroquia coinciden con los de James en 1833. El parentesco con Santiago depende de que el emigrante corresponda a esa familia de Milltown.",
     "enlace": "https://registers.nli.ie/registers/vtls000635245#page/61/mode/1up",
     "rotulo": "Abrir el libro en la Biblioteca Nacional de Irlanda",
     "otros": [
@@ -3665,7 +3666,7 @@
     "titulo": "Los pastores irlandeses del Salado",
     "lugar": "Saladillo · 1869–1870 · Universidad Nacional de La Plata",
     "texto": "En 1869 se contaban 150 irlandeses e hijos de irlandeses entre los 7.341 habitantes del partido de Saladillo. En 1870 había 1.907.500 ovejas y 149.814 vacunos. El estudio describe las formas de trabajo y de asociación entre pastores y propietarios.",
-    "nota": "María Eugenia Cruset, «La inmigración irlandesa en la frontera del Salado, Argentina», Anuario del Instituto de Historia Argentina, 21 (1), e139, 2021. Las cifras dan contexto al oficio de Santiago. Su presencia en Saladillo está documentada en las partidas familiares en 1884.",
+    "nota": "María Eugenia Cruset, «La inmigración irlandesa en la frontera del Salado, Argentina», Anuario del Instituto de Historia Argentina, 21 (1), e139, 2021. Las cifras dan contexto al oficio de Santiago. The Standard lo vincula con Saladillo en 1881. El bautismo de María confirma allí su domicilio en 1884.",
     "enlace": "https://www.anuarioiha.fahce.unlp.edu.ar/article/download/aihae139/14136?inline=1",
     "rotulo": "Leer el estudio de María Eugenia Cruset"
   },
@@ -3688,7 +3689,7 @@
     "titulo": "La boda de Santiago y Marcela en La Prensa",
     "lugar": "Buenos Aires · La Prensa · domingo 26 jun 1881 · n.º 3390 · portada, última columna",
     "texto": "La sección «Casamientos y bautismos» recoge las ceremonias celebradas en las iglesias de la capital. En el apartado «Casamientos» se lee «San Nicolás—Día 24—Santiago Evers, irlandés, estanciero, con Marcela Berennon, argentina».",
-    "nota": "La fecha de la boda es el viernes 24 de junio de 1881. La cabecera y la columna pertenecen a la misma página. El índice automático fecha el ejemplar en 1869 y separa los nombres de la pareja. La coincidencia de los nombres, las nacionalidades y la cronología con los registros familiares permite atribuir la noticia a los padres de María Iver. El diario no identifica a los padres de los novios.",
+    "nota": "El índice separó a los novios y fechó el ejemplar en 1869. En la cabecera se lee domingo 26 de junio de 1881. La fecha y la parroquia coinciden con el acta 62. La noticia inglesa y la partida permiten corregir «Berennon» a Brennan.",
     "lectura_original": true,
     "procedencia": "Biblioteca Nacional Mariano Moreno · Hemeroteca Digital · La Prensa · BNA S001197809 18810626 N3390",
     "enlace": "https://hemerotecadigital.bn.gob.ar/render.php?url=001197809/1881/BNA_S001197809_18810626N3390.pdf&system=001197809",
@@ -3709,13 +3710,17 @@
     ]
   },
   "sanNico81": {
-    "titulo": "San Nicolás de Bari · los libros de 1881",
+    "titulo": "Cómo encontrar el duplicado de San Nicolás de 1881",
     "lugar": "Ciudad de Buenos Aires · Matrimonios del 24 jun 1881",
-    "texto": "En la colección parroquial de Capital Federal, San Nicolás de Bari pasa de Matrimonios 1871–1880 a Matrimonios 1890–1902. El inventario de copias del Museo del Registro Civil abarca 1858–1885, tomos 559 a 576. La lista de enlaces incluye el tomo 574 de 1882, pero no identifica el de 1881.",
-    "nota": "Buscar el asiento del 24 de junio de 1881 por fecha y parroquia entre los duplicados de la Arquidiócesis de Buenos Aires. Comprobar los nombres y el origen de los padres, los testigos y las firmas. Si falta ese año, consultar el archivo de la parroquia. El salto del catálogo no demuestra que se haya perdido el libro.",
+    "texto": "El catálogo parroquial de Capital Federal salta de 1880 a 1890. En el buscador de imágenes de FamilySearch, el filtro de autor «Arquidiócesis de Buenos Aires» devuelve otra serie. El tomo 573 figura como Matrimonios, San Nicolás de Bari, Retiro, año 1881, con 265 imágenes.",
+    "nota": "El número de grupo 125917479 permite volver al libro sin depender del orden de los resultados. La imagen 128 contiene el frente del acta 62 y la 129 los testigos y firmas. El boleto 429 citado dentro del acta tiene una numeración distinta.",
     "enlace": "https://www.familysearch.org/en/search/image/index?owc=MDBG-GM9%3A311514201%2C322404101%3Fcc%3D1974184&cc=MDBJ-5TL:311514201?cc=1974184",
     "rotulo": "Ver años disponibles en San Nicolás de Bari",
     "otros": [
+      [
+        "Tomo 573 · ver el acta 62",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHK-V71M-DWCK-N?view=explore"
+      ],
       [
         "Inventario de los duplicados · Museo del Registro Civil",
         "https://apellidositalianos.com.ar/museo-del-registro-civil-libros-parroquiales-anteriores-a-1886.html"
@@ -3738,18 +3743,26 @@
     "titulo": "La parroquia que estaba donde hoy se alza el Obelisco",
     "lugar": "Ciudad de Buenos Aires · San Nicolás de Bari",
     "texto": "El templo de San Nicolás de Bari se encontraba en el lugar que ocupa el Obelisco. Allí se celebró la última misa en agosto de 1931, medio siglo después de la boda de Santiago y Marcela.",
-    "nota": "El diario indica la parroquia. Queda por ver si el asiento especifica el templo o una capilla. La ubicación histórica permite interpretar el punto de Buenos Aires en el mapa.",
+    "nota": "El aviso en inglés indica que el matrimonio se celebró en la iglesia de San Nicolás. El punto de Buenos Aires en el mapa corresponde al emplazamiento histórico del templo.",
     "enlace": "https://buenosaires.gob.ar/espacio-publico/paisaje-urbano/historia-del-obelisco",
     "rotulo": "Leer la historia del Obelisco · Gobierno de la Ciudad"
   },
   "juanPEv82": {
     "titulo": "Juan Pedro Evers · un bautismo anterior al de María",
-    "lugar": "Saladillo · 27 nov 1882 · referencia 1055 · lote G00979-9 · microfilm 1105462",
-    "texto": "El índice de bautismos de Argentina registra a Juan Pedro Evers en Saladillo, hijo de Santiago Everz y Micaela Breunan. La fecha corresponde al bautismo. La ficha no da fecha de nacimiento.",
-    "nota": "El apellido del padre, el de la madre, la parroquia y el intervalo encajan con la familia. Santiago Francisco figura como tercer hijo en 1887. El árbol colaborativo identifica a Juan Pedro como hermano de María, pero hay que leer el asiento 1055 para comprobar si la madre figura como Micaela o Marcela.",
-    "enlace": "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082?itemId=1860077-M&action=showRecord",
-    "rotulo": "Consultar la transcripción del bautismo",
+    "lugar": "Saladillo · 17 nov 1882 · acta 1055 · imagen 309 de 803 · lado derecho · microfilm 1105462",
+    "texto": "La primera línea dice «diez y siete de Noviembre». El capellán irlandés bautizó a Juan Pedro, nacido el 2 de agosto de 1882. Figuran Santiago Evers, de 40 años, y Micaela Brennan, de 30, ambos anotados como irlandeses y domiciliados en el partido. Los padrinos fueron Pedro y María Cormack.",
+    "nota": "El índice da 27 de noviembre. La imagen se encuentra entre bautismos de los días 16 y 26. En el libro el nombre de la madre también parece Micaela. El año, los apellidos, Saladillo y la repetición de Cormack entre testigos y padrinos favorecen la hipótesis, pero el nombre y el origen de la madre difieren. Se conserva a Juan Pedro como posible hermano de María.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-X989-WDH",
+    "rotulo": "Ver el original de Juan Pedro · imagen 309",
     "otros": [
+      [
+        "Índice de FamilySearch · XN4R-B3X",
+        "https://www.familysearch.org/ark:/61903/1:1:XN4R-B3X"
+      ],
+      [
+        "Índice de MyHeritage",
+        "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082?itemId=1860077-M&action=showRecord"
+      ],
       [
         "Árbol colaborativo · Juan Pedro Evers",
         "https://familysearch.org/ark:/61903/4:1:G5TG-Q4Y"
@@ -3766,7 +3779,9 @@
         "Saladillo · el libro del bautismo de María de 1884",
         "https://www.familysearch.org/ark:/61903/3:1:S3HT-X989-WZP"
       ]
-    ]
+    ],
+    "lectura_original": true,
+    "procedencia": "Nuestra Señora de la Asunción de Saladillo · Bautismos 1881–1885 · FamilySearch"
   },
   "civEv": {
     "titulo": "Dónde buscar a los abuelos de Miguel y Tomás",
@@ -3779,6 +3794,56 @@
       [
         "Partidas del Registro Provincial de las Personas",
         "https://gba.gob.ar/registrodelaspersonas/solicitud_de_partidas_online"
+      ]
+    ]
+  },
+  "matEv81": {
+    "titulo": "Acta 62 · Santiago Evers y Marcela Brennan",
+    "lugar": "San Nicolás de Bari · Ciudad de Buenos Aires · 24 jun 1881 · tomo 573 · DGS 125917479 · imágenes 128 y 129 de 265",
+    "texto": "Santiago Evers, de 40 años, hijo de Juan Evers y María Palmer, y Marcela Brennan, de 28 años, 4 meses y 9 días, natural de Buenos Aires, hija de Miguel Brennan y Ana, cuyo apellido parece decir Gullen. Los cuatro padres eran naturales de Irlanda. Ambos novios eran solteros, católicos, y declararon el mismo domicilio en la calle General Lavalle 473. Era el primer matrimonio de los dos.",
+    "nota": "En el bautismo de Marcela en Lobos se lee Gillon. El campo de origen de Santiago dice «West» y la nación está tachada. Su hijo Santiago Francisco aporta el nombre completo del condado. Se dispensaron las tres proclamas y se citó el boleto 429. Ofició el padre pasionista Clemente con licencia del cura. En el reverso firman Eduardo O’Gorman, Nicolás Parle y Brígida Cormack. Los testigos tenían 31 y 24 años. Nicolás, irlandés, dio la misma dirección que los novios.",
+    "procedencia": "Arquidiócesis de Buenos Aires · Duplicados de matrimonios de San Nicolás de Bari · FamilySearch · 125917479",
+    "lectura_original": true,
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHK-V71M-DWCK-N?view=explore",
+    "rotulo": "Abrir el acta · imagen 128",
+    "otros": [
+      [
+        "Testigos y firmas · imagen 129",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHK-V71M-DWCK-J?view=explore"
+      ],
+      [
+        "Portada del tomo 573",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHK-V71M-DWCK-L?view=explore"
+      ]
+    ]
+  },
+  "stdEv81": {
+    "titulo": "James Evers de Saladillo y Marcella Brennan",
+    "lugar": "The Standard · Buenos Aires · 26 jun 1881 · sección Marriage · imagen 3 del PDF",
+    "texto": "El aviso en inglés reúne a James Evers, de Saladillo, y a Marcella Brennan, de esta ciudad. Anuncia la ceremonia del viernes 24 en la iglesia de San Nicolás y menciona al padre Clement.",
+    "nota": "La fecha, la iglesia, los nombres de los esposos y el celebrante coinciden con el acta de matrimonio. La referencia a Saladillo une al novio de la ciudad con la familia de María Iver. La expresión «of this city» no indica por sí sola el lugar de nacimiento de Marcela.",
+    "procedencia": "The Standard · Biblioteca Max von Buch, Universidad de San Andrés · Internet Archive",
+    "lectura_original": true,
+    "enlace": "https://archive.org/download/TheStandard_BuenosAires_18810626/TheStandard_BuenosAires_18810626_text.pdf#page=3",
+    "rotulo": "Abrir la página del aviso en inglés",
+    "otros": [
+      [
+        "Ejemplar del 26 de junio de 1881",
+        "https://archive.org/details/TheStandard_BuenosAires_18810626"
+      ]
+    ]
+  },
+  "mapMill": {
+    "titulo": "La parroquia de Milltown en Westmeath",
+    "lugar": "Milltown · Rathconrath · Westmeath · Irlanda",
+    "texto": "Milltown da nombre a la parroquia católica y a una localidad de la parroquia civil de Rathconrath. El punto del mapa es una referencia para la parroquia donde se registraron la boda de 1830 y los bautismos de 1833 y 1840.",
+    "nota": "El registro parroquial no precisa el lugar de nacimiento dentro de la parroquia. Se conserva el condado de Westmeath como lugar de origen de Santiago.",
+    "enlace": "https://www.swilson.info/rcparishlink.php?anch=0&bsrch=&lmode=map&parl=1&seldioceseid=8&selrcparid=324",
+    "rotulo": "Ver la extensión parroquial",
+    "otros": [
+      [
+        "Referencia cartográfica de Milltown",
+        "https://townlands.ie/en/westmeath/rathconrath/rathconrath/rathconrath/milltown/"
       ]
     ]
   }
