@@ -1,0 +1,217 @@
+{
+  "giovanni": [
+    "Agricultor",
+    [
+      "uno66",
+      "orig78",
+      "bar80"
+    ]
+  ],
+  "ravinale": [
+    "Agricultora en Vergne",
+    [
+      "verd72",
+      "orig78",
+      "bar80"
+    ]
+  ],
+  "giuseppe": [
+    "Agricultor y jornalero",
+    [
+      "pas",
+      "cisei",
+      "mat",
+      "def"
+    ]
+  ],
+  "avo": [
+    "Agricultor",
+    [
+      "neg71",
+      "uno66"
+    ]
+  ],
+  "margherita": [
+    "Agricultora",
+    [
+      "uno66"
+    ]
+  ],
+  "basilio": [
+    "Agricultora",
+    [
+      "uno66"
+    ]
+  ],
+  "gr": [
+    "Agricultor",
+    [
+      "nov71",
+      "lu71"
+    ]
+  ],
+  "lucia": [
+    "Agricultora",
+    [
+      "lu71"
+    ]
+  ],
+  "itMariaG": [
+    "Agricultora",
+    [
+      "lu71"
+    ]
+  ],
+  "itFilippoG": [
+    "Agricultor",
+    [
+      "lu71"
+    ]
+  ],
+  "itLuigiR": [
+    "Agricultor",
+    [
+      "lu71"
+    ]
+  ],
+  "ravo": [
+    "Agricultor",
+    [
+      "gia66",
+      "rav81"
+    ]
+  ],
+  "ravera": [
+    "Agricultora",
+    [
+      "rav91"
+    ]
+  ],
+  "gar": [
+    "Agricultor",
+    [
+      "pub79"
+    ]
+  ],
+  "giugar": [
+    "Agricultor",
+    [
+      "pub79"
+    ]
+  ],
+  "batti": [
+    "Agricultor",
+    [
+      "pub79"
+    ]
+  ],
+  "berg": [
+    "Agricultora",
+    [
+      "pub79"
+    ]
+  ],
+  "belbo": [
+    "Agricultora",
+    [
+      "pub79"
+    ]
+  ],
+  "salvano": [
+    "Agricultora",
+    [
+      "pub79"
+    ]
+  ],
+  "itMariaM": [
+    "Agricultora y tareas del hogar",
+    [
+      "ga88",
+      "ga93"
+    ]
+  ],
+  "itLuigiM": [
+    "Trabajador rural · lectura probable",
+    [
+      "ga88",
+      "ga89",
+      "itCampo"
+    ]
+  ],
+  "pedroU": [
+    "Jornalero · Posible trabajo pastoril",
+    [
+      "uMat",
+      "uExp"
+    ]
+  ],
+  "manuelR": [
+    "Labrador",
+    [
+      "romCor"
+    ]
+  ],
+  "pedroM": [
+    "Sastre",
+    [
+      "visp14",
+      "suCenso"
+    ]
+  ],
+  "angelaC": [
+    "Costurera",
+    [
+      "censoAC"
+    ]
+  ],
+  "juana": [
+    "Quehaceres del hogar",
+    [
+      "mat"
+    ]
+  ],
+  "maria": [
+    "Quehaceres del hogar",
+    [
+      "mat"
+    ]
+  ],
+  "giacomoC": [
+    "Jornalero según Geneanet",
+    [
+      "itGeneC"
+    ]
+  ],
+  "suPedroAntonio": [
+    "Agricultor",
+    [
+      "genMangisch"
+    ]
+  ],
+  "arRosarioM": [
+    "Ama de casa",
+    [
+      "genMangisch"
+    ]
+  ],
+  "berardinoC": [
+    "Jornalero (bracciale)",
+    [
+      "bodaCaino24"
+    ]
+  ],
+  "pasqualeCast": [
+    "Jornalero (bracciale)",
+    [
+      "bodaCaino24"
+    ]
+  ],
+  "feliceC": [
+    "Jornalero en 1824–1825 · Probable molinero en 1850",
+    [
+      "bodaCaino24",
+      "nacCaino25",
+      "procCaino50"
+    ]
+  ]
+}

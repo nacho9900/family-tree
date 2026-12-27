@@ -1,0 +1,128 @@
+/* El lienzo aprovecha la altura que deja la navegación, incluso si ocupa dos filas. */
+@media screen{
+ body:has(#tree:not([hidden])){display:grid;grid-template-rows:auto minmax(0,1fr);height:100dvh;overflow:hidden}
+ body:has(#tree:not([hidden])) main{min-height:0;min-width:0}
+}
+#tree{--inset:18px;--fanShadow:0 2px 5px #213c370a,0 6px 20px #213c3712;position:relative;isolation:isolate;height:100%;overflow:hidden;background:var(--paper)}
+#tree.expanded{position:fixed;inset:0;z-index:10;height:100dvh}
+.canvas,#viewport{position:absolute;inset:0}
+.canvas{background:radial-gradient(#8f927320 .85px,transparent 1px) center/19px 19px}
+#viewport{overflow:hidden;overflow:clip;contain:strict;overflow-anchor:none;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#viewport:focus-visible{outline:2px solid #59796f;outline-offset:-2px}
+#fanSurface{position:absolute;transform-origin:50% 50%}
+#viewport.moving #fanSurface{will-change:transform}
+#fanMotion{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+#viewport.preview #fanMotion{opacity:1}
+#viewport.preview #fanSurface{opacity:0;will-change:auto}
+#viewport.zoomed{cursor:grab}
+#viewport.zoomed:active,#viewport.zoomed:active #chart g{cursor:grabbing}
+#chart{display:block;width:100%;height:100%;overflow:visible}
+#chart.clean .pending{display:none}
+#chart g[data-person]{cursor:pointer;outline:none}
+#chart .sector{stroke:var(--paper);stroke-width:3.4;stroke-linejoin:round;pointer-events:visibleFill}
+#viewport:not(.moving) #chart g:hover .sector{stroke:#44645a;stroke-width:3.8}
+#chart g[aria-pressed=true] .sector{stroke:#102e27;stroke-width:5}
+#chart g:focus-visible .sector{stroke:#bc532e;stroke-width:5}
+#chart text,#chart .ornament{pointer-events:none;text-anchor:middle}
+#chart text{font-family:var(--serif)}
+#chart text.flag,.countryInfo b{font-family:"Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif;font-weight:normal}
+#chart text.date{font-family:inherit;font-weight:500}
+#chart text.name,#chart text.date{paint-order:stroke;stroke:#fff3;stroke-width:.5px}
+.countryInfo{font-size:13px;margin-top:8px;color:var(--muted)}
+.countryInfo span{display:flex;gap:7px;align-items:baseline}
+.countryInfo b{font-size:17px}
+.fanRow{position:absolute;z-index:2;left:var(--inset);right:var(--inset);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;pointer-events:none}
+#fanHeader{top:var(--inset)}
+#fanBottom{bottom:var(--inset);align-items:flex-end}
+#fanTitle{margin:2px 0 0 6px;min-width:0}
+#fanTitle h1{font-size:clamp(23px,2.1vw,34px);line-height:1.13;text-wrap:balance}
+#count{font-size:13px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+.canvas:has(.zoomed) #fanTitle{visibility:hidden}
+.fanBar,.fanMenu,#panel{background:var(--card);box-shadow:var(--fanShadow);border:1px solid #224a3524;border-radius:14px;pointer-events:auto}
+.fanBar,.fanBar button,.colorKey,#rootShortcuts,.recenter,#legend button,.pendingControl{display:flex;align-items:center}
+.fanBar{padding:4px;font-size:13px;gap:2px;flex:none}
+.fanBar button{height:36px;min-width:36px;justify-content:center;gap:8px;border-radius:10px;font-weight:550;padding:0 11px;color:var(--pine)}
+.fanBar button:hover,.fanBar button[aria-expanded=true],#panel .close:hover,.fanMenu button:hover,.pendingControl:hover,.recenter:hover{background:#e9efe5}
+.fanBar button:focus-visible,.fanMenu button:focus-visible{outline-offset:-2px}
+.fanBar button:disabled{opacity:.35;cursor:default;background:transparent}
+.fanBar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#fanExpand,#fanSearch,.scale button{padding:0}
+#fanExpand[aria-pressed=true]{color:white;background:var(--pine)}
+#fanBranches svg{width:13px}
+#fanBranches[aria-expanded=true] svg{transform:rotate(180deg)}
+#rootShortcuts,#home{border-left:1px solid var(--rule);margin-left:2px;padding-left:4px}
+#home{border-radius:0 10px 10px 0;padding-inline:10px}
+#fit{width:58px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.colorKey i,#rootShortcuts button:before,#legend button:before{content:"";display:block;width:10px;height:10px;border-radius:50%;background:var(--color,#236d5c);flex:none}
+.colorKey i{width:13px;height:13px;border:1px solid var(--card)}
+.colorKey i+i{margin-left:-5px}
+.colorKey i:nth-child(2),#rootShortcuts button[data-center="gladys"]:before{background:#ac506d}
+.colorKey i:last-child,#rootShortcuts button[data-center="rosana"]:before{background:#9d561b}
+.fanMenu{position:absolute;z-index:5;max-width:calc(100% - 2 * var(--inset));max-height:calc(100% - 96px);overflow:auto;overscroll-behavior:contain;padding:10px;scrollbar-width:thin;font-size:14px}
+#fanSettings{top:calc(var(--inset) + 54px);right:var(--inset);width:306px}
+#fanSettings button,.pendingControl,#legend button{padding:9px 10px;width:100%;text-align:left;border-radius:8px}
+.pendingControl{cursor:pointer;gap:9px}
+.pendingControl input{width:16px;height:16px;accent-color:var(--pine);margin:0}
+#zoomHelp{border-top:1px solid var(--rule);margin:6px 10px 3px;padding-top:10px;font-size:13px;color:var(--muted)}
+#fanBranchMenu{left:var(--inset);bottom:calc(var(--inset) + 54px);width:368px}
+#fanBranchMenu .label{padding:9px 9px 6px}
+#legend{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+#legend button{gap:9px;padding:6px 10px}
+#studyLink{display:grid;gap:5px}
+#studyLink .branchLink{font-size:16px}
+#fanNotices{z-index:1;position:absolute;left:var(--inset);top:var(--noticeY,85px);width:var(--noticeW,240px);max-height:28%;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#fanNotices>div{border-left:3px solid var(--clay);color:#62412d;font-size:13px;line-height:1.5;padding:9px 13px;background:#f9f1df}
+#panel{position:absolute;z-index:4;top:calc(var(--inset) + 56px);bottom:calc(var(--inset) + 56px);right:var(--inset);width:min(396px,39%);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 4px 28px #1d2c211a,0 1px 6px #213c3712}
+#panel.onLeft{right:auto;left:var(--inset)}
+#panel .top{padding:14px 16px 9px 23px}
+#panel .close{width:34px;height:34px;flex:none}
+#bio{overflow:auto;overscroll-behavior:contain;padding:2px 23px 28px;scrollbar-width:thin;overflow-wrap:anywhere}
+#bio h2{font-size:32px}
+#bio .trailLink{display:block}
+#bio .branchLink,#bio .countryInfo+.linkStatus{margin-top:12px}
+.recenter{color:var(--pine);font-size:13px;margin-top:14px;gap:7px;min-height:38px;padding:7px 14px;border:1px solid #cdd3c5;background:var(--card);border-radius:24px;font-weight:500;text-align:left}
+@media(max-width:960px){
+ #tree{--inset:12px}
+ #fanTitle{margin:2px 0 0 2px}
+ #fanHeader .fanBar span{display:none}
+ #fanHeader .fanBar button{padding:0}
+ #panel{width:min(374px,47%)}
+ #rootShortcuts button{padding:0 7px;gap:5px}
+}
+@media(max-width:700px){
+ #tree{--inset:9px}
+ #fanTitle h1{font-size:21px}
+ #count{font-size:12px;margin-top:3px}
+ .fanBar{padding:3px;gap:1px;border-radius:12px;font-size:12px}
+ .fanBar button{min-width:34px;height:35px;padding:0 7px;gap:5px}
+ #fit{width:48px}
+ #fanBranches svg{display:none}
+ #rootShortcuts button{font-size:12px;padding:0 6px}
+ #panel,#panel.onLeft{top:auto;bottom:var(--inset);left:var(--inset);right:var(--inset);height:min(44%,490px);width:auto}
+ #panel.onTop{bottom:auto;top:var(--inset)}
+ #panel .top{padding:10px 12px 4px 18px}
+ #bio{padding:3px 18px 20px}
+ #bio h2{font-size:27px}
+ #tree:has(#panel:not([hidden],.onTop)) #fanBottom,#tree:has(#panel.onTop) #fanHeader{visibility:hidden}
+ #fanNotices>div{font-size:12px;padding:6px 10px}
+}
+@media(max-width:510px){
+ #fanBottom #rootShortcuts{display:none}
+ #fanBranchMenu #rootShortcuts{margin:0 0 4px;padding:0 0 8px;border:0;border-bottom:1px solid var(--rule);gap:4px}
+ #rootShortcuts button{display:flex;gap:6px;align-items:center;justify-content:center;flex:1;border-radius:7px;background:#f2f3eb;min-height:36px}
+}
+@media(max-height:460px){
+ #panel,#panel.onLeft,#panel.onTop{height:auto;top:6px;bottom:6px}
+ #tree:has(#panel:not([hidden])) #fanBottom{visibility:hidden}
+}
+@media print{
+ #tree,.canvas,#viewport,#panel,#panel.onLeft{display:block;position:static;height:auto;overflow:visible;contain:none;width:100%;box-shadow:none;border:0}
+ #panel{break-before:page}
+ #bio{overflow:visible}
+ #fanHeader{position:static;margin:0 0 10px}
+ #fanTitle{visibility:visible!important}
+ #fanSurface{position:static;width:100%!important;height:auto!important;transform:none!important;opacity:1!important}
+ #fanMotion{display:none!important}
+ #chart{height:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .fanBar,#fanBottom,.fanMenu,#fanNotices,#back{display:none!important}
+}

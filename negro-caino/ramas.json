@@ -1,0 +1,62 @@
+[
+  [
+    "juan", "Negro", "juan",
+    "Bautismo de Juan Negro · La Carlota, hacia 1910",
+    "Revisar los asientos de los libros 7 y 8 porque Juan no aparece en el índice consultado. Buscar a Giuseppe o José Negro como padre y comprobar si la madre figura como Juana Garabelo o Garabello.",
+    "indCarl mh fs ig08 mat testimonioNegro"
+  ],
+  [
+    "sara", "Zárate", "sara",
+    "Matrimonio de Sara Zárate y Juan Negro · Córdoba",
+    "Empezar por La Carlota y Santa Eufemia antes de abril de 1938. Si la novia figura como Sara Luisa, hija de Elías Zárate y Camila Jaime, se podría vincular a la madre de Nelso y Norberto con la niña bautizada en 1916.",
+    "sara16 nelso24 nor libSara"
+  ],
+  [
+    "joseFG", "Galvan", "joseFG",
+    "Nacimiento de José Fernando Galvan · 20 de mayo de 1906",
+    "Buscar también la grafía Galván y comprobar si el padre es Rafael. La partida permitiría distinguir a José Fernando de su hijo homónimo y aclarar si el apellido de su madre María era Ibor o Iver.",
+    "mhJoseFG mhGladys"
+  ],
+  [
+    "claudinaS", "Sosa", "claudinaS",
+    "Matrimonio de Claudina Sosa y José Fernando Galvan",
+    "Buscar el lugar de nacimiento y la edad de Claudina para precisar dónde nació hacia febrero de 1917. Cotejar los nombres de sus padres con Ramón Sosa y Ramona Ahumada.",
+    "mhClaudina mhGladys"
+  ],
+  [
+    "ignC", "Caino", "angelaC",
+    "Defunción de Angela Caino · Paraná, marzo de 1931",
+    "Empezar por el 3 de marzo y buscar los nombres de los padres. Si figuran Giacomo Caino y Caterina Stoppello, se podría identificar a la madre de Horacio con Angiola Veneranda, nacida en Lauria en 1850. En Italia, el expediente de la boda de Giacomo y Caterina conserva ambas partidas de nacimiento.",
+    "fsAC ang1850 bapHC censoAC procCaino50 procCate50"
+  ],
+  [
+    "rosaF", "Falco", "gabF",
+    "Matrimonio de Gabriel Ángel Falco y María Esther Herrera · La Rioja, 1 de mayo de 1908",
+    "Comprobar si los padres de Gabriel eran Benito Falco y Encarnación Ballestero. La grafía del apellido de la abuela ayudaría a explicar por qué Rosa figura como Falco Ballesteros.",
+    "mhFal"
+  ],
+  [
+    "pedroR", "Rodríguez", "gotardo",
+    "Bautismo de Gotardo Secundino Spinetti · Nogoyá, 16 de junio de 1897",
+    "Revisar el margen del tomo 17, folio 179, de Nuestra Señora del Carmen. Una nota de reconocimiento por José Abraham Rodríguez podría aclarar por qué el hijo de Clara Spinetti usó Rodríguez de adulto.",
+    "romNog mhRod mhInes"
+  ],
+  [
+    "juanaL", "Leiva", "victorianaS",
+    "Bautismo de Victoriana Brenda Sala · Nogoyá, 16 de diciembre de 1883",
+    "El árbol sitúa su nacimiento en 1884, después del bautismo atribuido. Leer la fecha de nacimiento en Nuestra Señora del Carmen y comprobar si figuran José Salas y Juana Taborda como padres.",
+    "mhLei"
+  ],
+  [
+    "albertinaM", "Valais", "johannZ",
+    "Matrimonio de Johann Baptist Zeiter y Maria Katharina Zimmermann · 12 de febrero de 1804",
+    "Empezar por Visperterminen y buscar la filiación de Johann. Los árboles suizos coinciden en los nombres Anton y Franziska, pero proponen dos apellidos para la madre, Walther y Huser.",
+    "mhZeiter mhZimmer"
+  ],
+  [
+    "pierreFG", "Saboya", "pierreFG",
+    "Matrimonio de Pierre François Gallay y Marie Rose Paccot · Vinzier, 27 de diciembre de 1860",
+    "Comprobar si Marie Rose nació en Vinzier o en La Forclaz. Los nombres de sus padres podrían aclarar si su madre era Anne Marie Dutreuil o Jeanne Dutruel.",
+    "sabFS sabCentro sabVinzier mhGal"
+  ]
+]

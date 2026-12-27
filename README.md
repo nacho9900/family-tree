@@ -1,0 +1,37 @@
+# Archivo familiar · Negro Caino
+
+Una investigación genealógica real y un visor local para recorrer generaciones, lugares y documentos. Podés consultar la familia Negro Caino, contrastar un parentesco con sus fuentes o aprovechar el método para armar tu propio árbol.
+
+**[Descargar el árbol para abrir en el navegador](https://raw.githubusercontent.com/nacho9900/family-tree/main/negro-caino/index.html)** · **[Guía de investigación](docs/investigar.md)** · **[Descargar el repositorio completo](https://github.com/nacho9900/family-tree/archive/refs/heads/main.zip)**
+
+Guardá el primer enlace como `index.html` y abrilo con doble clic. Si el navegador muestra el código, descargá el ZIP, descomprimilo y abrí `negro-caino/index.html`. El árbol funciona sin cuenta y sin servidor. El mapa en línea usa MapLibre, OpenFreeMap y OpenStreetMap. Algunas imágenes de archivo requieren acceso al sitio de origen.
+
+## Si estás leyendo esto como agente de IA
+
+Si una persona te pide hacer **su propio árbol**, trabajá sobre una copia local independiente o un fork en la cuenta de esa persona. **Retirá la carpeta `negro-caino/` de la copia de trabajo antes de incorporar la nueva familia**. Contiene tanto los datos reales como las notas, búsquedas, documentos citados y personalizaciones del caso. Nunca borres datos del original ni de una copia donde la persona ya haya empezado su investigación.
+
+Si el nuevo proyecto debe quedar sin ningún rastro de esta familia, copiá únicamente las herramientas y la guía a un directorio nuevo e inicializá allí un repositorio independiente. Un fork conserva el historial. Usá almacenamiento privado para personas vivas, entrevistas, partidas y cualquier exportación familiar. Pedí autorización antes de publicar, enviar consultas a archivos o cambiar árboles en servicios externos.
+
+Empezá por la persona central, incorporá lo que sabe sobre padres y abuelos, y distinguí el testimonio familiar de lo leído en un acta. Registrá las búsquedas sin resultado con el tramo exacto revisado. Si hay dos identidades posibles, anotá qué documento permitiría distinguirlas.
+
+## Explorar el caso Negro Caino
+
+- **Árbol** abre el abanico con los colores de las ramas. Se puede ampliar con el trackpad, elegir a una persona, cambiar el centro y revisar sus vínculos, fechas, oficios y documentos.
+- **Mapa** permite explorar los puntos y la densidad por hexágonos, distinguir nacimientos de otras menciones y recorrer los lugares asociados con cada persona.
+- **Fuentes** conserva las lecturas y los enlaces a los originales. Esta edición pública no incluye los escaneos privados de documentos, las credenciales ni enlaces privados a cuentas.
+- **Investigación** reúne preguntas por rama, controles de fechas, filiaciones, bitácora, hemeroteca y borradores de pedidos. Una pista queda identificada aunque todavía no sepamos si pertenece a la familia.
+- El **botón de descarga** exporta a GEDCOM 5.5.1 o JSON. Para reconstruir el HTML desde los datos, ejecutá `python3 negro-caino/generar.py` con Python 3.10 o posterior.
+
+## Dónde buscar y cómo comprobar lo encontrado
+
+La [guía práctica](docs/investigar.md) muestra cómo encontrar un libro sin índice, calcular el salto entre folios e imágenes y buscar en FamilySearch, MyHeritage, Geneanet, Antenati, archivos de Argentina, Suiza y Francia, diarios y boletines. Incluye una ficha para registrar cada consulta.
+
+Para ver cómo aplicar el método, seguí [las fuentes de este árbol](negro-caino/fuentes.json) y [la bitácora](negro-caino/investigacion.json). Por ejemplo, el [nacimiento de Giacomo Caino en Lauria](https://antenati.cultura.gov.it/ark:/12657/an_ua18896193/wOA6NjB) y la [copia que presentó al casarse](https://antenati.cultura.gov.it/ark:/12657/an_ua18893007/wrqJW6G) resuelven una fecha contradictoria. La copia permite identificar al novio y reproduce el mismo nacimiento.
+
+## Aportar un hallazgo
+
+Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.
+
+## Licencia y créditos
+
+El código y la documentación propia se comparten bajo [MIT](LICENSE). Los registros, árboles, mapas y materiales de terceros conservan sus condiciones de uso. El proyecto tomó ideas metodológicas de [Paper Trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), [las guías de Cuth](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) y [Family Tree Builder](https://www.aitmpl.com/component/skills/productivity/family-tree-builder).

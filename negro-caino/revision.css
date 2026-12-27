@@ -1,0 +1,40 @@
+#bookMenu,.logFilters,.taskLinks{display:flex;flex-wrap:wrap;gap:8px}
+#bookMenu{border-bottom:1px solid var(--rule);margin:0 0 20px;gap:0 20px}
+#bookMenu button{padding:10px 0;border-bottom:3px solid transparent;color:var(--muted);font-weight:500;font-size:14px}
+#bookMenu button[aria-pressed=true]{border-color:var(--pine);color:var(--pine);font-weight:650}
+.bookIntro,#logTotal{color:var(--muted);font-size:14px}
+#logTotal{margin-top:10px}
+.logFilters input,.logFilters select{min-width:0;max-width:100%;font:inherit;color:inherit;border:1px solid #bec9bd;background:var(--card);padding:10px 12px;border-radius:6px}
+.logFilters input{flex:1 1 245px}
+.taskLinks{margin-top:16px;gap:8px 22px;font-size:14px}
+.task .impact{color:var(--clay);font-weight:600;margin-top:10px;font-size:14px}
+.task:first-of-type{border-left:4px solid var(--pine)}
+.branchTask{margin:8px 0;border:1px solid var(--rule);border-left:4px solid var(--branchColor);padding:14px 18px;background:var(--card)}
+.branchTask summary{color:var(--branchColor)}
+.branchTask summary b{font:22px/1.3 var(--serif);color:var(--pine)}
+.branchTask summary span{float:right;font-size:13px;line-height:28px;color:var(--muted);font-weight:500}
+.branchTask h3,.moreBranches{font-size:21px;line-height:1.25;margin:22px 0 6px}
+.branchTask p,.nextRecord p{font-size:14px;line-height:1.55;margin:10px 0}
+.branchTask .taskLinks{margin-top:8px}
+.nextRecord{font-size:14px}
+#datesReview h3 .link{font:inherit;text-align:left}
+@media(max-width:560px){.branchTask summary span{float:none;display:block;line-height:1.5;margin-left:20px}}
+.grade{display:inline-block;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:600;color:#754321;background:#f7ebd7;margin:10px 0 4px}
+.grade.acta,.grade.hallazgo{background:#e1eee3;color:#20563f}
+.grade.testimonio{background:#e0edf2;color:#255169}
+.grade.indice{background:#f5e8ce;color:#754321}
+.linkStatus small{display:block;color:var(--muted);font-size:13px}
+.rootTrail{display:block;border-left:3px solid #517985;padding-left:10px}
+.grade.sin_coincidencia{background:#e2ebef;color:#2a4e60}
+.grade.acceso{background:#f5dfd9;color:#8a3727}
+#logList p,.proofLine p{margin:8px 0}
+.proofGroup{background:var(--card);border:1px solid var(--rule)}
+.proofRow{margin:6px 0;padding:12px}
+.proofRow small,.trailLink small{display:block;font:normal 13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--muted);margin-top:4px}
+.proofLine{border-top:1px solid var(--rule);padding:9px 0 18px}
+.trailLink{margin-top:12px;text-align:left;font-size:14px;font-weight:600;color:var(--pine)}
+.trailLink svg{margin-left:4px}
+.stripeKey{display:inline-flex;gap:6px;align-items:center;text-align:left}
+.stripeKey:before{content:"";width:20px;height:14px;flex:none;background:repeating-linear-gradient(128deg,#517569 0 4px,#bdcdc3 4px 6px);border-radius:3px}
+.stripeKey:hover,.trailLink:hover{text-decoration:underline}
+@media(max-width:540px){#bookMenu{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.proofGroup{padding:10px}.logFilters select{width:100%}}
