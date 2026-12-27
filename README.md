@@ -63,6 +63,8 @@ La [partida de defunción de Ignacio Eduardo Caino en Nogoyá](https://www.famil
 
 ### Cómo seguir a una persona cuando cambia el nombre de pila
 
+**[Leer la historia de la abuela de Gladys y consultar sus partidas](https://nacho9900.github.io/family-tree/#historia-gladys)**
+
 En la [rama de Ramona Ahumada](https://nacho9900.github.io/family-tree/#ramona-ahumada), la búsqueda por el nombre del novio y los años probables de boda permitió encontrar a la novia como «Nasimisena». El [matrimonio de 1904](https://www.familysearch.org/ark:/61903/3:1:S3HY-XC5T-2G) identifica a Regina Ludueña y da la edad y el origen de su hija. El [censo de La Carlota](https://www.familysearch.org/ark:/61903/3:1:S3HT-XC34-TP) muestra a Naciancena debajo de Regina. El [bautismo de 1885](https://www.familysearch.org/ark:/61903/3:1:S3HT-X9LS-PCC) da Ramona N. y nombra a dos padres, aunque la boda menciona solo a la madre. Por eso se evalúa cada vínculo por separado.
 
 También conviene leer los márgenes. En el [bautismo de José Fernando Galván de 1906](https://www.familysearch.org/ark:/61903/3:1:939D-KG5Y-8) se anotaron el nombre de su esposa, la localidad y la fecha de su boda de 1964. El [original de la ficha militar](https://www.familysearch.org/ark:/61903/3:1:3QHJ-SQ2P-2W41) permite corregir la provincia que proponía el índice automático.

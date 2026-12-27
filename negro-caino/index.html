@@ -621,7 +621,7 @@ body:has(#map.expanded){overflow:hidden}
 <div data-refs="matAhu84 bapRamo85 matReg96 matSosa04"></div>
 <button class="link" data-person="ramonaA">Ver los nombres de Ramona y sus fuentes →</button>
 <button class="link" data-route="reginaL">Seguir a Regina en el mapa →</button>
-<h3>Un casamiento anotado 58 años después</h3>
+<h3>El casamiento de 1964 en un libro de 1906</h3>
 <p>En 1906 bautizaron a José Fernando Galván en Saladillo. Una nota en el margen de esa página cuenta que se casó con <b>Claudina Sosa en Del Carril el 22 de agosto de 1964</b>. El dato enlaza las dos familias y distingue a José Fernando de su hijo del mismo nombre.</p>
 <div data-refs="bapGalvan06 milGalvan"></div>
 <p>En la boda de los padres de José Fernando aparece otra pista. María Iver era de Saladillo y su padre, Santiago, figura como irlandés. Para saber si también usó el apellido Evers queda por localizar el bautismo de María.</p>
@@ -1627,7 +1627,7 @@ function branchSummary([root,title,target,record,why,keys]){
 const branchRows=cuaderno.ramas.filter(r=>paths.get(r[0]).length===3);
 $('byBranch').innerHTML='<p class="bookIntro">Cada rama empieza en uno de tus bisabuelos. Abrila para ver la generación más lejana y el documento que conviene buscar. Los recuentos incluyen los vínculos en revisión del abanico principal.</p>'+
  branchRows.map(branchSummary).join('')+
- '<h3 class="moreBranches">Dos líneas de la rama Rodríguez</h3><p class="bookIntro">Estos recuentos empiezan en Albertina Mangisch y Pierre François Gallay. Ya están incluidos en Rodríguez.</p>'+
+ '<h3 class="moreBranches">Otras líneas para explorar</h3><p class="bookIntro">Estos recuentos empiezan más atrás. Las personas de cada línea ya están incluidas en la rama de su bisabuelo o bisabuela.</p>'+
  cuaderno.ramas.filter(r=>!branchRows.includes(r)).map(branchSummary).join('');
 $('datesReview').innerHTML='<p class="bookIntro">'+cuaderno.fechas.length+' casos para cotejar. Se comparan fechas de las fichas y se incluyen versiones distintas que figuran en las notas. Un nacimiento anterior a la boda es una pista para buscar otros registros.</p>'+
  cuaderno.fechas.map(([id,heading,note,keys])=>'<article><div class="label">'+esc(heading)+'</div><h3>'+personRef(id)+'</h3><p>'+esc(note)+'</p>'+references(keys.split(' '))+'</article>').join('');
@@ -1815,7 +1815,7 @@ function view(v){
  window.scrollTo(0,0);if(v==='tree')sizeFan();
  if(v==='docs')loadRecords();
  if(v==='figures')loadFigures();
- else if(location.hash.startsWith('#personajes'))history.replaceState(null,'',location.pathname+location.search);
+ else if(location.hash.startsWith('#personajes')||(v!=='research'&&location.hash==='#historia-gladys'))history.replaceState(null,'',location.pathname+location.search);
 }
 function person(id){
  closeFanMenu();
@@ -2187,11 +2187,18 @@ function startAtlas(){
  }).catch(fallbackMap);
 }
 
-const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA']]);
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],['#historia-gladys','gladys']]);
+function visitStory(){
+ if(location.hash!=='#historia-gladys')return;
+ openBook('notes');
+ $('historiaGladys').scrollIntoView({block:'start'});
+}
 showFan(branchHashes.get(location.hash)||'ignacio');
 visitFigures();
+visitStory();
 window.addEventListener('hashchange',()=>{
  if(visitFigures())return;
+ if(location.hash==='#historia-gladys')return visitStory();
  if(branchHashes.has(location.hash)||!location.hash)showFan(branchHashes.get(location.hash)||'ignacio');
 });
 </script></html>

@@ -104,7 +104,7 @@ function branchSummary([root,title,target,record,why,keys]){
 const branchRows=cuaderno.ramas.filter(r=>paths.get(r[0]).length===3);
 $('byBranch').innerHTML='<p class="bookIntro">Cada rama empieza en uno de tus bisabuelos. Abrila para ver la generación más lejana y el documento que conviene buscar. Los recuentos incluyen los vínculos en revisión del abanico principal.</p>'+
  branchRows.map(branchSummary).join('')+
- '<h3 class="moreBranches">Dos líneas de la rama Rodríguez</h3><p class="bookIntro">Estos recuentos empiezan en Albertina Mangisch y Pierre François Gallay. Ya están incluidos en Rodríguez.</p>'+
+ '<h3 class="moreBranches">Otras líneas para explorar</h3><p class="bookIntro">Estos recuentos empiezan más atrás. Las personas de cada línea ya están incluidas en la rama de su bisabuelo o bisabuela.</p>'+
  cuaderno.ramas.filter(r=>!branchRows.includes(r)).map(branchSummary).join('');
 $('datesReview').innerHTML='<p class="bookIntro">'+cuaderno.fechas.length+' casos para cotejar. Se comparan fechas de las fichas y se incluyen versiones distintas que figuran en las notas. Un nacimiento anterior a la boda es una pista para buscar otros registros.</p>'+
  cuaderno.fechas.map(([id,heading,note,keys])=>'<article><div class="label">'+esc(heading)+'</div><h3>'+personRef(id)+'</h3><p>'+esc(note)+'</p>'+references(keys.split(' '))+'</article>').join('');

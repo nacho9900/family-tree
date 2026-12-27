@@ -265,7 +265,7 @@ dialog .studyLabel{margin:20px 0 6px}
 <div data-refs="matAhu84 bapRamo85 matReg96 matSosa04"></div>
 <button class="link" data-person="ramonaA">Ver los nombres de Ramona y sus fuentes →</button>
 <button class="link" data-route="reginaL">Seguir a Regina en el mapa →</button>
-<h3>Un casamiento anotado 58 años después</h3>
+<h3>El casamiento de 1964 en un libro de 1906</h3>
 <p>En 1906 bautizaron a José Fernando Galván en Saladillo. Una nota en el margen de esa página cuenta que se casó con <b>Claudina Sosa en Del Carril el 22 de agosto de 1964</b>. El dato enlaza las dos familias y distingue a José Fernando de su hijo del mismo nombre.</p>
 <div data-refs="bapGalvan06 milGalvan"></div>
 <p>En la boda de los padres de José Fernando aparece otra pista. María Iver era de Saladillo y su padre, Santiago, figura como irlandés. Para saber si también usó el apellido Evers queda por localizar el bautismo de María.</p>
@@ -592,7 +592,7 @@ function view(v){
  window.scrollTo(0,0);if(v==='tree')sizeFan();
  if(v==='docs')loadRecords();
  if(v==='figures')loadFigures();
- else if(location.hash.startsWith('#personajes'))history.replaceState(null,'',location.pathname+location.search);
+ else if(location.hash.startsWith('#personajes')||(v!=='research'&&location.hash==='#historia-gladys'))history.replaceState(null,'',location.pathname+location.search);
 }
 function person(id){
  closeFanMenu();
@@ -719,11 +719,18 @@ document.addEventListener('click',e=>{
 });
 modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
 %%MAPA%%
-const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA']]);
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],['#historia-gladys','gladys']]);
+function visitStory(){
+ if(location.hash!=='#historia-gladys')return;
+ openBook('notes');
+ $('historiaGladys').scrollIntoView({block:'start'});
+}
 showFan(branchHashes.get(location.hash)||'ignacio');
 visitFigures();
+visitStory();
 window.addEventListener('hashchange',()=>{
  if(visitFigures())return;
+ if(location.hash==='#historia-gladys')return visitStory();
  if(branchHashes.has(location.hash)||!location.hash)showFan(branchHashes.get(location.hash)||'ignacio');
 });
 </script></html>
