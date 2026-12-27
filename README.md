@@ -46,6 +46,12 @@ La [guía práctica](docs/investigar.md) muestra cómo encontrar un libro sin í
 
 Para ver cómo aplicar el método, seguí [las fuentes de este árbol](negro-caino/fuentes.json) y [la bitácora](negro-caino/investigacion.json). Por ejemplo, el [nacimiento de Giacomo Caino en Lauria](https://antenati.cultura.gov.it/ark:/12657/an_ua18896193/wOA6NjB) y la [copia que presentó al casarse](https://antenati.cultura.gov.it/ark:/12657/an_ua18893007/wrqJW6G) resuelven una fecha contradictoria. La copia permite identificar al novio y reproduce el mismo nacimiento.
 
+### Cómo se unieron las ramas de Lauria y Entre Ríos
+
+En [Lauria, en 1850](https://antenati.cultura.gov.it/ark:/12657/an_ua18898103/5YXQODy), los padres de Angiola Veneranda Caino eran Giacomo Caino y Caterina Stoppello. La [defunción de Angela en Paraná](https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QQG-ZKLV) nombra a Santiago Caino y Catalina Stoppello. La edad y la nacionalidad también coinciden.
+
+El dato que permite seguir a la familia en La Paz está en dos imágenes seguidas. El [bautismo de Horacio](https://www.familysearch.org/ark:/61903/3:1:939F-V31V-X) nombra a su madre Angela. En la [página siguiente](https://www.familysearch.org/ark:/61903/3:1:939F-V31G-N), Santiago y Catalina apadrinaron a otro hijo de Angela ese mismo día. El [acta de defunción de Santiago](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7JF) continúa en [la imagen 342](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7T7). El índice lo llama Cano. Conviene abrir las imágenes y leer también los asientos contiguos.
+
 ## Aportar un hallazgo
 
 Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.

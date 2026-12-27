@@ -164,6 +164,18 @@
       "censoAC"
     ]
   ],
+  "corMag": [
+    "Costurera · identificación probable en 1895",
+    [
+      "censoAC"
+    ]
+  ],
+  "horC": [
+    "Empleado",
+    [
+      "defHC63"
+    ]
+  ],
   "juana": [
     "Quehaceres del hogar",
     [
@@ -177,8 +189,9 @@
     ]
   ],
   "giacomoC": [
-    "Jornalero según Geneanet",
+    "Jornalero",
     [
+      "defGiac00",
       "itGeneC"
     ]
   ],

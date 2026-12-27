@@ -46,7 +46,12 @@
       "antonioSal",
       "joaquinaA",
       "mathiasG",
-      "mariaMay"
+      "mariaMay",
+      "berardinoC",
+      "boscoA",
+      "pasqualeCast",
+      "vittoriaCast",
+      "pasqualeSt"
     ],
     [
       "mattia",
@@ -71,7 +76,11 @@
       "joseAS",
       "antoniaG",
       "joseHR",
-      "mariaHC"
+      "mariaHC",
+      "feliceC",
+      "angCast",
+      "franSt",
+      "domGa"
     ],
     [
       "avo",
@@ -91,7 +100,9 @@
       "florentinaH",
       "franB",
       "hermL",
-      "domRot"
+      "domRot",
+      "giacomoC",
+      "cateSt"
     ],
     [
       "giovanni",
@@ -4321,9 +4332,10 @@
         "mhHC",
         "fsHC",
         "mhC",
-        "testimonioDirecto"
+        "testimonioDirecto",
+        "defHC63"
       ],
-      "nota": "MyHeritage sitúa su nacimiento en Federal el 11 de noviembre de 1911. La ficha vinculada de FamilySearch dice 1910. El bautismo que figura el 26 de octubre de 1911 es anterior a la primera fecha. Conservar ambas lecturas hasta ver la partida.",
+      "nota": "MyHeritage sitúa su nacimiento en Federal el 11 de noviembre de 1911. La ficha vinculada de FamilySearch dice 1910. El bautismo que figura el 26 de octubre de 1911 es anterior a la primera fecha. Conservar ambas lecturas hasta ver la partida. En la defunción de Horacio de febrero de 1963 el declarante Ignacio Caino tenía 52 años. Si era su hijo, esa edad concuerda con noviembre de 1910.",
       "investigacion": [
         "pasajeC"
       ],
@@ -4434,12 +4446,15 @@
       "rol": "Tatarabuelo de Ignacio",
       "fecha": "1883 – 1963",
       "fuentes": [
-        "mhHC",
         "bapHC",
+        "matHC08",
+        "defHC63",
+        "bautHnos86",
+        "mhHC",
         "fsHC",
         "indHC"
       ],
-      "nota": "El índice del bautismo en La Paz identifica a Angela Caino como madre. Los árboles discrepan sobre el nombre del padre. La esposa y los siete hijos coinciden. Se conserva también la variante Oracio.",
+      "nota": "Hijo de Angela Caino. El bautismo, la boda y la defunción coinciden en la madre. Ninguna de las tres partidas identifica al padre. Casado con Corina Barrios, vivió en Paraná y Federal.",
       "variantes": [
         "Oracio /Caino/"
       ],
@@ -4454,14 +4469,7 @@
           "6 AUG 1883",
           "La Paz, Entre Ríos, Argentina",
           [
-            "mhHC"
-          ]
-        ],
-        [
-          "DEAT",
-          "15 FEB 1963",
-          "Federal, Entre Ríos, Argentina",
-          [
+            "bapHC",
             "mhHC"
           ]
         ],
@@ -4470,8 +4478,23 @@
           "11 APR 1886",
           "La Paz, Entre Ríos, Argentina",
           [
-            "bapHC",
-            "fsHC"
+            "bapHC"
+          ]
+        ],
+        [
+          "RESI",
+          "1908",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "matHC08"
+          ]
+        ],
+        [
+          "DEAT",
+          "15 FEB 1963",
+          "Federal, Entre Ríos, Argentina",
+          [
+            "defHC63"
           ]
         ]
       ],
@@ -4479,15 +4502,22 @@
         [
           "11 abr 1886",
           "Bautismo en La Paz",
-          "El lote G01127-4 remite al microfilm 1368608. La ficha nombra a Angela. Falta leer la partida.",
-          "bapHC"
+          "La partida 140 confirma que nació el 6 de agosto de 1883. Uno de sus padrinos fue Santo Caino. Siguen tres bautismos de hijos de Angela.",
+          "bapHC",
+          "bautHnos86"
         ],
         [
           "26 sep 1908",
-          "Matrimonio en Concordia",
-          "El árbol da la fecha completa. El índice de San Antonio asocia H. Caino y C. Barrios al folio 461.",
-          "indHC",
-          "mhHC"
+          "Matrimonio en Villa Federal",
+          "En el folio 461 aparece como natural de La Paz y vecino de Paraná. El libro está en la serie parroquial de Concordia.",
+          "matHC08",
+          "indHC"
+        ],
+        [
+          "15 feb 1963",
+          "Defunción en Federal",
+          "Era empleado. Declaró Ignacio Caino, de 52 años. El asiento reúne a Horacio, su esposa Corina y su madre Angela.",
+          "defHC63"
         ]
       ]
     },
@@ -4497,16 +4527,19 @@
       "fecha": "n. 1885",
       "fuentes": [
         "mhBar",
-        "indHC"
+        "indHC",
+        "matHC08",
+        "defHC63"
       ],
-      "nota": "Nacida en Concordia. En el árbol figura en Villa Federal en 1895 y en Buenos Aires al fallecer. Falta la fecha de muerte.",
+      "nota": "Su boda la identifica como natural de Villa Federal, hija de Ignacio Barrios y Jerónima Luna. El día y año de nacimiento proceden del árbol familiar, que sitúa el nacimiento en Concordia. Con esa fecha tendría 22 años en la boda, donde se declararon 23. En 1963 figura como esposa de Horacio.",
       "eventos": [
         [
           "BIRT",
           "13 DEC 1885",
-          "Concordia, Entre Ríos, Argentina",
+          "Federal, Entre Ríos, Argentina",
           [
-            "mhBar"
+            "mhBar",
+            "matHC08"
           ]
         ],
         [
@@ -4652,9 +4685,13 @@
       "fuentes": [
         "mhHC",
         "fsHC",
-        "mhAC"
+        "mhAC",
+        "defAngela31",
+        "bapHC",
+        "matHC08",
+        "defHC63"
       ],
-      "nota": "Victoriano en el árbol familiar y Octavio en la ficha de Horacio en FamilySearch. Falta un original que identifique al padre. No se adopta el límite de defunción de 1895 ni se afirma que fueran esposos.",
+      "nota": "MyHeritage atribuye la paternidad a Victoriano. FamilySearch propone a Octavio. La defunción de Angela dice que fue viuda de Octaviano Mogliocchini. Falta demostrar que Victoriano y Octaviano sean la misma persona y que este último fuera padre de Horacio. La atribución se conserva como hipótesis.",
       "variantes": [
         "Octavio /Magliocchini/",
         "Octaviano /Magliocchini/"
@@ -4672,26 +4709,44 @@
       ]
     },
     "angelaC": {
-      "nombre": "Angela Caino",
+      "nombre": "Angiola Veneranda Caino",
       "rol": "Madre de Horacio Caino",
-      "fecha": "c. 1852",
+      "fecha": "1850 – 1931",
       "fuentes": [
-        "censoAC",
+        "ang1850",
+        "defAngela31",
         "bapHC",
-        "mhAC",
-        "fsAC"
+        "bautHnos86",
+        "matHC08",
+        "defHC63",
+        "censoAC",
+        "mat1850",
+        "fsAC",
+        "mhAC"
       ],
-      "nota": "Italiana, costurera. Figura con 42 años en el censo. El árbol propone Lauria. La coincidencia de seis hijos con la ficha de Angiola Veneranda justifica investigar la diferencia de edad y el nombre del compañero.",
+      "nota": "Nacida en Lauria como Angiola Veneranda, en Entre Ríos aparece como Angela. La filiación de la partida italiana coincide con su defunción en Paraná. Su padre Giacomo figura en Argentina como Santiago y su madre Caterina como Catalina.",
       "variantes": [
-        "Angela /Caíno/"
+        "Angela /Caino/",
+        "Ángela /Caino/",
+        "Angela /Caíno/",
+        "Angela /Caino de Mogliocchini/",
+        "Angela /Cayena/"
       ],
       "eventos": [
         [
           "BIRT",
-          "ABT 1852",
-          "Italia",
+          "15 NOV 1850",
+          "Lauria, Potenza, Basilicata, Italia",
           [
-            "censoAC"
+            "ang1850"
+          ]
+        ],
+        [
+          "BAPM",
+          "15 NOV 1850",
+          "San Giacomo, Lauria, Potenza, Basilicata, Italia",
+          [
+            "ang1850"
           ]
         ],
         [
@@ -4701,14 +4756,51 @@
           [
             "censoAC"
           ]
+        ],
+        [
+          "DEAT",
+          "3 MAR 1931",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "defAngela31"
+          ]
         ]
       ],
       "hechos": [
         [
+          "15 nov 1850",
+          "Lauria, Basilicata",
+          "Giacomo Caino y Caterina Stoppello inscribieron a su hija. El nombre continúa en la página siguiente. Fue bautizada en San Giacomo ese mismo día.",
+          "ang1850",
+          "mat1850"
+        ],
+        [
+          "11 abr 1886",
+          "Cuatro bautismos en La Paz",
+          "Horacio, Eduardo, Margarita y Santiago figuran en cuatro asientos seguidos como hijos de Angela Caino, italiana y soltera. Los padrinos del menor se llaman como los padres de Angela.",
+          "bapHC",
+          "bautHnos86"
+        ],
+        [
           "1895",
-          "La Paz, Entre Ríos",
-          "Angela figura entre las personas censadas. En los dos renglones siguientes aparecen Corina y Octavia Caino.",
-          "censoAC"
+          "Costurera en La Paz",
+          "El censo le atribuye 42 años. Habría tenido 44 según el acta de Lauria. Corina y Octavia Caino figuran en los dos renglones siguientes.",
+          "censoAC",
+          "ang1850"
+        ],
+        [
+          "26 sep 1908",
+          "Boda de Horacio en Villa Federal",
+          "El libro de Concordia la nombra como madre del novio, nacido en La Paz y vecino de Paraná.",
+          "matHC08"
+        ],
+        [
+          "3 mar 1931",
+          "Defunción en Paraná",
+          "Murió a los 80 años. Figura como viuda de Octaviano Mogliocchini, hija de Santiago Caino y Catalina Stoppello. Ambos padres habían fallecido en Entre Ríos.",
+          "defAngela31",
+          "defGiac00",
+          "defCate06"
         ]
       ]
     },
@@ -4738,13 +4830,14 @@
     },
     "eduMag": {
       "nombre": "Eduardo Caino Magliocchini",
-      "rol": "Hermano de Horacio según el árbol",
+      "rol": "Hermano materno de Horacio",
       "fecha": "1884 – 1969",
       "fuentes": [
         "mhAC",
-        "fsAC"
+        "fsAC",
+        "bautHnos86"
       ],
-      "nota": "En MyHeritage aparecen dos fichas de Eduardo con iguales fechas. Se las representa como una sola hipótesis de identidad. No confundir con Eduardo Ignacio, nacido en 1944.",
+      "nota": "Bautizado como Eduardo Caino. El asiento 141 respalda el nacimiento del 15 de agosto de 1884. Las dos fichas de MyHeritage se conservan reunidas por sus fechas coincidentes. El apellido Magliocchini procede del árbol.",
       "variantes": [
         "Eduardo /Caino/",
         "Eduardo /Magliocchini Caino/"
@@ -4756,7 +4849,16 @@
           "15 AUG 1884",
           "La Paz, Entre Ríos, Argentina",
           [
+            "bautHnos86",
             "mhAC"
+          ]
+        ],
+        [
+          "BAPM",
+          "11 APR 1886",
+          "La Paz, Entre Ríos, Argentina",
+          [
+            "bautHnos86"
           ]
         ],
         [
@@ -4767,45 +4869,89 @@
             "mhAC"
           ]
         ]
+      ],
+      "hechos": [
+        [
+          "11 abr 1886",
+          "Bautismo en La Paz",
+          "La partida 141 de Nuestra Señora de La Paz nombra a Angela Caino, italiana y soltera.",
+          "bautHnos86"
+        ]
       ]
     },
     "margaC": {
       "nombre": "Margarita Caino",
-      "rol": "Hijos atribuidos a Angela",
+      "rol": "Hermana materna de Horacio",
       "fecha": "n. 1885",
       "fuentes": [
         "mhAC",
-        "fsAC"
+        "fsAC",
+        "bautHnos86"
       ],
-      "nota": "El árbol sitúa el nacimiento en La Paz. Las dos fechas atribuidas a 1885 son incompatibles entre sí. Se omite la fecha exacta hasta obtener partidas.",
+      "nota": "La partida 142 da como madre a Angela. El nacimiento se lee como 1 de octubre del año anterior. El de su hermano Santiago aparece demasiado cerca. Se conserva solo el año hasta cotejar ambos registros civiles.",
       "eventos": [
         [
           "BIRT",
           "1885",
           "La Paz, Entre Ríos, Argentina",
           [
+            "bautHnos86",
             "mhAC"
           ]
+        ],
+        [
+          "BAPM",
+          "11 APR 1886",
+          "La Paz, Entre Ríos, Argentina",
+          [
+            "bautHnos86"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "11 abr 1886",
+          "Bautismo en La Paz",
+          "La partida 142 de Nuestra Señora de La Paz nombra a Angela Caino, italiana y soltera.",
+          "bautHnos86"
         ]
       ]
     },
     "santiagoC": {
       "nombre": "Santiago Caino",
-      "rol": "Hijos atribuidos a Angela",
+      "rol": "Hermano materno de Horacio",
       "fecha": "n. 1885",
       "fuentes": [
         "mhAC",
-        "fsAC"
+        "fsAC",
+        "bautHnos86"
       ],
-      "nota": "El árbol sitúa el nacimiento en La Paz. Las dos fechas atribuidas a 1885 son incompatibles entre sí. Se omite la fecha exacta hasta obtener partidas.",
+      "nota": "Los padrinos fueron Santiago Caino y Catalina Stoppello, los padres de Angela. La partida 143 refiere diciembre del año anterior, apenas dos meses después de la fecha de Margarita. La fecha exacta queda en revisión.",
       "eventos": [
         [
           "BIRT",
           "1885",
           "La Paz, Entre Ríos, Argentina",
           [
+            "bautHnos86",
             "mhAC"
           ]
+        ],
+        [
+          "BAPM",
+          "11 APR 1886",
+          "La Paz, Entre Ríos, Argentina",
+          [
+            "bautHnos86"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "11 abr 1886",
+          "Bautismo en La Paz",
+          "La partida 143 de Nuestra Señora de La Paz nombra a Angela Caino, italiana y soltera.",
+          "bautHnos86"
         ]
       ]
     },
@@ -4815,7 +4961,8 @@
       "fecha": "n. 1889",
       "fuentes": [
         "mhAC",
-        "fsAC"
+        "fsAC",
+        "censoAC"
       ],
       "nota": "En el censo de 1895 figura una Octavia de seis años junto a Angela y Corina.",
       "apellido": "Caino Magliocchini",
@@ -4836,7 +4983,8 @@
       "fecha": "1851 – 1896/1902",
       "fuentes": [
         "mhBar",
-        "indBarL"
+        "indBarL",
+        "matHC08"
       ],
       "nota": "La ficha sitúa la defunción en Federal entre 1896 y 1902. Falta la partida.",
       "eventos": [
@@ -4872,7 +5020,8 @@
       "fecha": "1857 – 1885/86",
       "fuentes": [
         "mhBar",
-        "indBarL"
+        "indBarL",
+        "matHC08"
       ],
       "nota": "La ficha propone Villa Federal y sitúa su muerte alrededor del nacimiento de Corina. Buscar el asiento civil y el bautismo de su hija.",
       "eventos": [
@@ -4892,6 +5041,9 @@
             "mhBar"
           ]
         ]
+      ],
+      "variantes": [
+        "Jerónima /Luna/"
       ]
     },
     "franB": {
@@ -5059,56 +5211,21 @@
       "breve": "Rosa Carrizo",
       "apellido": "Del Morales Carrizo"
     },
-    "angiola": {
-      "nombre": "Angiola Veneranda Caino",
-      "rol": "Posible identidad de Angela",
-      "fecha": "n. 1850",
-      "fuentes": [
-        "ang1850",
-        "mat1850",
-        "fsAC"
-      ],
-      "nota": "Nació el 15 de noviembre de 1850 en Lauria. El acta nombra a ambos padres. Se mantiene separada de Angela, madre de Horacio en La Paz.",
-      "estudio": "lauria",
-      "eventos": [
-        [
-          "BIRT",
-          "15 NOV 1850",
-          "Lauria, Potenza, Basilicata, Italia",
-          [
-            "ang1850"
-          ]
-        ],
-        [
-          "BAPM",
-          "15 NOV 1850",
-          "San Giacomo, Lauria, Potenza, Basilicata, Italia",
-          [
-            "ang1850"
-          ]
-        ]
-      ],
-      "hechos": [
-        [
-          "1862–1864",
-          "El problema de los dos Pascuales",
-          "Una ficha da a Pasquale Caino por fallecido el 11 de agosto de 1864. Otra atribuye al zapatero Pascual Caino idénticos padres y nacimiento, el 17 de julio de 1862 en Lauria. Para distinguirlos hay que cotejar la defunción con la boda de Pascual y Luisa Rosa Milesi del 22 de junio de 1895 en San Javier, Santa Fe.",
-          "itGeneC"
-        ]
-      ]
-    },
     "giacomoC": {
       "nombre": "Giacomo Caino",
       "rol": "Padre de Angiola",
-      "fecha": "n. 1825",
+      "fecha": "1825 – 1900",
       "fuentes": [
         "nacCaino25",
         "mat1850",
         "ang1850",
-        "procCaino50"
+        "procCaino50",
+        "bautHnos86",
+        "defGiac00",
+        "defCate06",
+        "defAngela31"
       ],
-      "nota": "Nació y fue bautizado el 12 de mayo de 1825. El 9 de febrero de 1850 tenía 24 años cumplidos, aunque el acta matrimonial le atribuye 25. Coinciden su nombre, la localidad y ambos padres.",
-      "estudio": "lauria",
+      "nota": "Hijo de Feliceantonio Caino y Angiola Castelluccio según las actas italianas. Con el nombre Santiago y su esposa Catalina aparece en La Paz en 1886. La defunción lo identifica como jornalero italiano, de unos 75 años, casado con Catalina. El apellido que se dio allí para su madre discrepa con las partidas de Lauria.",
       "eventos": [
         [
           "BIRT",
@@ -5126,6 +5243,14 @@
           [
             "nacCaino25",
             "procCaino50"
+          ]
+        ],
+        [
+          "DEAT",
+          "25 JAN 1900",
+          "La Paz, Entre Ríos, Argentina",
+          [
+            "defGiac00"
           ]
         ]
       ],
@@ -5152,24 +5277,38 @@
           "itGeneC"
         ],
         [
+          "11 abr 1886",
+          "Padrino en La Paz",
+          "Santiago Caino y Catalina Stoppello apadrinaron a Santiago, hijo de Angela Caino. Esta partida sitúa a la pareja en Entre Ríos.",
+          "bautHnos86"
+        ],
+        [
           "25 ene 1900",
-          "Una posible defunción en La Paz",
-          "El mismo árbol lo sitúa en Entre Ríos como jornalero. Una partida que lo nombre Santiago Caino y mencione a Catalina Stoppello o a sus padres podría unir la trayectoria argentina con la italiana. La fecha queda como pista.",
-          "itGeneC"
+          "Defunción en La Paz",
+          "Vicente Stoppello declaró la muerte al día siguiente. La partida da 75 años. Según el nacimiento del 12 de mayo aún tenía 74. Su esposa aparece nuevamente como viuda en Paraná.",
+          "defGiac00",
+          "defCate06",
+          "nacCaino25"
         ]
+      ],
+      "variantes": [
+        "Santiago /Caino/"
       ]
     },
     "cateSt": {
       "nombre": "Caterina Stoppello",
       "rol": "Madre de Angiola",
-      "fecha": "n. 1827",
+      "fecha": "1827 – 1906",
       "fuentes": [
         "mat1850",
         "ang1850",
-        "procCate50"
+        "procCate50",
+        "bautHnos86",
+        "defGiac00",
+        "defCate06",
+        "defAngela31"
       ],
-      "nota": "Su expediente de matrimonio conserva una copia del acta de nacimiento 130 de Lauria. En ella se nombra también a su abuelo paterno, Pasquale Stoppello.",
-      "estudio": "lauria",
+      "nota": "El expediente matrimonial conserva una copia del acta 130 de Lauria y nombra al abuelo Pasquale. En La Paz aparece como Catalina. Murió en Paraná, viuda de Santiago Caino. El apellido de su madre se lee de dos formas en los documentos.",
       "hechos": [
         [
           "16 may 1827",
@@ -5190,6 +5329,18 @@
           "El problema de los dos Pascuales",
           "Una ficha da a Pasquale Caino por fallecido el 11 de agosto de 1864. Otra atribuye al zapatero Pascual Caino idénticos padres y nacimiento, el 17 de julio de 1862 en Lauria. Para distinguirlos hay que cotejar la defunción con la boda de Pascual y Luisa Rosa Milesi del 22 de junio de 1895 en San Javier, Santa Fe.",
           "itGeneC"
+        ],
+        [
+          "11 abr 1886",
+          "Madrina en La Paz",
+          "Santiago Caino y Catalina Stoppello aparecen como padrinos en la partida 143.",
+          "bautHnos86"
+        ],
+        [
+          "6 jul 1906",
+          "Defunción en Paraná",
+          "Domingo Stoppello denunció la muerte de su tía Catalina, viuda de Santiago. Consta como hija de Francisco Stoppello y Dominga Grillo.",
+          "defCate06"
         ]
       ],
       "eventos": [
@@ -5208,7 +5359,20 @@
           [
             "procCate50"
           ]
+        ],
+        [
+          "DEAT",
+          "6 JUL 1906",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "defCate06"
+          ]
         ]
+      ],
+      "variantes": [
+        "Catalina /Stoppello/",
+        "Catalina /Stopello/",
+        "Catalina /Stoppello de Caino/"
       ]
     },
     "feliceC": {
@@ -5220,10 +5384,10 @@
         "ang1850",
         "bodaCaino24",
         "nacCaino25",
-        "procCaino50"
+        "procCaino50",
+        "defGiac00"
       ],
       "nota": "Nació en Lauria. Al casarse se lo identifica como hijo de Berardino Caino y Angiola Bosco. Su oficio de jornalero reaparece en la partida de su hijo. En 1825 declaró 40 años.",
-      "estudio": "lauria",
       "hechos": [
         [
           "9 y 10 abr 1824",
@@ -5271,10 +5435,10 @@
         "mat1850",
         "bodaCaino24",
         "nacCaino25",
-        "procCaino50"
+        "procCaino50",
+        "defGiac00"
       ],
-      "nota": "Nació en Lauria. La promesa matrimonial la identifica como hija de Pasquale Castelluccio y Vittoria. El apellido Castelluccio se confirma también en el nacimiento de Giacomo.",
-      "estudio": "lauria",
+      "nota": "Nació en Lauria. La promesa matrimonial la identifica como hija de Pasquale Castelluccio y Vittoria. El apellido Castelluccio se confirma también en el nacimiento de Giacomo. La defunción de Santiago en La Paz da Angela Sarubi. Se conserva Castelluccio por el nacimiento del hijo y los matrimonios de 1824 y 1850.",
       "hechos": [
         [
           "9 y 10 abr 1824",
@@ -5312,10 +5476,10 @@
       "fecha": "n. c. 1805",
       "fuentes": [
         "mat1850",
-        "procCate50"
+        "procCate50",
+        "defCate06"
       ],
       "nota": "En 1827 declaró tener 22 años y ser hijo de Pasquale Stoppello. Estaba domiciliado en Lauria.",
-      "estudio": "lauria",
       "eventos": [
         [
           "BIRT",
@@ -5333,6 +5497,9 @@
             "procCate50"
           ]
         ]
+      ],
+      "variantes": [
+        "Francisco /Stoppello/"
       ]
     },
     "domGa": {
@@ -5341,10 +5508,10 @@
       "fecha": "n. c. 1806",
       "fuentes": [
         "mat1850",
-        "procCate50"
+        "procCate50",
+        "defCate06"
       ],
-      "nota": "En el extracto del nacimiento de su hija Caterina se lee Domenica Gallo, de 21 años y domiciliada en Lauria.",
-      "estudio": "lauria",
+      "nota": "La madre de Caterina figura junto a Francesco Stoppello en Italia y Argentina. La lectura del apellido difiere entre Gallo en el extracto de 1827 y Grillo en la defunción de 1906. Falta el cotejo del nacimiento original y del matrimonio de los padres.",
       "eventos": [
         [
           "BIRT",
@@ -5362,7 +5529,12 @@
             "procCate50"
           ]
         ]
-      ]
+      ],
+      "variantes": [
+        "Domenica /Grillo/",
+        "Dominga /Grillo/"
+      ],
+      "grafia_dudosa": true
     },
     "joseFG": {
       "nombre": "José Fernando Galvan",
@@ -6808,7 +6980,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itDomenicaC": {
@@ -6819,7 +6990,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itVittoriaC": {
@@ -6830,7 +7000,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itPascaleC": {
@@ -6841,7 +7010,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itGiovannaC": {
@@ -6852,7 +7020,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itFilippoC": {
@@ -6863,7 +7030,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itMariantoniaC": {
@@ -6874,18 +7040,17 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itSantoC": {
       "nombre": "Santo Caino",
       "rol": "Posible hermano de Angiola Veneranda",
       "fecha": "n. 1857",
-      "nota": "Erben propone el 2 de febrero de 1857 en Lauria. La pista argentina es la boda con Juana Quiroz del 9 de agosto de 1879 en San Roque, Corrientes. Si la partida identifica a ambos padres se podrá cotejar con el nacimiento italiano.",
+      "nota": "Erben propone el 2 de febrero de 1857 en Lauria. La pista argentina es la boda con Juana Quiroz del 9 de agosto de 1879 en San Roque, Corrientes. Si la partida identifica a ambos padres se podrá cotejar con el nacimiento italiano. En La Paz, un Santo Caino apadrinó a Horacio en 1886. La partida no precisa su parentesco.",
       "fuentes": [
-        "itGeneC"
+        "itGeneC",
+        "bapHC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "itFrancescaC": {
@@ -6896,7 +7061,6 @@
       "fuentes": [
         "itGeneC"
       ],
-      "estudio": "lauria",
       "pista": true
     },
     "suFranz": {
@@ -8003,7 +8167,6 @@
     "berardinoC": {
       "nombre": "Berardino Caino",
       "rol": "Padre de Feliceantonio Caino",
-      "estudio": "lauria",
       "fecha": "† antes de abril de 1824",
       "nota": "La promesa de 1824 lo da por fallecido. El nombre reaparece en 1825 en la declaración de su hijo. Buscar también la variante Bernardino.",
       "fuentes": [
@@ -8028,7 +8191,6 @@
     "boscoA": {
       "nombre": "Angiola Bosco",
       "rol": "Madre de Feliceantonio Caino",
-      "estudio": "lauria",
       "fecha": "† antes de abril de 1824",
       "nota": "Figura como fallecida en la promesa de matrimonio de su hijo. La familia aparece domiciliada en Lauria.",
       "fuentes": [
@@ -8048,7 +8210,6 @@
     "pasqualeCast": {
       "nombre": "Pasquale Castelluccio",
       "rol": "Padre de Angiola Castelluccio",
-      "estudio": "lauria",
       "fecha": "Mencionado en 1824",
       "nota": "El nombre completo y el oficio figuran al comienzo de la imagen 27. El índice abrevia su nombre como Pascale.",
       "fuentes": [
@@ -8071,7 +8232,6 @@
     "vittoriaCast": {
       "nombre": "Vittoria",
       "rol": "Madre de Angiola Castelluccio",
-      "estudio": "lauria",
       "fecha": "Mencionada en 1824",
       "nota": "En la promesa se distingue Vittoria. El apellido podría ser Perretta. Se conserva la lectura como pista hasta encontrar otro registro de la familia.",
       "fuentes": [
@@ -8091,7 +8251,6 @@
     "pasqualeSt": {
       "nombre": "Pasquale Stoppello",
       "rol": "Padre de Francesco Stoppello",
-      "estudio": "lauria",
       "fecha": "Mencionado en 1827",
       "nota": "La partida de Caterina identifica a Francesco como hijo de Pasquale Stoppello.",
       "fuentes": [
@@ -9167,19 +9326,23 @@
       "fuentes": [
         "mhHC",
         "fsHC",
-        "indHC"
+        "indHC",
+        "matHC08",
+        "defHC63"
       ],
       "eventos": [
         [
           "MARR",
           "26 SEP 1908",
-          "San Antonio de Padua, Concordia, Entre Ríos, Argentina",
+          "Federal, Entre Ríos, Argentina",
           [
-            "mhHC",
-            "fsHC",
+            "matHC08",
             "indHC"
           ]
         ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
       ]
     },
     {
@@ -9196,9 +9359,13 @@
         "mhHC",
         "fsHC",
         "bapHC",
-        "mhAC"
+        "mhAC",
+        "matHC08",
+        "defHC63",
+        "bautHnos86",
+        "defAngela31"
       ],
-      "nota": "El nombre y la filiación paterna son provisionales. La pareja no tiene matrimonio comprobado."
+      "nota": "Solo se acredita la madre en las partidas de Horacio y Eduardo. La filiación paterna es una hipótesis familiar. La viudez de Angela acredita un esposo llamado Octaviano y no establece que Victoriano sea el mismo hombre."
     },
     {
       "progenitores": [
@@ -9211,7 +9378,8 @@
       ],
       "fuentes": [
         "mhAC",
-        "fsAC"
+        "fsAC",
+        "bautHnos86"
       ],
       "madre_unica": true,
       "lateral": true
@@ -9226,7 +9394,8 @@
       ],
       "fuentes": [
         "mhBar",
-        "indBarL"
+        "indBarL",
+        "matHC08"
       ],
       "eventos": [
         [
@@ -9316,15 +9485,18 @@
         "cateSt"
       ],
       "hijos": [
-        "angiola"
+        "angelaC"
       ],
       "fuentes": [
         "ang1850",
         "mat1850",
         "procCaino50",
-        "procCate50"
+        "procCate50",
+        "defAngela31",
+        "bautHnos86",
+        "defGiac00",
+        "defCate06"
       ],
-      "lateral": true,
       "eventos": [
         [
           "MARR",
@@ -9355,7 +9527,6 @@
         "bodaCaino24",
         "procCaino50"
       ],
-      "lateral": true,
       "pistas": [
         "itVincenzaC",
         "itDomenicaC",
@@ -9391,8 +9562,7 @@
       "fuentes": [
         "mat1850",
         "procCate50"
-      ],
-      "lateral": true
+      ]
     },
     {
       "progenitores": [
@@ -9674,8 +9844,7 @@
       ],
       "fuentes": [
         "bodaCaino24"
-      ],
-      "lateral": true
+      ]
     },
     {
       "progenitores": [
@@ -9687,8 +9856,7 @@
       ],
       "fuentes": [
         "bodaCaino24"
-      ],
-      "lateral": true
+      ]
     },
     {
       "progenitores": [
@@ -9697,7 +9865,6 @@
       "hijos": [
         "franSt"
       ],
-      "lateral": true,
       "fuentes": [
         "procCate50"
       ]
@@ -9707,7 +9874,6 @@
     "elias": "novioZ",
     "camila": "noviaJ",
     "pedroZ": "pedroU",
-    "juanaP": "juanaU",
-    "angelaC": "angiola"
+    "juanaP": "juanaU"
   }
 }

@@ -818,6 +818,14 @@
       [
         "Defunción sugerida · Norberto",
         "https://www.familysearch.org/ark:/61903/1:1:65RG-62DP"
+      ],
+      [
+        "Sara en MyHeritage",
+        "https://www.myheritage.es/research/collection/familysearch-family-tree/colid-40001?itemId=2022254110&action=showRecord"
+      ],
+      [
+        "Juan en MyHeritage",
+        "https://www.myheritage.es/research/collection/familysearch-family-tree/colid-40001?itemId=2022256523&action=showRecord"
       ]
     ]
   },
@@ -861,6 +869,10 @@
       [
         "Índice de FamilySearch",
         "https://www.familysearch.org/ark:/61903/1:1:XN4Z-JYC"
+      ],
+      [
+        "Consultar el índice en MyHeritage",
+        "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082?itemId=1517126-&action=showRecord"
       ]
     ],
     "lectura_original": true
@@ -1364,7 +1376,7 @@
     "titulo": "Los Caino de La Paz y Federal",
     "lugar": "MyHeritage · Negro Caino · Entre Ríos",
     "texto": "Ignacio aparece como hijo de Horacio y Corina Barrios. El árbol sitúa su bautismo el 26 de octubre de 1911 en Santa Rosa de Lima, antes del nacimiento que le atribuye el 11 de noviembre. Horacio figura nacido en La Paz el 6 de agosto de 1883, casado en Concordia en 1908 y fallecido en Federal el 15 de febrero de 1963.",
-    "nota": "La ficha de Horacio atribuye la paternidad a Victoriano Magliocchini y da como madre a Angela Caino. El nombre del padre varía entre árboles. Los registros de hermanos y el bautismo requieren cotejo.",
+    "nota": "La ficha atribuye la paternidad a Victoriano Magliocchini. El bautismo de Horacio solo nombra a la madre. El matrimonio se asentó en el libro de Concordia y tuvo lugar en Villa Federal. El bautismo de Ignacio figura el 26 de octubre de 1911, antes del nacimiento que se le atribuye el 11 de noviembre de ese año.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -1372,7 +1384,7 @@
     "titulo": "Angela Caino y sus hijos",
     "lugar": "MyHeritage · Negro Caino · Lauria y La Paz",
     "texto": "La ficha le atribuye el nacimiento en Lauria en 1852. Registra a Corina en 1879, Horacio en 1883, Eduardo en 1884, Margarita y Santiago en 1885 y Octavia en 1889.",
-    "nota": "Eduardo aparece dos veces con la misma fecha, una vez como Caino y otra como Caino Magliocchini. Se conserva una sola ficha provisional. Las fechas de Margarita y Santiago distan unos dos meses. No se adoptaron sus días de nacimiento ni una paternidad común sin actas.",
+    "nota": "Las dos fichas de Eduardo se representan en una sola. Los originales de La Paz respaldan cuatro bautismos el mismo día. La edad de Angela se corrige con la partida de Lauria. Se conserva abierta la discrepancia entre los nacimientos de Margarita y Santiago.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -1405,25 +1417,41 @@
     "lugar": "Departamento La Paz · Película 716967 · DGS 004161217 · Imagen 129",
     "texto": "En el renglón 4 se lee Angela Caino, italiana, 42 años, soltera, costurera. A continuación figuran Corina Caino, de 15 años, y Octavia Caino, de 6, ambas argentinas. Las edades y los nombres coinciden con dos hijas del árbol.",
     "procedencia": "Segundo Censo Nacional · Copia consultada en MyHeritage · archivo/argentina/censo1895-004161217-129.jpg",
-    "nota": "La planilla no expresa parentescos. Los renglones contiguos son un indicio. La edad de Angela sugiere 1852 o 1853. La condición de soltera impide deducir que Victoriano hubiera fallecido antes del censo.",
+    "nota": "La planilla no expresa parentescos. Angela figura soltera y con 42 años. Por la fecha de Lauria habría tenido 44. El censo sigue siendo útil para su oficio y localidad, aunque la edad sea aproximada.",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:TH-266-11550-6237",
     "rotulo": "Hoja en FamilySearch",
-    "otros": [],
+    "otros": [
+      [
+        "Índice de MyHeritage",
+        "https://www.myheritage.es/research/collection/1895-argentina-national-census/colid-30009?action=showRecord&itemId=3551933-"
+      ]
+    ],
     "lectura_original": true
   },
   "bapHC": {
     "titulo": "Horacio Caino · Bautismo",
-    "lugar": "La Paz · 11 abr 1886 · Argentina, Bautismos, 1645–1930",
-    "texto": "El índice de bautismos identifica a Horacio y a su madre, Angela Caino. El campo paterno no aparece en el resultado.",
-    "nota": "Lote G01127-4, microfilm 1368608, referencia cn 7. El 6 de agosto de 1883 procede de los árboles. La ausencia de un padre en la ficha indexada no indica qué dice el original.",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage"
+    "lugar": "Nuestra Señora de La Paz · 11 abr 1886 · Partida 140 · Imagen 672 de 735, derecha abajo",
+    "texto": "Nació en la feligresía el 6 de agosto de 1883. El párroco lo inscribió como hijo natural de Angela Caino, italiana y soltera. No consignó padre. Uno de los padrinos fue Santo Caino.",
+    "nota": "La fecha de nacimiento está en el texto del original. Las tres partidas siguientes tienen la misma fecha de bautismo y nombran a la misma madre. Índice de bautismos argentinos, lote G01127-4, microfilm 1368608.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939F-V31V-X",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Consultar la transcripción en MyHeritage",
+        "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082?action=showRecord&itemId=2590116-"
+      ],
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGQ-LX8"
+      ]
+    ],
+    "lectura_original": true
   },
   "fsHC": {
     "titulo": "Horacio u Oracio y su familia",
     "lugar": "Árbol de FamilySearch · 276F-PDL y G7Y1-2LN",
     "texto": "La ficha de Horacio da como padres a Octavio Magliocchini y Angiola Veneranda Caino. Coinciden la esposa Corina Barrios, las fechas de nacimiento y muerte y los siete hijos. El perfil de su hijo Ignacio dice 1910 y bautismo en 1911.",
-    "nota": "Fichas leídas desde MyHeritage. Un árbol colaborativo puede reproducir errores de otras fichas. El bautismo de Ignacio es prioritario para resolver la discrepancia.",
+    "nota": "El nombre de Octavio procede del árbol. El bautismo, el matrimonio y la defunción de Horacio solo nombran a Angela. La partida de Ignacio permitiría fijar la fecha de su nacimiento.",
     "enlace": "https://www.familysearch.org/ark:/61903/4:1:276F-PDL",
     "rotulo": "Ficha de Horacio",
     "otros": [
@@ -1434,16 +1462,24 @@
     ]
   },
   "fsAC": {
-    "titulo": "¿Angela y Angiola Veneranda eran la misma mujer?",
+    "titulo": "Angiola Veneranda y su familia · Árboles colaborativos",
     "lugar": "FamilySearch · PWHH-25S y Geneanet · Liliana Erben",
     "texto": "La ficha de Angiola incluye variantes Angela Caino y Angela Cayena. Menciona a Octavio Magliocchini, a Horacio, Corina, Eduardo, Margarita, Santiago y Octavia. Sitúa su nacimiento en Lauria el 15 de noviembre de 1850 y su muerte en Paraná en 1931. El árbol de Liliana Erben propone el 3 de marzo de 1931.",
-    "nota": "Coinciden los hijos, el lugar italiano y el apellido poco frecuente del compañero. Difieren la edad censal y los nombres Victoriano y Octavio. Falta una partida argentina que nombre a Giacomo y Caterina o identifique inequívocamente a la italiana.",
+    "nota": "El árbol orientó la búsqueda. La identificación se apoya en la partida de Lauria, la defunción de Paraná y los bautismos de La Paz. Los vínculos propuestos para otros hijos se evalúan por separado.",
     "enlace": "https://www.familysearch.org/ark:/61903/4:1:PWHH-25S",
     "rotulo": "Angiola en FamilySearch",
     "otros": [
       [
         "Caino en Lauria · Geneanet",
         "https://it.geneanet.org/fonds/individus/?go=1&nom=CAINO&place__0__=Lauria&size=50"
+      ],
+      [
+        "Giacomo o Santiago",
+        "https://www.familysearch.org/ark:/61903/4:1:L6DR-F93"
+      ],
+      [
+        "Caterina o Catalina",
+        "https://www.familysearch.org/ark:/61903/4:1:LBV2-ZJM"
       ]
     ]
   },
@@ -1451,7 +1487,7 @@
     "titulo": "Angiola Veneranda Caino · Nacimiento y bautismo",
     "lugar": "Lauria · Potenza · Nati 1850 · Acta 289 · Imágenes 290 y 291",
     "texto": "El 15 de noviembre de 1850 consta el nacimiento de Angiola Veneranda, hija de Caterina Stoppello y Giacomo Caino. La anotación de San Giacomo consigna el bautismo el mismo día. El nombre de la niña continúa a la izquierda de la imagen 291.",
-    "nota": "Leído en el original de Antenati. El índice al final del tomo ordena los nacimientos por nombre de pila. La identificación de esta niña con la madre argentina de Horacio es probable.",
+    "nota": "El índice final está ordenado por nombre de pila. La filiación y la edad coinciden con la defunción de Angela en 1931. En La Paz los mismos padres aparecen con sus nombres en español como padrinos del niño Santiago Caino.",
     "enlace": "https://antenati.cultura.gov.it/ark:/12657/an_ua18898103/5YXQODy",
     "rotulo": "Abrir el original · Imagen 290, derecha",
     "otros": [
@@ -1463,13 +1499,14 @@
         "Índice de la A · Imagen 318",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18898103/5YXQONv"
       ]
-    ]
+    ],
+    "lectura_original": true
   },
   "mat1850": {
     "titulo": "Giacomo Caino y Caterina Stoppello · Matrimonio",
     "lugar": "Lauria · Potenza · Matrimoni 1850 · N.º 12 · Imágenes 24 y 25",
     "texto": "La promesa y la anotación de celebración canónica sitúan el matrimonio el 9 de febrero de 1850 en Lauria. Giacomo, de 25 años, figura como hijo de Feliceantonio Caino y Angiola Castelluccio. Caterina es hija de Francesco Stoppello y Domenica Gallo.",
-    "nota": "En la imagen 24 a la derecha figuran los novios y los padres del novio. La filiación de Caterina continúa arriba a la izquierda en la 25. Revisar las grafías de Castelluccio y Gallo con los anexos antes de buscar otra generación.",
+    "nota": "La filiación del novio aparece en la imagen 24, derecha, y la de la novia en la 25, izquierda. La lectura Gallo debe cotejarse con Grillo en la defunción de Catalina en Paraná.",
     "enlace": "https://antenati.cultura.gov.it/ark:/12657/an_ua18893452/wQl1Q9q",
     "rotulo": "Promesa y nota parroquial · Imagen 24",
     "otros": [
@@ -1485,13 +1522,14 @@
         "Expedientes de 1850 · Processetti",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18893007?lang=it"
       ]
-    ]
+    ],
+    "lectura_original": true
   },
   "indHC": {
     "titulo": "Caino y Barrios · Folio 461",
     "lugar": "San Antonio de Concordia · Matrimonios 1895–1909 · Libro V",
     "texto": "En la hoja Libro V, celdas H141 a J141, el índice da Caino, H. y Barrios, C. en el folio 461. El árbol familiar propone el 26 de septiembre de 1908.",
-    "nota": "La transcripción de Esther Leonie Moulia de Sarrailh y Eduardo F. Coronado Quesada solo proporciona iniciales. Revisar el folio completo. La pareja Rivero y Lacuadra figura en el mismo folio y sirve de control. Copia en archivo/argentina/Concordia-Libro-V.xls.",
+    "nota": "La transcripción de Esther Leonie Moulia de Sarrailh y Eduardo F. Coronado Quesada solo proporciona iniciales. El folio original confirma los nombres y ubica la ceremonia en Villa Federal. La pareja Rivero y Lacuadra figura en el mismo folio y sirve de control. Copia en archivo/argentina/Concordia-Libro-V.xls.",
     "enlace": "https://genealogiaentrerios.com.ar/articulos/documentos/RIV_matrimonios_concordia_libro_V_1895.xls",
     "rotulo": "Descargar el índice publicado · XLS"
   },
@@ -1508,26 +1546,36 @@
     "lugar": "Crítica · Buenos Aires · 14 ago 1928 · p. 14",
     "texto": "La crónica del Colegio Electoral incluye a un Horacio Caino en una nómina de electores. El resultado nominal y la página de OldNews remiten a la misma edición.",
     "nota": "Es una coincidencia de nombre. El recorte indexado no da edad, filiación ni domicilio suficiente para atribuírselo al Horacio de Federal.",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage",
-    "otros": []
+    "enlace": "https://www.myheritage.es/research/collection/argentina-newspapers-from-oldnewscom/colid-11045?action=showRecord&itemId=1746187",
+    "rotulo": "Página en MyHeritage y OldNews",
+    "otros": [
+      [
+        "Entrada nominal",
+        "https://www.myheritage.es/research/collection/argentina-names-stories-in-newspapers-from-oldnewscom/colid-12044?action=showRecord&itemId=157265739-"
+      ]
+    ]
   },
   "bo33": {
     "titulo": "Horacio Caíno y la sección de Concordia",
     "lugar": "Boletín Oficial de la República Argentina · 8 feb 1933",
     "texto": "El fragmento de la publicación menciona a un Horacio Caíno en relación con la sección de Concordia, Entre Ríos.",
     "nota": "La coincidencia geográfica justifica buscar el expediente completo. El fragmento por sí solo no permite identificar a la persona. Se conserva fuera de su cronología.",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage"
+    "enlace": "https://www.myheritage.es/research/collection/argentina-names-stories-in-newspapers-from-oldnewscom/colid-12044?action=showRecord&itemId=151113305-",
+    "rotulo": "Ficha de OldNews en MyHeritage"
   },
   "bo69": {
     "titulo": "Horacio Angel Caino en una nómina bancaria",
     "lugar": "Boletín Oficial de la República Argentina · 11 ago 1969 · p. 8",
     "texto": "El nombre completo aparece en una nómina del Banco de la Nación Argentina que remite a resoluciones del 2 de abril de 1969.",
     "nota": "El árbol registra un hermano de Eduardo Ignacio con ese nombre. Falta un segundo dato, como la sucursal o una referencia familiar. La entrada nominal y la página son el mismo aviso.",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage",
-    "otros": []
+    "enlace": "https://www.myheritage.es/research/collection/argentina-newspapers-from-oldnewscom/colid-11045?action=showRecord&itemId=865606",
+    "rotulo": "Consultar la página en MyHeritage",
+    "otros": [
+      [
+        "Entrada nominal",
+        "https://www.myheritage.es/research/collection/argentina-names-stories-in-newspapers-from-oldnewscom/colid-12044?action=showRecord&itemId=104628594-"
+      ]
+    ]
   },
   "pasajeC": {
     "titulo": "El Pasaje Doctor Ignacio Caino",
@@ -1612,8 +1660,8 @@
     "lugar": "MyHeritage · Argentina, Bautismos, 1645–1930",
     "texto": "La consulta por José Fernando Galvan, 1906, con Rafael y María devolvió 66 resultados principales. No apareció un bautismo que coincidiera en fecha y padres. Entre los cinco resultados principales de Claudina Sosa, hacia 1917, ninguno coincidió con Ramón Sosa y Ramona Ahumada.",
     "nota": "Un bautismo de Gregoria Claudina Sosa Gómez en Santa Fe en 1894 también nombra a un Ramón Sosa. La madre indicada es Rosa Gómez. No se incorporó esa partida. La colección abarca solo algunas parroquias y el índice puede omitir apellidos.",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage"
+    "enlace": "https://www.myheritage.es/research/collection/argentina-baptisms-1645-1930/colid-30082",
+    "rotulo": "Consultar la colección de bautismos argentinos"
   },
   "sabCentro": {
     "titulo": "Dos pueblos de origen para los Gallay y Paccot",
@@ -1778,7 +1826,7 @@
     "titulo": "Los Caino de Lauria en dos árboles publicados",
     "lugar": "Geneanet · Liliana del Carmen Erben y Hilton Barbosa",
     "texto": "La ficha de Giacomo Santiago Caino en el árbol de Erben coincide con el matrimonio del 9 de febrero de 1850, sus padres y su esposa. Atribuye a Giacomo el nacimiento en Lauria el 3 de febrero de 1825 y la muerte en La Paz, Entre Ríos, el 25 de enero de 1900. Ambos árboles ofrecen nombres y fechas para rastrear a los hijos de Feliceantonio Caino y Angiola Castelluccio.",
-    "nota": "Datos de árboles de usuarios consultados en los resultados públicos. Pueden compartir información entre sí. Las fechas precisas se conservan como pistas hasta cotejar los libros. Hay contradicciones en las fichas de Pasquale y Filippo. La fecha del 3 de febrero de 1825 que da Erben queda desplazada por el acta 146. El 12 de mayo que propone Barbosa sí coincide con el registro.",
+    "nota": "Datos de árboles de usuarios consultados en los resultados públicos. Pueden compartir información entre sí. Las fechas precisas se conservan como pistas hasta cotejar los libros. Hay contradicciones en las fichas de Pasquale y Filippo. La fecha del 3 de febrero de 1825 que da Erben queda desplazada por el acta 146. El 12 de mayo que propone Barbosa sí coincide con el registro. La defunción propuesta para Giacomo se localizó en las imágenes 341 y 342 del libro de La Paz.",
     "enlace": "https://it.geneanet.org/fonds/individus/?go=1&nom=CAINO&place__0__=Lauria&size=50",
     "rotulo": "Comparar las fichas de Lauria",
     "otros": [
@@ -1820,8 +1868,8 @@
     "titulo": "Pedro Mangisch, sastre en Santa Fe",
     "lugar": "Río Salado · San Gerónimo, Santa Fe · Censo nacional de 1869 · Renglones 10 a 12",
     "procedencia": "Primer Censo Nacional de la República Argentina · Carpeta 4331980 · Imagen 174 · Película 687629 · MyHeritage",
-    "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage",
+    "enlace": "https://www.myheritage.es/research/collection/1869-argentina-national-census/colid-30024?action=showRecord&itemId=29701-",
+    "rotulo": "Abrir el censo en MyHeritage",
     "texto": "El censista anotó a Pedro Mangisch, de 30 años, sastre, a Carolina, de 27, y a Ernesto, varón de 2 años. Los tres figuran como suizos. Ambos adultos aparecen casados y saben leer y escribir.",
     "nota": "La edad de los adultos y el oficio de Pedro coinciden con los del registro de Valais. El censo repite el apellido por medio de ídem y no declara parentescos. Albertina no figura en estos tres renglones.",
     "lectura_original": true
@@ -1923,7 +1971,8 @@
         "Comparar con el matrimonio de 1850",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18893452/wQl1Q9q"
       ]
-    ]
+    ],
+    "lectura_original": true
   },
   "bodaCaino24": {
     "titulo": "Feliceantonio Caino y Angiola Castelluccio · Matrimonio",
@@ -1942,7 +1991,8 @@
         "Índice, letra F · imagen 133",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18893094/wOAPeal"
       ]
-    ]
+    ],
+    "lectura_original": true
   },
   "procCaino50": {
     "titulo": "La partida que presentó Giacomo para casarse",
@@ -1969,13 +2019,14 @@
         "Comparar con el original de 1825",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18896193/wOA6NjB"
       ]
-    ]
+    ],
+    "lectura_original": true
   },
   "procCate50": {
     "titulo": "Caterina Stoppello · Extracto del nacimiento de 1827",
     "lugar": "Lauria · Matrimoni, processetti 1850 · Expediente 12, imágenes 87 y 88 de 856",
     "texto": "La copia del acta 130 registra que Caterina nació el 16 de mayo de 1827 en Lauria. Francesco Stoppello, de 22 años, hijo de Pasquale Stoppello, presentó a la niña. La madre, Domenica Gallo, tenía 21. El texto continúa en la imagen 88 con el bautismo en San Giacomo, que se lee como 17 de mayo.",
-    "nota": "La copia se incorporó al expediente matrimonial de Caterina y Giacomo. Conviene cotejar la nota parroquial con el libro anual de 1827. Las edades de los padres permiten estimar sus años de nacimiento.",
+    "nota": "La copia se incorporó al expediente matrimonial de Caterina y Giacomo. Conviene cotejar la nota parroquial con el libro anual de 1827. Las edades de los padres permiten estimar sus años de nacimiento. La defunción de Catalina da el apellido Grillo para la madre. Gallo queda como lectura provisional del extracto.",
     "procedencia": "Archivio di Stato di Potenza · Stato civile della restaurazione · Lauria · Matrimoni, processetti 1850",
     "enlace": "https://antenati.cultura.gov.it/ark:/12657/an_ua18893007/5VYeVZO",
     "rotulo": "Ver el extracto de Caterina · imagen 87, derecha",
@@ -1988,6 +2039,109 @@
         "Carátula de Caino y Stoppello · expediente 12, imagen 83",
         "https://antenati.cultura.gov.it/ark:/12657/an_ua18893007/wX4d6zp"
       ]
-    ]
+    ],
+    "lectura_original": true
+  },
+  "defAngela31": {
+    "titulo": "Angela Caino de Mogliocchini · Defunción",
+    "lugar": "Registro Civil de Paraná · 4 mar 1931 · Acta 167 · Folio 84 · Imagen 95 de 541, arriba",
+    "texto": "Angela murió el 3 de marzo a las 15.15. El asiento la identifica como italiana de 80 años, viuda de Octaviano Mogliocchini e hija de Santiago Caino y Catalina Stoppello, italianos fallecidos.",
+    "nota": "El registro es del 4 de marzo y dice «día de ayer». La edad concuerda con el nacimiento del 15 de noviembre de 1850. El índice automático estima 1851 y da otro número de acta. En la imagen se lee 167, antes del 168. La filiación coincide con Lauria y con los padrinos del hijo Santiago en La Paz.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QQG-ZKLV",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:65RM-CJ9K"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "defGiac00": {
+    "titulo": "Santiago Caino · Defunción",
+    "lugar": "Registro Civil de La Paz · 26 ene 1900 · Acta 13 · Imágenes 341 y 342 de 598",
+    "texto": "Vicente Stoppello declaró la muerte del día anterior, 25 de enero. Santiago era italiano, jornalero, de 75 años según el declarante, casado con Catalina Stoppello. La filiación continúa en la segunda hoja. Allí figuran Félix Antonio Caino y Angela Sarubi.",
+    "nota": "El índice dice Cano y Otoppello. El manuscrito corta el apellido del difunto entre dos renglones. La esposa, el padre, la edad aproximada y la presencia de la pareja en La Paz identifican a Giacomo. Habría cumplido 75 en mayo. El apellido materno Sarubi discrepa con Castelluccio en los originales italianos de 1825 y 1850.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7JF",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Continuación con la filiación · Imagen 342",
+        "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C33G-L7T7"
+      ],
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:8FLK-T86Z"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "defCate06": {
+    "titulo": "Catalina Stoppello de Caino · Defunción",
+    "lugar": "Registro Civil de Paraná · 6 jul 1906 · Acta 361 · Imagen 194 de 428, arriba",
+    "texto": "El declarante Domingo Stoppello identificó a Catalina como tía suya. Falleció ese día a las 8.30 en Paraná. Era italiana, viuda de Santiago Caino e hija de Francisco Stoppello y Dominga Grillo.",
+    "nota": "El acta da 80 años. Con la fecha de Lauria tenía 79. El apellido materno se lee Grillo, distinto de la lectura Gallo del extracto italiano. Conviene localizar el acta 130 en el libro de 1827.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3FJ-ST6D",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:668J-9T2B"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "bautHnos86": {
+    "titulo": "Eduardo, Margarita y Santiago Caino · Bautismos",
+    "lugar": "Nuestra Señora de La Paz · 11 abr 1886 · Partidas 141 a 143 · Imagen 673 de 735, izquierda",
+    "texto": "Tras la partida de Horacio se registraron tres hijos más de Angela Caino, italiana y soltera. En el bautismo del niño Santiago figuran como padrinos Santiago Caino y Catalina Stoppello. Son los nombres de los padres de Angela en su defunción de 1931.",
+    "nota": "El apadrinamiento documenta la presencia de la pareja en La Paz. El parentesco surge de las otras actas. El nacimiento de Eduardo se lee como 15 de agosto de 1884. Los asientos de Margarita y Santiago remiten a octubre y diciembre del año anterior. La escasa distancia entre ambas fechas exige cotejar las inscripciones civiles.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939F-V31G-N",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Eduardo · Índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGQ-LX6"
+      ],
+      [
+        "Margarita · Índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGQ-LXF"
+      ],
+      [
+        "Santiago · Índice",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGQ-LXJ"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matHC08": {
+    "titulo": "Horacio Caino y Corina Barrios · Matrimonio",
+    "lugar": "Villa Federal · 26 sep 1908 · San Antonio de Padua de Concordia · Libro V, folio 461 · Imagen 455 de 471, arriba",
+    "texto": "La ceremonia se celebró en Villa Federal. Horacio, de 25 años, natural de La Paz y vecino de Paraná, figura como hijo natural de Angela Caino. La línea de otro progenitor quedó en blanco. Corina, de 23 años, era natural de Villa Federal e hija de Ignacio Barrios y Jerónima Luna.",
+    "nota": "El libro pertenece a Concordia. Se toma el lugar de la ceremonia escrito en la partida. La ficha indexada dice Carina y la imagen dice Corina. La edad declarada de la novia difiere en un año del cálculo con la fecha familiar.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BW-L3KR",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QLWW-M3ZM"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "defHC63": {
+    "titulo": "Horacio Caino · Defunción",
+    "lugar": "Registro Civil de Federal · 15 feb 1963 · Acta 19 · Imagen 21 de 167, arriba",
+    "texto": "Horacio murió en Federal a los 79 años. Era empleado, nacido en La Paz, casado con Corina Barrios e hijo de Angela Caino, italiana fallecida. Declaró Ignacio Caino, de 52 años.",
+    "nota": "Solo se nombra a la madre. El nombre y la edad del declarante concuerdan con el hijo nacido en 1910, aunque el asiento no indica su parentesco. En el índice automático faltan nombres y figura el número 109. El original dice «diez y nueve».",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-MQWM-QQP9",
+    "rotulo": "Abrir la partida en FamilySearch",
+    "otros": [
+      [
+        "Índice de FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:65TN-JB17"
+      ]
+    ],
+    "lectura_original": true
   }
 }

@@ -43,6 +43,7 @@ function trailButton(id){
    ?'<button class="trailLink rootTrail" data-trail="giuseppe">De Ignacio a Giuseppe Negro'+arrow+
     '<small>'+negro.length+' vínculos confirmados por Ignacio</small></button>':'';
   return '<button class="branchLink" data-center="rosana"><span><small>RAMA MATERNA</small>Explorar la familia Caino</span>'+arrow+'</button>'+
+   '<button class="link trailLink" data-center="angelaC">Basilicata · Angiola Veneranda Caino</button>'+
    '<button class="link trailLink" data-center="albertinaM">Suiza · Mangisch y Heinzmann</button>'+
    '<button class="link trailLink" data-center="pierreFG">Saboya · Gallay y Bouvet</button>'+
    '<button class="link trailLink" data-notebook="byBranch">Qué buscar en cada rama</button>'+
@@ -97,7 +98,7 @@ function branchSummary([root,title,target,record,why,keys]){
   '<div class="taskLinks">'+oldest.map(personRef).join('')+'</div>'+
   '<h3>'+esc(record)+'</h3><p>'+esc(why)+'</p>'+references(keys.split(' '))+
   '<div class="taskLinks"><button class="link" data-center="'+root+'">Ver abanico</button>'+
-  (root==='ignC'?'<button class="link" data-center="angiola">Ver la familia de Lauria en estudio</button>':'')+
+  (root==='ignC'?'<button class="link" data-center="angelaC">Ver la familia de Angiola en Lauria</button>':'')+
   '<button class="link" data-trail="'+target+'">Parentesco con '+esc(P[target].nombre)+'</button></div></details>';
 }
 const branchRows=cuaderno.ramas.filter(r=>paths.get(r[0]).length===3);

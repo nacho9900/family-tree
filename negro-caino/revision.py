@@ -44,13 +44,15 @@ def revisar(data, fuentes, cuaderno):
 
     esperados = recorrer("ignacio")
     recorrer("sara", True)
-    recorrer("angiola")
     clasificados = set()
     for hijo, grupo, estado, claves, nota in cuaderno["filiaciones"]:
         exigir(estado in VALORACIONES and nota.strip(), hijo)
         validar_fuentes(claves)
         if estado == "acta":
-            exigir(any(fuentes[k].get("lectura_original") for k in claves.split()), f"Falta constancia de lectura para {hijo}")
+            # La lectura del original en un archivo digital puede constar sin copia local.
+            citadas = (fuentes[k] for k in claves.split())
+            exigir(any(f.get("imagenes") or f.get("lectura_original") is True for f in citadas),
+                   f"Falta imagen o constancia de lectura del original para {hijo}")
         for padre in grupo.split():
             par = (hijo, padre)
             exigir(par not in clasificados, f"Vínculo repetido {par}")

@@ -59,11 +59,9 @@ def exportar(data, fuentes, filiaciones=(), oficios=None):
             line(1,"NOTE","Boda del 11 de mayo de 1912. Vínculo con los novios de febrero sin confirmar.")
         elif p.get("estudio") == "carlota":
             line(1,"NOTE","Familia de La Carlota de 1912. El vínculo con Sara Zarate sigue sin confirmar.")
-        elif p.get("estudio") == "lauria":
-            line(1,"NOTE","Familia de Lauria. Está pendiente identificar a Angiola Veneranda Caino con Angela de La Paz.")
         elif p.get("estudio") == "lamorra":
             line(1,"NOTE","Familia de La Morra de 1888 a 1893. Sus vínculos con Juana Garabello y con la pareja de Montelupo siguen en estudio.")
-        elif p.get("estudio"):
+        elif p.get("estudio") is True:
             line(1,"NOTE","Familia de Montelupo. Su vínculo con Juana Garabello está pendiente de prueba.")
         if p.get("grafia_dudosa"):
             line(2,"NOTE","Apellido de lectura provisional. Verificar en otro documento.")

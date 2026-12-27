@@ -26,12 +26,13 @@
  ["Rosario del Tala", "suLuisa", 1876, "Nacimiento atribuido · 1876", "suMH", "nacimiento"],
  ["Humboldt", "pedroM carolinaH albertinaM", 1869, "Destino previsto · 1869", "visp14", "pista"],
  ["San José", "pierreFG rosePacot", 1861, "Expedición probable · 1861", "sabBarco sabVernaz", "pista"],
- ["La Paz · Entre Ríos", "giacomoC", 1900, "Defunción propuesta · 1900", "itGeneC", "pista"],
- ["Paraná", "angiola", 1931, "Defunción propuesta · 1931", "itGeneC", "pista"],
+ ["La Paz · Entre Ríos", "angelaC", 1886, "Madre en cuatro partidas de bautismo · 11 abr 1886", "bapHC bautHnos86", "pista"],
+ ["La Paz · Entre Ríos", "giacomoC cateSt", 1886, "Padrinos de Santiago Caino · 11 abr 1886", "bautHnos86", "hecho"],
+ ["La Paz · Entre Ríos", "itSantoC", 1886, "Posible padrino de Horacio · 11 abr 1886", "bapHC itGeneC", "pista"],
  ["Muggio", "claraS", 1872, "Nacimiento probable · 1872", "mhRod", "nacimiento"],
  ["Montelupo Albese", "giugar salvano batti belbo", 1879, "Residencia · 1879", "pub79", "hecho"],
  ["La Paz", "mariaM", 1895, "Villa La Paz · origen probable", "mj12", "pista"],
- ["La Paz · Entre Ríos", "corMag octC", 1895, "Censo · 1895", "censoAC", "hecho"],
+ ["La Paz · Entre Ríos", "angelaC corMag octC", 1895, "Censo del departamento · 1895", "censoAC", "hecho"],
  ["Novello", "lucia", 1871, "Residencia · 1871", "lu71", "hecho"],
  ["Colón", "pierreFG rosePacot", 1870, "Nacimiento atribuido a su hijo Pedro Mauricio · 1870", "mhGal mhHijosG", "pista"]
 ]

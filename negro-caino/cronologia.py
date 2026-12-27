@@ -62,8 +62,8 @@ _BAUTISMOS = {
 _GRUPOS = [
     ({'frPierreM': '1761', 'frFrancoise': '1761', 'frPeronne': 'ABT 1761'}, 'sabMorel',
      'El árbol ubica a Pierre y Françoise Morel en 1761 y a Péronne hacia ese año. Buscar los tres bautismos antes de suponer un parto múltiple.'),
-    ({'margaC': '1885', 'santiagoC': '1885'}, 'mhAC fsAC',
-     'Las fechas atribuidas a Margarita y Santiago Caino en La Paz distan unos dos meses en 1885. Revisar las dos partidas y el nombre de la madre.'),
+    ({'margaC': '1885', 'santiagoC': '1885'}, 'bautHnos86 mhAC fsAC',
+     'Los bautismos 142 y 143 nombran a Angela Caino y sitúan los nacimientos en octubre y diciembre de 1885. Cotejar el año en los registros civiles.'),
     ({'suErnestina': '1867', 'suErnesto': 'ABT 1867'}, 'suMH visp14 suCenso',
      'El árbol distingue a María Ernestina y Ernesto hacia 1867. El registro suizo menciona a una niña de 1868 y el censo argentino a un varón de dos años. Cotejar los bautismos.'),
 ]

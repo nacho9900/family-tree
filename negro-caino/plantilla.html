@@ -105,7 +105,6 @@ dialog .studyLabel{margin:20px 0 6px}
   <p id="zoomHelp">Pellizcá para ampliar. Arrastrá o deslizá dos dedos para moverte. Tocá el porcentaje para volver a encuadrar.</p>
  </div>
  <div id="fanNotices">
-  <div id="lauriaNotice" hidden>Familia de Lauria · Falta identificar a Angiola Veneranda con la madre de Horacio en La Paz. <button class="link" data-person="angelaC">Comparar con Angela</button> · <button class="link" data-center="rosana">Volver a la rama Caino</button></div>
   <div id="studyNotice" hidden>El bautismo documenta a Sara y a sus padres. Los ocho antepasados en estudio dependen de identificar a las parejas de 1912 y 1888. <button class="link" data-center="sara">Ocultar hipótesis</button></div>
  </div>
  <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Pellizcá con el trackpad o usá las teclas más y menos para ampliar o reducir.">
@@ -126,6 +125,7 @@ dialog .studyLabel{margin:20px 0 6px}
  <div id="fanBranchMenu" class="fanMenu" role="group" aria-label="Explorar las ramas" hidden>
   <div class="label">Ramas del abanico</div>
   <div id="legend" role="group" aria-label="Ramas del abanico"></div>
+  <button class="link trailLink" data-center="angelaC">Centrar en Angiola Veneranda Caino · Lauria</button>
   <div class="label">Familias en estudio</div>
   <div id="studyLink"></div>
  </div>
@@ -188,17 +188,17 @@ dialog .studyLabel{margin:20px 0 6px}
 <article><div class="label">Entre Ríos · Noviembre de 2025</div><h3>Norberto Negro nació en la provincia de Córdoba</h3>
 <p>El edicto de su sucesión distingue la provincia de nacimiento de su domicilio en Federal. La fecha y la localidad de defunción coinciden con el acta familiar. Quedan por confirmar el municipio y el día de nacimiento.</p><div data-refs="nor25 nor"></div></article>
 <article><div class="label">1928–1969 · Menciones por verificar</div><h3>Los Horacio Caino</h3>
-<p><b>Crítica, 14 de agosto de 1928, página 14.</b> Un Horacio Caino figura en una nómina de electores. En 1933 el Boletín Oficial menciona a un Horacio Caíno en la sección de Concordia. El lugar coincide con la boda del esposo de Corina, pero falta identificarlo en cada publicación.</p>
-<div data-refs="critica28 bo33"></div>
+<p><b>Crítica, 14 de agosto de 1928, página 14.</b> Un Horacio Caino figura en una nómina de electores. En 1933 el Boletín Oficial menciona a un Horacio Caíno en la sección de Concordia. Aunque la parroquia de Concordia conservó el acta de Horacio y Corina, la boda fue en Villa Federal. Falta identificar a la persona de cada publicación.</p>
+<div data-refs="critica28 bo33 matHC08"></div>
 <p><b>Boletín Oficial, 11 de agosto de 1969, página 8.</b> La nómina del Banco Nación incluye a un Horacio Ángel Caino. El nombre coincide con el del hermano de Eduardo. Una referencia a la sucursal o a su familia permitiría compararlos.</p>
 <div data-refs="bo69"></div></article>
 <article><div class="label">Federal · Una calle y dos crónicas</div><h3>¿A quién recuerda el Pasaje Doctor Ignacio Caino?</h3>
 <p>Dos medios entrerrianos publicaron la misma obra en 2023. El nombre de la calle ya aparece en 2014. El próximo documento es la ordenanza municipal que explique la elección del nombre.</p><div data-refs="pasajeC"></div></article>
 <article><div class="label">Revistas · Genealogía de Entre Ríos</div><h3>Las pistas que llevan al libro parroquial</h3>
-<p>La revista permite localizar la boda Caino y Barrios en el folio 461 y la de Barrios y Luna en el 199. Las iniciales sirven para encontrar las actas. Falta verificar los nombres completos y la filiación.</p><div data-refs="indHC indBarL"></div>
+<p>Las iniciales del índice llevaron al folio 461 del libro V de San Antonio de Padua de Concordia. La partida 727 confirma la boda de Horacio Caino y Corina Barrios en Villa Federal el 26 de septiembre de 1908. Queda por cotejar la boda de Barrios y Luna en el folio 199 del libro IV.</p><div data-refs="indHC matHC08 indBarL"></div>
 <p>El estudio de Carlos Fabián Romitti ubica el bautismo de Gotardo bajo el apellido Spinetti en 1897, diez años antes de la boda de su madre con Abraham Rodríguez. La paternidad sigue en estudio. La transcripción de Martínez Vivot permite contrastar el bautismo de Liborio de 1818.</p><div data-refs="romNog romAbr romLib romCor vivot1818 confGodoy"></div></article>
 <article><div class="label">Hemeroteca de Entre Ríos · Consulta pendiente</div><h3>El Diario de Paraná</h3>
-<p>El fondo del Archivo General abarca 1915–1980. Queda comprobar si conserva los ejemplares de los días siguientes a los fallecimientos de Horacio y Eduardo.</p><div data-refs="diarioER mhHC mhC"></div>
+<p>El fondo del Archivo General abarca 1915–1980. Queda comprobar si conserva los ejemplares de los días siguientes a los fallecimientos de Horacio y Eduardo.</p><div data-refs="diarioER defHC63 mhC"></div>
 <details><summary>Consulta para el archivo provincial · Sin enviar</summary><p>Hola, estoy reconstruyendo la historia de la familia Caino de Federal y Nogoyá. ¿Podrían indicarme si en El Diario de Paraná hay avisos fúnebres o noticias de las localidades que mencionen a Horacio Caino entre el 15 y el 18 de febrero de 1963 o a Eduardo Ignacio Caino entre el 18 y el 25 de septiembre de 1967? Este último habría fallecido en un accidente en Nogoyá. También podrían aparecer como Caíno. Me servirían la fecha, la página y, si fuera posible, una fotografía del recorte. Muchas gracias.</p></details></article></div>
 <div id="notes" hidden>
 <article><div class="label">Historias de familia · Europa y Argentina</div><h3>Tres recorridos en el mapa</h3>
@@ -208,16 +208,29 @@ dialog .studyLabel{margin:20px 0 6px}
 <button class="link" data-route="pedroM">Seguir a Pedro Mangisch →</button><div data-refs="visp14 suCenso"></div>
 <p>Giuseppe Negro nació en la casa 623 de Vergne, en una familia de agricultores. En su pasaporte quedó el sello del desembarco en Buenos Aires. Ocho años después, José y Juana se casaron en La Carlota.</p>
 <button class="link" data-route="giuseppe">Seguir a Giuseppe Negro →</button><div data-refs="orig78 pas mat"></div></article>
-<article><div class="label">Caino · Entre Ríos y Basilicata</div><h3>De La Paz a Lauria</h3>
-<p>En el censo de 1895 Angela figura como costurera italiana de 42 años. En las líneas siguientes aparecen Corina y Octavia. Un índice parroquial de 1886 la identifica como madre de Horacio. Dos fichas colaborativas vinculan a esos tres hijos con Angiola Veneranda Caino. La edad del censo difiere del nacimiento italiano y el nombre del compañero cambia entre Victoriano y Octavio.</p>
-<div data-refs="censoAC bapHC fsAC fsHC"></div>
-<p>En Lauria se pueden seguir <b>cuatro generaciones</b> desde Angiola Veneranda, nacida en 1850. Sus padres, Giacomo Caino y Caterina Stoppello, se casaron el 9 de febrero de ese año. Para saber si Angiola era la madre de Horacio, conviene buscar la defunción de Angela en Paraná en marzo de 1931 y comparar los nombres de sus padres.</p>
+<article><div class="label">Caino · Basilicata y Entre Ríos</div><h3>Angiola en Lauria, Angela en Paraná</h3>
+<p>El <b>15 de noviembre de 1850</b> nació en Lauria Angiola Veneranda Caino. La bautizaron ese mismo día en San Giacomo. Sus padres, Giacomo Caino y Caterina Stoppello, se habían casado allí el 9 de febrero.</p>
 <div data-refs="ang1850 mat1850"></div>
-<p>El expediente de la boda conserva los extractos de nacimiento de los dos novios. Giacomo nació el <b>12 de mayo de 1825</b>. La copia coincide con el acta 146 del libro de Lauria. Al casarse tenía 24 años cumplidos, aunque el acta matrimonial dice 25. Caterina nació el <b>16 de mayo de 1827</b>. Su partida identifica a su abuelo paterno, Pasquale Stoppello.</p>
+<p>El 11 de abril de 1886, en Nuestra Señora de la Paz, bautizaron a <b>cuatro hijos de Angela Caino</b>. La partida 140 registra a Horacio, nacido en la feligresía el 6 de agosto de 1883, como hijo natural de Angela, italiana y soltera. Su padrino fue Santo Caino. Las partidas 141 a 143 corresponden a Eduardo, Margarita y Santiago. En esta última figuran como padrinos Santiago Caino y Catalina Stoppello, los padres de Angela.</p>
+<div data-refs="bapHC bautHnos86 ang1850 defAngela31"></div>
+<p>El censo de 1895 registra a Angela como costurera de 42 años, aunque por su nacimiento tenía 44. Murió en Paraná el 3 de marzo de 1931 a las 15.15. El acta 167, inscripta el día 4 en el folio 84, la llama <b>Angela Caino de Mogliocchini</b>, italiana de 80 años, viuda de Octaviano Mogliocchini. Nombra a sus padres, Santiago y Catalina, los mismos que aparecen como padrinos en La Paz.</p>
+<div data-refs="censoAC defAngela31 bautHnos86"></div>
+<h3>Horacio y Corina en Villa Federal</h3>
+<p>El 26 de septiembre de 1908, Horacio Caino, de 25 años, natural de La Paz y vecino de Paraná, se casó en Villa Federal con Corina Barrios, de 23 años, nacida allí e hija de Ignacio Barrios y Jerónima Luna. El campo paterno de Horacio quedó en blanco.</p>
+<div data-refs="matHC08"></div>
+<p>Horacio murió en Federal el 15 de febrero de 1963. El acta 19 lo describe como empleado de 79 años, esposo de Corina y nacido en La Paz. Declaró Ignacio Caino, de 52 años. El bautismo, el matrimonio y la defunción coinciden en el nombre de la madre. <b>La paternidad de Horacio sigue sin documentarse.</b></p>
+<div data-refs="bapHC matHC08 defHC63"></div>
+<button class="link" data-person="horC">Ver la ficha de Horacio Caino →</button>
+<h3>Giacomo y Caterina en los registros de ambos países</h3>
+<p>El expediente de la boda de Lauria conserva los extractos de nacimiento de los dos novios. Giacomo nació el <b>12 de mayo de 1825</b>. La copia coincide con el acta 146. Al casarse tenía 24 años cumplidos, aunque el acta matrimonial dice 25. Caterina nació el <b>16 de mayo de 1827</b>. Su partida identifica a su abuelo paterno, Pasquale Stoppello.</p>
 <div data-refs="nacCaino25 procCaino50 procCate50"></div>
 <p>La boda de Feliceantonio Caino y Angiola Castelluccio en 1824 nombra a los cuatro abuelos de Giacomo. Por parte de padre eran Berardino Caino y Angiola Bosco. Por parte de madre, Pasquale Castelluccio y Vittoria, cuyo apellido todavía cuesta leer.</p>
 <div data-refs="bodaCaino24"></div>
-<button data-center="angiola" class="branchLink">Ver la familia de Lauria →</button></article>
+<p>En La Paz, Santiago Caino, jornalero italiano casado con Catalina Stoppello, murió el 25 de enero de 1900. El acta le atribuye 75 años, aunque tenía 74. Nombra a Félix Antonio y a Angela <b>Sarubi</b> como padres. El apellido materno difiere de <b>Castelluccio</b> en los originales italianos.</p>
+<div data-refs="defGiac00 nacCaino25 bodaCaino24"></div>
+<p>Catalina murió en Paraná el 6 de julio de 1906, viuda de Santiago. Su defunción nombra a Francisco Stoppello y Dominga <b>Grillo</b>. En el extracto italiano el apellido de la madre parece <b>Gallo</b>. Falta cotejar esa lectura con el libro de nacimientos de Lauria.</p>
+<div data-refs="defCate06 procCate50 mat1850"></div>
+<button data-center="angelaC" class="branchLink">Ver las cuatro generaciones de Lauria desde Angiola →</button></article>
 <p>El bautismo de Sara Luisa permite seguir la rama Zárate hasta La Carlota. En Italia, el acta 6 de Verduno y su transcripción en Narzole vinculan las ramas Negro y Ravinale. Las consultas a los archivos siguen sin enviar.</p>
 <article><div class="label">Rama Zárate · Córdoba, La Rioja y Entre Ríos</div><h3>El bautismo de Sara Luisa Zárate</h3>
 <p><b>Nació el 11 de mayo de 1915.</b> El 31 de marzo de 1916 fue bautizada en Nuestra Señora de la Merced de La Carlota. La primera partida de la página 216 nombra a sus padres, <b>Elías Zárate y Camila Jaime</b>, argentinos y vecinos de La Carlota. El sacerdote no anotó el lugar de nacimiento de Sara.</p>
@@ -445,7 +458,7 @@ const entry=id=>'<button class="entry" data-person="'+id+'"><span>'+esc(P[id].no
 const children=f=>[...f.hijos,...(f.pistas||[])];
 let lastFocus;
 const branchLink='<button class="branchLink" data-study><span><small>LA MORRA Y MONTELUPO</small>Garabello y Bergui · 1879–1893</span>'+arrow+'</button>';
-const lauriaLink='<button class="branchLink" data-center="angiola"><span><small>CAINO · IDENTIDAD EN ESTUDIO</small>Angiola y su familia en Lauria</span>'+arrow+'</button>';
+const lauriaLink='<button class="branchLink" data-center="angelaC"><span><small>CAINO · BASILICATA</small>Angiola y su familia en Lauria</span>'+arrow+'</button>';
 const saraLink='<button class="branchLink" data-sara-fan><span><small>ABANICO DE SARA LUISA</small>Ver ocho antepasados posibles</span>'+arrow+'</button>';
 const carlotaLink='<button class="branchLink" data-carlota><span><small>FAMILIAS EN ESTUDIO</small>Ulapes y La Carlota · 1888–1912</span>'+arrow+'</button>';
 const group=(title,ids)=>'<div class="label studyLabel">'+title+'</div><div class="studyRow">'+ids.map(entry).join('')+'</div>';
@@ -513,14 +526,13 @@ function person(id){
  if(id!==fanRoot && !p.estudio && parentsOf(id).length)html+='<button class="recenter" data-center="'+id+'">Centrar el abanico en '+esc(p.nombre.split(' ')[0])+arrow+'</button>';
  html+='<p class="desc">'+esc(p.nota||'Vínculo consignado en el árbol familiar Negro Caino. Queda pendiente buscar una partida que lo documente.')+'</p>';
  const estudioZ=['carlota','ulapes','mayo12'].includes(p.estudio);
- if(p.estudio==='lauria')html+='<p class="desc">Familia documentada en Lauria. La identificación de Angiola con Angela en Argentina sigue en estudio.</p><button class="link" data-person="angelaC">Ver la ficha de Angela en La Paz</button>';
- else if(estudioZ)html+='<p class="desc">El vínculo de esta familia con Sara Zárate sigue en estudio.</p>';
- else if(p.estudio)html+='<p class="desc">El vínculo de esta familia con Juana Garabello sigue en estudio.</p>';
- if(['rosana','eduC','ignC','horC','angelaC'].includes(id)||p.estudio==='lauria'&&fanRoot!=='angiola')html+=lauriaLink;
+ if(estudioZ)html+='<p class="desc">El vínculo de esta familia con Sara Zárate sigue en estudio.</p>';
+ else if(p.estudio===true)html+='<p class="desc">El vínculo de esta familia con Juana Garabello sigue en estudio.</p>';
+ if(fanRoot!=='angelaC'&&['rosana','eduC','ignC','horC','giacomoC','cateSt'].includes(id))html+=lauriaLink;
  if(['gladys','norberto','rosana','eduC','ignC','horC','angelC','gotardo'].includes(id))html+='<button class="link trailLink" data-notebook="press">Ver la hemeroteca</button>';
  if(id==='sara'&&!exploreSara)html+=saraLink;
  if(estudioZ||['sara','elias','camila','franciscoL'].includes(id))html+=carlotaLink;
- else if((p.estudio&&p.estudio!=='lauria')||['juana','luigi','maria'].includes(id))html+=branchLink;
+ else if(p.estudio===true||['juana','luigi','maria'].includes(id))html+=branchLink;
  const sitios=places.filter(v=>v.people.includes(id));
  if(sitios.length>1)html+='<button class="recenter" data-route="'+id+'">Ver recorrido · '+sitios.length+' lugares '+arrow+'</button>';
  if(sitios.length)html+='<div class="section">Ver en el mapa</div><div class="links">'+sitios.map(v=>'<button class="ref" data-geo="'+v.id+'">'+esc(v.name)+arrow+'</button>').join('')+'</div>';
@@ -529,7 +541,14 @@ function person(id){
  if(match)html+=list('Posible coincidencia en otra partida',[match])+list('Posibles padres',parentsOf(match));
  if(p.hechos)html+='<div class="section">Cronología</div><div>'+p.hechos.map(([date,title,text,...refs])=>'<div class="event"><span class="tag">'+esc(date)+'</span><b>'+esc(title)+'</b><p>'+esc(text)+'</p>'+references(refs)+'</div>').join('')+'</div>';
  if(p.investigacion)html+='<div class="section">Dónde seguir investigando</div>'+references(p.investigacion);
- if(parent)html+=list(p.pista?'Posibles padres':parent.por_verificar?'Padres según el árbol familiar':'Padres',parent.progenitores)+list(p.pista?'Posibles hermanos':'Hermanos',parent.hijos.filter(k=>k!==id));
+ if(parent){
+  if(id==='horC'){
+   html+=list('Madre en las tres actas',parent.progenitores.filter(k=>k==='angelaC'));
+   html+='<p class="desc">El bautismo, el matrimonio y la defunción de Horacio nombran a Angela. Ninguno identifica al padre.</p>'+references(['bapHC','matHC08','defHC63']);
+   html+=list('Paternidad en estudio',parent.progenitores.filter(k=>k!=='angelaC'));
+  }else html+=list(p.pista?'Posibles padres':parent.por_verificar?'Padres según el árbol familiar':'Padres',parent.progenitores);
+  html+=list(p.pista?'Posibles hermanos':'Hermanos',parent.hijos.filter(k=>k!==id));
+ }
  if(parent&&!p.pista){
  const related=F.filter(f=>f!==parent&&f.progenitores.some(k=>parent.progenitores.includes(k)));
  const incomplete=parent.madre_unica||related.some(f=>f.madre_unica);
@@ -537,9 +556,10 @@ function person(id){
  }
  for(const fam of F.filter(f=>f.progenitores.includes(id))){
  const weddings=(fam.eventos||[]).filter(e=>e[0]==='MARR'),wedding=weddings[0];
- html+=list(wedding?'Matrimonio · '+wedding[1].slice(-4):'Pareja',fam.progenitores.filter(k=>k!==id));
+ html+=list(wedding?'Matrimonio · '+wedding[1].slice(-4):fam.hijos.includes('horC')?'Pareja atribuida en los árboles':'Pareja',fam.progenitores.filter(k=>k!==id));
  if(wedding)html+=references([...new Set(weddings.flatMap(e=>e[3]))]);
- html+=list('Hijos',fam.hijos);
+ const possibleFather=fam.hijos.includes('horC')&&id!=='angelaC';
+ html+=list(possibleFather?'Hijos atribuidos en los árboles':'Hijos',fam.hijos);
  }
  if(!p.pista)html+=list('Parentesco por verificar',[...(own?.pistas||[]),...(parent?.pistas||[])]);
  $('bio').innerHTML=html;
@@ -574,8 +594,8 @@ document.querySelectorAll('[data-refs]').forEach(n=>n.innerHTML=references(n.dat
 document.querySelectorAll('article a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
 function search(){
  sheet('Buscar persona','Índice familiar','<input type="search" id="query" placeholder="Nombre o apellido" aria-label="Nombre o apellido"><div id="results"></div>');
- const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
- const aliases={gladys:'Gladys Mercedes Galvan',mariaIbor:'María Iver',giuseppe:'José Negro',ravinale:'Juana Rabinale',juana:'Juana Garabelo',giovanni:'Juan Negro',luigi:'Luis Garabelo'};
+ const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f/]/g,'');
+ const aliases={angelaC:'Angiola Veneranda Caino Angiola Caino Angela Caino de Mogliocchini',gladys:'Gladys Mercedes Galvan',mariaIbor:'María Iver',giuseppe:'José Negro',ravinale:'Juana Rabinale',juana:'Juana Garabelo',giovanni:'Juan Negro',luigi:'Luis Garabelo'};
  $('query').oninput=()=>{$('results').innerHTML=Object.keys(P).filter(id=>norm([P[id].nombre,P[id].breve,aliases[id],P[id].alias,P[id].variantes,P[id].fecha].join(' ')).includes(norm($('query').value.trim()))).map(entry).join('')||'<p>No se encontraron personas.</p>'};
  $('query').oninput();$('query').focus();
 }

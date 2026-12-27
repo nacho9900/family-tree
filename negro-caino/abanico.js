@@ -57,7 +57,7 @@ function arc(r,a,b){
  return `A${r},${r} 0 ${Math.abs(b-a)>180?1:0} ${a<b?1:0} ${polar(r,b)}`;
 }
 function familyNode(id,depth=0){
- const branch=fanRoot==='angiola'?'caino':exploreSara?'zarate':familyColors.get(id)||'negro';
+ const branch=exploreSara?'zarate':familyColors.get(id)||'negro';
  const parents=nearbyOnly&&depth===4?[]:studyParents(id).map(k=>familyNode(k,depth+1));
  const farthest=Math.max(depth,...parents.map(p=>p.farthest));
  return {id,branch,depth,parents,farthest};
@@ -204,7 +204,6 @@ function drawFan(){
  $('count').textContent=`${levels+1} generaciones · ${sectors.length+1} personas`;
  $('generations').hidden=fanRoot!=='ignacio';
  $('studyNotice').hidden=!exploreSara;
- $('lauriaNotice').hidden=fanRoot!=='angiola';
  $('rootShortcuts').hidden=fanRoot!=='ignacio';
  $('generations').textContent=nearbyOnly?'Ver todas las generaciones':'Ver 5 generaciones';
  const legend=$('legend');
@@ -337,7 +336,7 @@ function sizeFan(reset=false){
  const header=$('fanHeader'),footer=$('fanBottom'),notices=$('fanNotices');
  const headEdge=header.offsetTop+header.offsetHeight+10;
  const left=header.offsetLeft;
- const hasNote=exploreSara||fanRoot==='angiola';
+ const hasNote=exploreSara;
  const narrow=w<760||w<h*1.18||h<300;
  const sideNote=hasNote&&!narrow&&w-h>=450;
  const noteW=sideNote?Math.min(276,(w-h)/2-left-8):w-2*left;
@@ -514,7 +513,7 @@ function showFan(id,studySara=false){
  closePerson();closeFanMenu();
  drawFan();sizeFan(true);
 }
-$('studyLink').innerHTML=lauriaLink+saraLink+branchLink;
+$('studyLink').innerHTML=saraLink+branchLink;
 $('back').innerHTML=closeIcon;
 $('generations').onclick=()=>{
  nearbyOnly=!nearbyOnly;
