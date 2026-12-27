@@ -13,15 +13,21 @@
   ],
   [
     "joseFG", "Galvan", "joseFG",
-    "Nacimiento de José Fernando Galvan · 20 de mayo de 1906",
-    "Buscar también la grafía Galván y comprobar si el padre es Rafael. La partida permitiría distinguir a José Fernando de su hijo homónimo y aclarar si el apellido de su madre María era Ibor o Iver.",
-    "mhJoseFG mhGladys"
+    "Nacimiento civil de José Fernando Galván · Saladillo, mayo de 1906",
+    "El bautismo dice treinta de mayo y la ficha familiar indica veinte. Buscar ambas fechas con los padres Rafael Galván y María Iver, Ivor o Ibor.",
+    "bapGalvan06 milGalvan mhJoseFG matGalvan03"
   ],
   [
-    "claudinaS", "Sosa", "claudinaS",
-    "Matrimonio de Claudina Sosa y José Fernando Galvan",
-    "Buscar el lugar de nacimiento y la edad de Claudina para precisar dónde nació hacia febrero de 1917. Cotejar los nombres de sus padres con Ramón Sosa y Ramona Ahumada.",
-    "mhClaudina mhGladys"
+    "claudinaS", "Sosa", "ramonSosa",
+    "Padres de Ramón Sosa · Río Cuarto, hacia 1880",
+    "Ramón tenía 24 años, había nacido en Río Cuarto y vivía en Canals cuando se casó. La partida no nombra a sus padres. Buscar la información matrimonial de 1904 y cotejar los padrinos, entre ellos Justino Sosa.",
+    "matSosa04 bapClau cip15"
+  ],
+  [
+    "ramonaA", "Ahumada", "ramonaA",
+    "Expediente matrimonial de la hija de Regina · Bell Ville, 1904",
+    "Buscar el legajo del 8 de diciembre bajo Nasimisena Ahumada y Ramón Sosa. Una fe de bautismo o un consentimiento de la madre podría aclarar por qué la partida de 1885 nombra al padre y la boda solo a Regina.",
+    "matSosa04 bapRamo85 censAhu95 matReg96"
   ],
   [
     "ignC", "Caino", "angelaC",

@@ -83,6 +83,13 @@ def controlar(data, fuentes):
         vistos.add(clave)
         avisos.append([persona, titulo, texto, ' '.join(refs)])
 
+    if '20 de mayo' in personas.get('joseFG', {}).get('nota','') and any(
+        _fecha(b) == '30 may 1906' for b in _fechas(personas['joseFG'], 'BIRT')
+    ):
+        agregar(('dia', 'joseFG'), 'joseFG', 'Dos fechas para José Fernando Galvan',
+                'En el bautismo de Saladillo se lee 30 de mayo de 1906. La familia registró el 20 en MyHeritage. Falta cotejar el acta civil.',
+                ['bapGalvan06', 'mhJoseFG'])
+
     for k, (marcas, refs, texto) in _BAUTISMOS.items():
         if k in personas and all(m in personas[k].get('nota', '') for m in marcas):
             agregar(('bautismo', k), k, 'Ceremonia anterior al nacimiento atribuido', texto, refs.split())

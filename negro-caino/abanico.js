@@ -7,7 +7,7 @@ let fanRoot,fanZoom=1;
 let exploreSara=false,nearbyOnly=false;
 const studyParents=id=>parentsOf(exploreSara ? data.equivalenciasEnEstudio[id]||id : id);
 const branches={
- sosa:['Sosa','#865688'], ahumada:['Ahumada','#5d6386'], ibor:['Ibor','#a05637'],
+ sosa:['Sosa','#865688'], ahumada:['Ahumada','#5d6386'], ibor:['Iver','#a05637'],
  falco:['Falco','#a14857'], barrios:['Barrios','#9b7622'], rodriguez:['Rodríguez','#355b8e'],
  spinetti:['Spinetti','#855284'], leiva:['Leiva','#497945'], gallay:['Gallay','#346f80'],
  mangisch:['Mangisch','#585899'], sala:['Sala','#815b34'],
@@ -29,7 +29,7 @@ function rememberBranch(id,inherited='negro'){
 rememberBranch('ignacio');
 // El último componente del lugar es el país actual. Una residencia o un apellido
 // no prueban el lugar de nacimiento. La defunción sólo agrega una segunda bandera.
-const flags={Francia:'🇫🇷',Suiza:'🇨🇭',Italia:'🇮🇹',Argentina:'🇦🇷',España:'🇪🇸'};
+const flags={Francia:'🇫🇷',Suiza:'🇨🇭',Italia:'🇮🇹',Argentina:'🇦🇷',España:'🇪🇸',Irlanda:'🇮🇪'};
 function countries(id){
  const events=P[id].eventos||[];
  const country=type=>events.find(e=>e[0]===type)?.[2]?.split(',').pop().trim();

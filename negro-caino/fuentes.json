@@ -1628,7 +1628,7 @@
     "titulo": "José Fernando Galvan y sus padres",
     "lugar": "MyHeritage · Negro Caino · Galvan e Ibor",
     "texto": "La ficha de Jose Fernando Galvan da el 20 de mayo de 1906 como fecha de nacimiento. Figura como hijo de Rafael Galvan y María Ibor. Las fichas de ambos padres coinciden en el vínculo. Los tres constan como fallecidos, sin fecha de defunción.",
-    "nota": "El sitio «galvan Web Site» sugiere Iver como apellido de la mujer de Rafael. El sitio señala una coincidencia ya confirmada para Rafael. Se mantiene Ibor y queda pendiente cotejar el apellido de su pareja. Las fichas del mismo árbol aportan una sola versión familiar. Buscar las grafías Ibor e Iver en las partidas.",
+    "nota": "El otro árbol sugería Iver. Esa grafía aparece en el matrimonio de Rafael y María de 1903. La partida de José Fernando dice treinta de mayo, diez días después de la fecha familiar.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage",
     "otros": []
@@ -1637,7 +1637,7 @@
     "titulo": "Claudina Sosa y sus padres",
     "lugar": "MyHeritage · Negro Caino · Sosa y Ahumada",
     "texto": "La ficha de Claudina sitúa su nacimiento alrededor del 16 de febrero de 1917. Identifica como padres a Ramón Sosa y Ramona Ahumada, cuyas fichas coinciden en el parentesco. Los tres figuran como fallecidos.",
-    "nota": "Las fichas consultadas pertenecen al mismo árbol. Falta localizar una partida para precisar el lugar y la fecha del nacimiento de Claudina y comprobar la filiación.",
+    "nota": "La imagen del bautismo en Río Cuarto da el día exacto y sitúa el nacimiento en La Cautiva.",
     "enlace": "https://www.myheritage.es/research",
     "rotulo": "Buscar en MyHeritage"
   },
@@ -2848,5 +2848,400 @@
     "nota": "El estudio describe las condiciones impuestas a los pobladores y el trabajo forzado de indígenas en la construcción.",
     "enlace": "https://repositorio.anh.org.ar/bitstream/anh/526/1/VI%20Congreso%20Internacional%20de%20Historia%20Americana%20%28Tomo%20III%20-%201982%29.pdf#page=281",
     "rotulo": "Consultar el estudio sobre Villeta"
+  },
+  "memGladys": {
+    "titulo": "El lugar de nacimiento de Gladys",
+    "lugar": "Testimonio familiar · Ignacio",
+    "texto": "Ignacio confirmó que su abuela paterna nació en Córdoba, Argentina. La ficha de MyHeritage deja en blanco el nacimiento de Gladys. El dato de La Carlota corresponde a su hijo.",
+    "nota": "Se conserva la provincia. Falta identificar la localidad."
+  },
+  "bapClau": {
+    "titulo": "Claudina Sosa, de La Cautiva a Río Cuarto",
+    "lugar": "Río Cuarto · Catedral Inmaculada Concepción · Bautismos 1918–1920 · p. 58, arriba a la izquierda · imagen 39 de 429",
+    "texto": "El 16 de noviembre de 1918 bautizaron a Claudina, nacida en La Cautiva el 16 de febrero de 1917. Sus padres fueron Ramón Sosa, natural de Río Cuarto, y Ramona Ahumada, natural de La Carlota. Ambos eran vecinos de Río Cuarto.",
+    "nota": "La fecha de nacimiento coincide con la que la familia conservaba como aproximada. El índice destaca 1918, año del bautismo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1W7-VS4",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VRGS-NRF",
+        "https://www.familysearch.org/ark:/61903/1:1:VRGS-NRF"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "bapGalvan06": {
+    "titulo": "José Fernando Galván y la boda al margen",
+    "lugar": "Saladillo · Bautismos 1905–1907 · n.º 138 · imagen 398 de 639",
+    "texto": "Bautizado el 4 de julio de 1906. La fecha de nacimiento se lee «treinta de Mayo» de 1906. Sus padres, domiciliados en Saladillo, eran Rafael Galván, de 28 años, natural de Mercedes, y María, de 21, natural de Saladillo. El apellido de ella se lee Ivor.",
+    "nota": "Una mano posterior anotó «Se casó en Del Carril con Claudina Sosa el día 22 de agosto de 1964». La esposa identifica al padre de Gladys y lo distingue de su hijo homónimo. La nota no fecha el inicio de la convivencia ni un eventual matrimonio civil.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939D-KG5Y-8",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · QLY6-957K",
+        "https://www.familysearch.org/ark:/61903/1:1:QLY6-957K"
+      ],
+      [
+        "Directorio parroquial de Azul · Del Carril",
+        "https://diocesisazul.org.ar/parroquias"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "milGalvan": {
+    "titulo": "La ficha de enrolamiento de José Fernando Galvan",
+    "lugar": "Registro militar argentino · Clase 1906 · Distrito 44 · imagen 1317 de 1393",
+    "texto": "La tarjeta nombra a Rafael y María Ibor como padres y dice Saladillo, Bs. Aires, en la línea de nacimiento. La oficina enroladora es Canals. El casillero de domicilio está vacío.",
+    "nota": "El índice automático devuelve Famaillá, Tucumán, y María Iba. La lectura directa y el bautismo respaldan Saladillo. La clase indica el año de nacimiento, no el de enrolamiento.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-SQ2P-2W41",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · 6THS-ZRZZ",
+        "https://www.familysearch.org/ark:/61903/1:1:6THS-ZRZZ"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matGalvan03": {
+    "titulo": "Rafael Galván y María Iver, casados en Saladillo",
+    "lugar": "Nuestra Señora de la Asunción · Matrimonios 1897–1913 · 19 feb 1903 · n.º 78 · imágenes 246–247",
+    "texto": "Rafael, jornalero de 24 años, hijo de José Galvan y Gerónima Gonzales, y María, de 18 años, natural de Saladillo, hija de Santiago Iver y Marcela Branan. Ambos contrayentes vivían en el partido y sabían leer y escribir. El párroco describe al padre de María como irlandés y a su madre como natural del país.",
+    "nota": "Iver es la grafía del matrimonio. El bautismo del hijo y su enrolamiento aportan Ivor e Ibor. Se conservan las variantes.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939D-KPG9",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · QGTP-3FX9",
+        "https://www.familysearch.org/ark:/61903/1:1:QGTP-3FX9"
+      ],
+      [
+        "Consultar índice · QGTP-3FX7",
+        "https://www.familysearch.org/ark:/61903/1:1:QGTP-3FX7"
+      ],
+      [
+        "Continuación del acta y testigos",
+        "https://www.familysearch.org/ark:/61903/3:1:939D-KPWH"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "evers89": {
+    "titulo": "Santiago Evers y Marcela Brennan · pista",
+    "lugar": "Bautismos 1889–1890 · 3 oct 1889 · DGS 004094137 · imagen 102",
+    "texto": "En el bautismo de Patricio José figuran Santiago Evers, de Irlanda, y Marcela Brennan, nacida en el país. La combinación de nombres y orígenes se parece a la de los padres de María Iver.",
+    "nota": "Queda como pista. El acta no nombra a María ni a Rafael. Hace falta un documento que los vincule con esta pareja antes de sumar a Patricio.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6YKH-DT",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XNDP-ZVC",
+        "https://www.familysearch.org/ark:/61903/1:1:XNDP-ZVC"
+      ],
+      [
+        "Otra pista · Santiago Francisco Evers, 1887",
+        "https://www.familysearch.org/ark:/61903/1:1:XNZW-MV4"
+      ],
+      [
+        "The Southern Cross · Hemeroteca de la Biblioteca Nacional, 1903",
+        "https://hemerotecadigital.bn.gob.ar/collection/001220104/southern-cross/year/1903"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matSosa04": {
+    "titulo": "La boda de Ramón Sosa y la hija de Regina",
+    "lugar": "Curato de San Gerónimo · Bell Ville, Córdoba · Matrimonios 1892–1905 · imagen 232 de 243 · derecha, segundo asiento",
+    "texto": "El 8 de diciembre de 1904 se casaron Ramón Sosa, de 24 años, natural de Río Cuarto y residente en Canals, y la joven Ahumada de 19 años, natural de La Carlota y residente en el curato. El índice transcribe su nombre como Nasimisena. El sacerdote la llama «hija natural de Regina Ludueña».",
+    "nota": "Coinciden el esposo, los dos lugares de origen que da el bautismo de Claudina, la edad y la madre de la novia. No constan los padres de Ramón Sosa. A la novia se le atribuye solo la madre, a diferencia del bautismo de 1885.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XC5T-2G",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VKM3-YKD",
+        "https://www.familysearch.org/ark:/61903/1:1:VKM3-YKD"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "bapRamo85": {
+    "titulo": "Ramona N. Aumada en la capilla de La Carlota",
+    "lugar": "Nuestra Señora de Mercedes · 20 sep 1885 · Bautismos 1877–1889 · DGS 004484840 · imagen 64 de 118, abajo a la derecha",
+    "texto": "La niña tenía tres meses y veinte días al recibir los óleos y el crisma. El asiento la llama hija legítima de Ramón Aumada y Regina Ludueña, vecinos de La Carlota. Sus padrinos fueron Baldomero Ordóñez y Josefa Paz.",
+    "nota": "El libro conserva una N tras Ramona. La edad sitúa el nacimiento hacia fines de mayo de 1885. En la boda de 1904 la novia figura como hija natural de Regina. La filiación paterna queda señalada para cotejo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-X9LS-PCC",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XJM5-PJM",
+        "https://www.familysearch.org/ark:/61903/1:1:XJM5-PJM"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "censAhu95": {
+    "titulo": "Rejina y Naciancena en el censo de 1895",
+    "lugar": "La Carlota urbana · Juárez Celman · segundo censo nacional · folio 890 · DGS 004161881 · imagen 241 · renglones 3 y 4",
+    "texto": "A continuación de Rejina Ludueña, de 40 años, viuda y con un hijo declarado, figura Naciancena Ahumada, de 10 años. El censista marcó que la niña sabía leer y escribir e iba a la escuela.",
+    "nota": "El censo no especifica el parentesco entre renglones. La edad, el apellido, la localidad y la cercanía con Regina enlazan los dos nombres de Ramona entre el bautismo y la boda.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XC34-TP",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · MWCQ-HND",
+        "https://www.familysearch.org/ark:/61903/1:1:MWCQ-HND"
+      ],
+      [
+        "Consultar índice · MWCQ-HN6",
+        "https://www.familysearch.org/ark:/61903/1:1:MWCQ-HN6"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matAhu84": {
+    "titulo": "Ramón Aumada y Regina Ludueña en Reducción",
+    "lugar": "Capilla de la Reducción · Curato de Río Cuarto · 30 abr 1884 · DGS 004484811 · imagen 16 de 35, abajo a la derecha",
+    "texto": "Ramón, soltero de 24 años, era jornalero e hijo de Mateo Aumada, ya fallecido, y Genara Ordóñez. Regina, soltera de 30 años, trabajaba como planchadora. Era hija de Ramón Ludueña y Manuela Ferreira, ambos fallecidos, de Villa Nueva.",
+    "nota": "El registro pertenece al libro de Nuestra Señora de la Merced. El sacerdote precisa que la ceremonia tuvo lugar en la capilla de la Reducción. La identificación de los padres de Ramón está vinculada a esta boda.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-X9VS-9H1",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · Q2WG-NW1H",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-NW1H"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "matReg96": {
+    "titulo": "Regina, viuda de Ramón Ahumada",
+    "lugar": "La Carlota · Nuestra Señora de la Merced · 22 jun 1896 · DGS 004467090 · imagen 51, abajo a la derecha",
+    "texto": "Regina Ludueña, de 39 años, natural de Pampayasta y vecina de La Carlota, volvió a casarse con Román Montenegro, viudo de Manuela Juárez. El acta nombra a sus padres Ramón Ludueña y Manuela Ferreira e identifica a su primer esposo, Ramón Ahumada.",
+    "nota": "La edad atribuida a Regina varía en las dos bodas y el censo. Se estima su nacimiento a mediados de la década de 1850.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DYLH-NJK",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · Q2WG-3NC7",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-3NC7"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "manuela68": {
+    "titulo": "Manuela Ferreyra, esposa de Ramón Ludueña",
+    "lugar": "Villa Nueva · Nuestra Señora del Rosario · Defunciones 1842–1885 · 1868 · imagen 76 de 175, derecha, primer asiento",
+    "texto": "El libro de entierros de Villa Nueva nombra a Manuela Ferreyra como mujer de Ramón Ludueña. La localidad, la pareja y la fecha concuerdan con lo que declara Regina al casarse en 1884.",
+    "nota": "Se conserva solo el año del entierro. El día y el mes requieren otra lectura.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-617Q-G7",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · Q2WG-GXR8",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-GXR8"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "ramonIsch": {
+    "titulo": "Un Ramón en Ischilín con otra madre",
+    "lugar": "Capilla de Ischilín · 14 oct 1860 · Bautismos 1859–1863 · imagen 52",
+    "texto": "Ramón del Tránsito Aumada, de dos meses, figura como hijo de Mateo Aumada y Aurora Ordóñez. Los dos índices proceden del mismo asiento.",
+    "nota": "El árbol colaborativo lo identifica con el marido de Regina. El matrimonio de 1884 dice Genara Ordóñez. Se conserva la pista sin atribuir el segundo nombre, el bautismo ni los antepasados de Ischilín al novio.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-65G3-BWV",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · Q2WG-ZGQT",
+        "https://www.familysearch.org/ark:/61903/1:1:Q2WG-ZGQT"
+      ],
+      [
+        "Consultar índice · XJMV-NM9",
+        "https://www.familysearch.org/ark:/61903/1:1:XJMV-NM9"
+      ],
+      [
+        "Perfil propuesto por FamilySearch",
+        "https://www.familysearch.org/en/tree/person/details/MRG6-9X9"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "fsRamo": {
+    "titulo": "Los siete hijos de Ramón y Ramona",
+    "lugar": "FamilySearch · Árbol colaborativo · 9KVW-PLK y GD4R-285",
+    "texto": "El perfil Ramona Nasimicena Aumada reúne a Carmen, María Petrona, Ramona Antonia, Justo Pastor, Tomás Regino, Cipriano Cornelio y Claudina. Los siete bautismos se consultaron por separado.",
+    "nota": "Algunos años que el árbol muestra junto a los hijos corresponden al bautismo. Se prioriza la fecha escrita en la línea de nacimiento.",
+    "enlace": "https://www.familysearch.org/en/tree/person/details/9KVW-PLK",
+    "rotulo": "Consultar la fuente",
+    "otros": [
+      [
+        "Ramón Sosa y sus hijos",
+        "https://www.familysearch.org/en/tree/person/details/GD4R-285"
+      ]
+    ]
+  },
+  "carmen06": {
+    "titulo": "Carmen Sosa en el libro de San Gerónimo",
+    "lugar": "22 abr 1906 · n.º 1444 · DGS 004484767 · imagen 256",
+    "texto": "La partida de Médano nombra a Ramón Sosa y Ramona Aumada y sitúa el nacimiento en diciembre de 1905.",
+    "nota": "La línea de nacimiento se lee quince de diciembre de 1905. El enrolamiento da la misma clase y sitúa el nacimiento en Las Liebres.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6YVS-9BT",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Ficha de enrolamiento de Carmen",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHJ-FQGF-NZ6N"
+      ],
+      [
+        "Ficha militar por cotejar",
+        "https://www.familysearch.org/ark:/61903/1:1:6THS-XX56"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "petrona07": {
+    "titulo": "María Petrona Sosa Ahumada",
+    "lugar": "San Gerónimo · 6 oct 1907 · n.º 398 · DGS 004484768 · imagen 76",
+    "texto": "Hija de Ramón Sosa y Ramona Ahumada, vecinos de Las Liebres. El acta indica que nació el 29 de abril de 1907 y que la bautizaron en Médano.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-X389-DVC",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VKMH-GKX",
+        "https://www.familysearch.org/ark:/61903/1:1:VKMH-GKX"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "antonia08": {
+    "titulo": "Ramona Antonia Sosa",
+    "lugar": "San Gerónimo · 20 jul 1908 · n.º 840 · DGS 004484768 · imagen 153",
+    "texto": "Nació el 18 de julio de 1908 y la bautizaron dos días después. Ramón Sosa y Ramona Ahumada figuran como vecinos de Médano de las Cañas.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-X389-851",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VKMH-LLW",
+        "https://www.familysearch.org/ark:/61903/1:1:VKMH-LLW"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "justo09": {
+    "titulo": "Justo Pastor Sosa",
+    "lugar": "Monte Maíz · 8 nov 1909 · n.º 1434 · DGS 004484768 · imagen 251",
+    "texto": "Nació el 9 de agosto y fue bautizado el 8 de noviembre de 1909 en la iglesia de Monte Maíz. Sus padres Ramón Sosa y Ramona Ahumada vivían en esa localidad.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-X389-8K2",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VKMH-RSY",
+        "https://www.familysearch.org/ark:/61903/1:1:VKMH-RSY"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "tomas13": {
+    "titulo": "Tomás Regino y la inicial de Ramona",
+    "lugar": "Río Cuarto · Catedral · 25 ene 1913 · n.º 438 · DGS 004466910 · imagen 258",
+    "texto": "Nació el 29 de diciembre de 1912. Sus padres eran Ramón Sosa y Ramona N. Aumada, vecinos de Carlota.",
+    "nota": "La inicial N también está en el bautismo de Ramona en 1885. La forma extensa se conserva con distintas grafías en el censo y el matrimonio.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6XC4-TPZ",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VRGW-S7X",
+        "https://www.familysearch.org/ark:/61903/1:1:VRGW-S7X"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "cip15": {
+    "titulo": "Cipriano Cornelio Sosa",
+    "lugar": "Río Cuarto · Catedral · 6 abr 1915 · n.º 574 · DGS 004467291 · imagen 265",
+    "texto": "Nació el 16 de septiembre de 1914, hijo de Ramón Sosa y Ramona Aumada. Entre los padrinos se lee Justino Sosa. El asiento no especifica el parentesco del padrino.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XXC3-CLV",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · VRG4-W2F",
+        "https://www.familysearch.org/ark:/61903/1:1:VRG4-W2F"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "histCautiva": {
+    "titulo": "El pueblo de La Cautiva en 1911",
+    "lugar": "Municipalidad de La Cautiva · Historia local",
+    "texto": "La estancia y la estación del Ferrocarril Buenos Aires al Pacífico ya reunían pobladores en 1910. La provincia inscribió el pueblo el 12 de enero de 1911 en el Libro de Colonias.",
+    "nota": "Referencia geográfica del pueblo, sin identificar un domicilio familiar.",
+    "enlace": "https://lacautiva.gob.ar/historia-de-la-cautiva/",
+    "rotulo": "Consultar la fuente",
+    "otros": [
+      [
+        "Plan Estratégico Territorial · p. 27",
+        "https://www.argentina.gob.ar/sites/default/files/plan_estrategico_territorial_la_cautiva.pdf#page=27"
+      ]
+    ]
+  },
+  "histSaladillo": {
+    "titulo": "Dos templos en Saladillo",
+    "lugar": "Centro de Estudios de Historia de Saladillo",
+    "texto": "En 1906 se proyectó reemplazar el antiguo templo, hoy Teatro La Comedia. La piedra fundamental del nuevo se colocó en agosto de 1909.",
+    "enlace": "https://cedh.saladillo.gob.ar/?q=node%2F2574",
+    "rotulo": "Consultar la fuente"
+  },
+  "histCarril": {
+    "titulo": "La parroquia de Del Carril",
+    "lugar": "Turismo de Saladillo · Del Carril",
+    "texto": "La iglesia de María Madre Purísima se inauguró en abril de 1953. El directorio de Azul la identifica como Mater Purissima. La nota de la boda de 1964 precisa solo el pueblo.",
+    "enlace": "https://saladillo.tur.ar/rdelcarril.php",
+    "rotulo": "Consultar la fuente",
+    "otros": [
+      [
+        "Parroquias de la diócesis de Azul",
+        "https://diocesisazul.org.ar/parroquias"
+      ]
+    ]
+  },
+  "histReduccion": {
+    "titulo": "La capilla de Reducción",
+    "lugar": "Municipalidad de Reducción · El santuario",
+    "texto": "La historia municipal fecha en 1880 la inauguración del templo del Señor de la Buena Muerte. En 1884, el acta de Ramón y Regina habla de la capilla de la Reducción, en el curato de Río Cuarto.",
+    "enlace": "https://reduccion.gob.ar/el-santuario/",
+    "rotulo": "Consultar la fuente"
+  },
+  "milCarmen": {
+    "titulo": "Carmen Sosa, clase 1905",
+    "lugar": "Registro militar argentino · Distrito 44 · imagen 520 de 1172",
+    "texto": "La tarjeta dice Las Liebres, Córdoba, y nombra a Ramón y Ramona Ahumada. El índice usa el nombre actual de la localidad, Laborde.",
+    "nota": "Los nombres de ambos padres, el año y las localidades son compatibles con el bautismo de Médano y con la residencia de la familia al año siguiente.",
+    "lectura_original": true,
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-FQGF-NZ6N",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar el índice",
+        "https://www.familysearch.org/ark:/61903/1:1:6THS-XX56"
+      ]
+    ]
+  },
+  "nombresUnion": {
+    "titulo": "Las Liebres y Médano de las Cañas",
+    "lugar": "Municipalidad de Corral de Bustos · Crónica del centenario · p. 39 del PDF",
+    "texto": "La crónica regional recoge dos cambios de nombre que permiten ubicar a la familia Sosa. Las Liebres pasó a llamarse Laborde y Médano de las Cañas, Wenceslao Escalante.",
+    "enlace": "https://www.corraldebustos.gob.ar/PDF/LIBRO-CRONICA-CENTENARIO-2001.pdf#page=39",
+    "rotulo": "Consultar la crónica municipal",
+    "otros": [
+      [
+        "Laborde en el mapa",
+        "https://mapcarta.com/es/20050638"
+      ],
+      [
+        "Wenceslao Escalante en el mapa",
+        "https://mapcarta.com/es/20010474"
+      ]
+    ]
   }
 }

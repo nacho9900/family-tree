@@ -2,7 +2,7 @@
 
 Una investigación genealógica real y un visor local para recorrer generaciones, lugares y documentos. Podés consultar la familia Negro Caino, contrastar un parentesco con sus fuentes o aprovechar el método para armar tu propio árbol.
 
-**[Abrir el árbol en línea](https://nacho9900.github.io/family-tree/)** · **[Personajes destacados](https://nacho9900.github.io/family-tree/#personajes)** · **[Ver la rama de Rosa Falco](https://nacho9900.github.io/family-tree/#rosa-falco)** · **[Guía de investigación](docs/investigar.md)**
+**[Abrir el árbol en línea](https://nacho9900.github.io/family-tree/)** · **[Personajes destacados](https://nacho9900.github.io/family-tree/#personajes)** · **[Rama de Gladys Galvan](https://nacho9900.github.io/family-tree/#gladys-galvan)** · **[Rama de Rosa Falco](https://nacho9900.github.io/family-tree/#rosa-falco)** · **[Guía de investigación](docs/investigar.md)**
 
 Para tener una copia local, [guardá el HTML](https://raw.githubusercontent.com/nacho9900/family-tree/main/negro-caino/index.html) como `index.html` o [descargá el ZIP](https://github.com/nacho9900/family-tree/archive/refs/heads/main.zip), descomprimilo y abrí `negro-caino/index.html`. El árbol se puede recorrer sin cuenta. El mapa en línea usa MapLibre, OpenFreeMap y OpenStreetMap. Algunas imágenes de archivo requieren acceso al sitio de origen.
 
@@ -60,6 +60,12 @@ El dato que permite seguir a la familia en La Paz está en dos imágenes seguida
 En **Ramas → Centrar en Rosa Falco**, abrí la ficha de Rosa y elegí **Los militares de la familia de Rosa**. El [bautismo de Victoria](https://www.familysearch.org/ark:/61903/3:1:939F-VS9H-R) llama Gabriel Ángel al niño. En [su expediente matrimonial](https://www.familysearch.org/ark:/61903/3:1:939X-HSS7-23), el teniente primero declara Ángel Gabriel y firma Ángel G. Falco. El lugar de origen y ambos padres coinciden. El [almanaque de 1919, p. 178](https://upload.wikimedia.org/wikipedia/commons/9/94/Almanaque_del_Mensajero_1919.pdf#page=194) permite buscarlo también por grado y regimiento.
 
 La [partida de defunción de Ignacio Eduardo Caino en Nogoyá](https://www.familysearch.org/ark:/61903/3:1:3QHJ-MQ7D-CZ8R) identifica a Rosa Encarnación Falco e Ignacio Caino como sus padres. La familia lo recuerda como Eduardo Ignacio. Falta la partida que identifique a los padres de Rosa. Para seguir investigando, conviene distinguir qué relación acredita cada documento y conservar ambos órdenes de nombres en el buscador.
+
+### Cómo seguir a una persona cuando cambia el nombre de pila
+
+En la [rama de Ramona Ahumada](https://nacho9900.github.io/family-tree/#ramona-ahumada), la búsqueda por el nombre del novio y los años probables de boda permitió encontrar a la novia como «Nasimisena». El [matrimonio de 1904](https://www.familysearch.org/ark:/61903/3:1:S3HY-XC5T-2G) identifica a Regina Ludueña y da la edad y el origen de su hija. El [censo de La Carlota](https://www.familysearch.org/ark:/61903/3:1:S3HT-XC34-TP) muestra a Naciancena debajo de Regina. El [bautismo de 1885](https://www.familysearch.org/ark:/61903/3:1:S3HT-X9LS-PCC) da Ramona N. y nombra a dos padres, aunque la boda menciona solo a la madre. Por eso se evalúa cada vínculo por separado.
+
+También conviene leer los márgenes. En el [bautismo de José Fernando Galván de 1906](https://www.familysearch.org/ark:/61903/3:1:939D-KG5Y-8) se anotaron el nombre de su esposa, la localidad y la fecha de su boda de 1964. El [original de la ficha militar](https://www.familysearch.org/ark:/61903/3:1:3QHJ-SQ2P-2W41) permite corregir la provincia que proponía el índice automático.
 
 ## Aportar un hallazgo
 

@@ -132,7 +132,11 @@
       "agustinHL",
       "benO",
       "nicolasCar",
-      "cesariaM"
+      "cesariaM",
+      "mateoA",
+      "genaraO",
+      "ramonL",
+      "manuelaFer"
     ],
     [
       "giovanni",
@@ -154,7 +158,13 @@
       "benF",
       "encB",
       "aguO",
-      "rosaM"
+      "rosaM",
+      "joseGv",
+      "geronimaG",
+      "santiagoI",
+      "marcelaB",
+      "ramonAhu",
+      "reginaL"
     ],
     [
       "giuseppe",
@@ -818,20 +828,25 @@
     "gladys": {
       "nombre": "Gladys Galvan",
       "rol": "Abuela de Ignacio",
-      "fecha": "Abuela paterna",
-      "nota": "Ignacio confirmó que Gladys es su abuela paterna, madre de Fabian e hija de José Fernando Galvan y Claudina Sosa. El segundo nombre Mercedes aparece en una coincidencia de otro árbol. Es una pista para buscar su partida.",
+      "fecha": "Abuela paterna · Córdoba",
+      "nota": "Nació en la provincia de Córdoba. Su mamá, Claudina, nació en La Cautiva y su papá, José Fernando, en Saladillo. Un árbol relacionado sugiere el segundo nombre Mercedes para Gladys.",
       "fuentes": [
-        "mh",
-        "testimonioAR",
+        "memGladys",
+        "mhGladys",
         "testimonioDirecto",
-        "mhGladys"
+        "testimonioAR",
+        "mh",
+        "bapClau",
+        "milGalvan",
+        "bapGalvan06"
       ],
       "eventos": [
         [
           "BIRT",
           "",
-          "Argentina",
+          "Córdoba, Argentina",
           [
+            "memGladys",
             "testimonioAR"
           ]
         ]
@@ -839,10 +854,15 @@
       "hechos": [
         [
           "1963",
-          "Nacimiento de Fabian Gabriel Negro",
-          "El perfil de Gladys sitúa el nacimiento de su hijo en La Carlota, Córdoba. Es una localidad para investigar los Galvan y los Sosa. Se desconoce si Gladys o sus padres nacieron allí.",
-          "mhGladys",
-          "mh"
+          "Nacimiento de Fabián Gabriel Negro",
+          "El nacimiento de su hijo en La Carlota es el evento que muestra la cronología de Gladys en MyHeritage. Su propia localidad de nacimiento sigue abierta.",
+          "mhGladys"
+        ],
+        [
+          "22 ago 1964",
+          "Una nota sobre sus padres",
+          "El cura dejó asentada la boda de José Fernando con Claudina en el margen de un libro de 1906.",
+          "bapGalvan06"
         ]
       ]
     },
@@ -5880,107 +5900,419 @@
     "joseFG": {
       "nombre": "José Fernando Galvan",
       "rol": "Bisabuelo paterno de Ignacio",
-      "fecha": "n. 1906",
-      "nota": "Padre de Gladys según Ignacio. En MyHeritage aparece como Jose Fernando Galvan, hijo de Rafael Galvan y María Ibor. Figura como fallecido. Uno de sus hijos lleva el mismo nombre.",
+      "fecha": "1906 · Saladillo",
+      "nota": "Nació en Saladillo, Buenos Aires, hijo de Rafael Galván y María Iver. La partida de bautismo dice 30 de mayo de 1906. MyHeritage indica el 20 de mayo. La nota marginal nombra a Claudina Sosa, lo que permite distinguirlo de su hijo homónimo.",
       "fuentes": [
+        "bapGalvan06",
+        "milGalvan",
+        "matGalvan03",
         "mhJoseFG",
         "mhGladys",
         "testimonioDirecto"
       ],
       "variantes": [
+        "José Fernando /Galván/",
         "Jose Fernando /Galvan/"
       ],
       "breve": "José F. Galvan",
       "eventos": [
         [
           "BIRT",
-          "20 MAY 1906",
-          "",
+          "30 MAY 1906",
+          "Saladillo, Buenos Aires, Argentina",
           [
-            "mhJoseFG"
+            "bapGalvan06",
+            "milGalvan"
+          ]
+        ],
+        [
+          "BAPM",
+          "4 JUL 1906",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "bapGalvan06"
           ]
         ]
       ],
       "hechos": [
         [
-          "20 may 1906",
-          "Nacimiento según MyHeritage",
-          "La ficha no precisa la localidad. Falta la partida que identifique a ambos padres.",
+          "4 jul 1906",
+          "Bautismo en Saladillo",
+          "El acta n.º 138 da el nacimiento como treinta de mayo. Hasta consultar el registro civil se conserva el día del original parroquial y se anota la diferencia con la fecha familiar.",
+          "bapGalvan06",
           "mhJoseFG"
+        ],
+        [
+          "Clase 1906",
+          "Una oficina en Canals",
+          "La ficha militar confirma Saladillo como lugar de nacimiento. La oficina enroladora estaba en Canals. El domicilio quedó en blanco.",
+          "milGalvan"
+        ],
+        [
+          "22 ago 1964",
+          "El casamiento en Del Carril",
+          "Una nota al margen del bautismo de José Fernando registra la boda con Claudina Sosa. Para conocer los testigos y la residencia de ambos hace falta el asiento de Del Carril.",
+          "bapGalvan06",
+          "histCarril"
         ]
-      ],
-      "investigacion": [
-        "bapGalvan",
-        "indCarl"
       ]
     },
     "claudinaS": {
       "nombre": "Claudina Sosa",
       "rol": "Bisabuela paterna de Ignacio",
-      "fecha": "n. c. 1917",
-      "nota": "Madre de Gladys según Ignacio. El árbol la identifica como hija de Ramón Sosa y Ramona Ahumada. Figura como fallecida.",
+      "fecha": "1917 · La Cautiva",
+      "nota": "Claudina nació el 16 de febrero de 1917 en La Cautiva. Era la menor de los siete hijos de Ramón Sosa y Ramona Ahumada encontrados en los libros de Córdoba. Con José Fernando Galván tuvo a Gladys, Clelia, José Fernando, Nancy y Silvia.",
       "fuentes": [
+        "bapClau",
+        "bapGalvan06",
         "mhClaudina",
         "mhGladys",
-        "testimonioDirecto"
+        "testimonioDirecto",
+        "fsRamo"
       ],
       "eventos": [
         [
           "BIRT",
-          "ABT 16 FEB 1917",
-          "",
+          "16 FEB 1917",
+          "La Cautiva, Córdoba, Argentina",
           [
-            "mhClaudina"
+            "bapClau"
+          ]
+        ],
+        [
+          "BAPM",
+          "16 NOV 1918",
+          "Catedral Inmaculada Concepción, Río Cuarto, Córdoba, Argentina",
+          [
+            "bapClau"
           ]
         ]
       ],
       "hechos": [
         [
-          "Hacia el 16 feb 1917",
-          "Nacimiento según MyHeritage",
-          "La fecha es aproximada. La ficha no precisa la localidad.",
-          "mhClaudina"
+          "16 feb 1917",
+          "Un pueblo junto a la estación",
+          "Cuando nació Claudina habían pasado seis años desde la inscripción del pueblo en el Libro de Colonias de Córdoba.",
+          "bapClau",
+          "histCautiva"
+        ],
+        [
+          "16 nov 1918",
+          "Bautizada con un año y nueve meses",
+          "Sus padres se declararon vecinos de Río Cuarto. El párroco también anotó dónde había nacido cada uno.",
+          "bapClau"
+        ],
+        [
+          "22 ago 1964",
+          "El casamiento en Del Carril",
+          "Una nota al margen del bautismo de José Fernando registra la boda con Claudina Sosa. Para conocer los testigos y la residencia de ambos hace falta el asiento de Del Carril.",
+          "bapGalvan06",
+          "histCarril"
         ]
-      ],
-      "investigacion": [
-        "bapGalvan",
-        "libSara"
       ]
     },
     "rafaelG": {
-      "nombre": "Rafael Galvan",
+      "nombre": "Rafael Galván",
       "rol": "Padre de José Fernando Galvan",
-      "fecha": "Fallecido",
-      "nota": "El árbol lo vincula con María Ibor y con José Fernando, nacido en 1906. La variante Iver para el apellido de su pareja sigue sin verificar.",
+      "fecha": "n. c. 1878",
+      "nota": "Jornalero. Tenía 24 años al casarse con María Iver en 1903. El bautismo de su hijo lo describe como natural de Mercedes, sin precisar la provincia.",
       "fuentes": [
+        "matGalvan03",
+        "bapGalvan06",
+        "milGalvan",
         "mhJoseFG"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1878",
+          "Mercedes, Argentina",
+          [
+            "bapGalvan06",
+            "matGalvan03"
+          ]
+        ],
+        [
+          "RESI",
+          "1906",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "bapGalvan06"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Rafael /Galvan/"
+      ],
+      "hechos": [
+        [
+          "19 feb 1903",
+          "Boda en Saladillo",
+          "Rafael se declaró hijo de José Galvan y Gerónima Gonzales. Tanto él como María sabían leer y escribir.",
+          "matGalvan03"
+        ]
       ]
     },
     "mariaIbor": {
-      "nombre": "María Ibor",
+      "nombre": "María Iver",
       "rol": "Madre de José Fernando Galvan",
-      "fecha": "Fallecida",
-      "nota": "El árbol Negro Caino indica Ibor. Una comparación con otro árbol sugiere Iver. Conviene cotejar ambas grafías en la partida de José Fernando.",
+      "fecha": "n. c. 1885 · Saladillo",
+      "nota": "Nació en Saladillo y se casó a los 18 años con Rafael Galván. La partida de matrimonio dice Iver. En documentos de su hijo aparecen las grafías Ivor e Ibor.",
       "fuentes": [
+        "matGalvan03",
+        "bapGalvan06",
+        "milGalvan",
         "mhJoseFG"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1885",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "matGalvan03",
+            "bapGalvan06"
+          ]
+        ],
+        [
+          "RESI",
+          "1906",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "bapGalvan06"
+          ]
+        ]
+      ],
+      "variantes": [
+        "María /Ibor/",
+        "María /Ivor/"
+      ],
+      "investigacion": [
+        "evers89"
+      ],
+      "hechos": [
+        [
+          "19 feb 1903",
+          "El origen de los padres",
+          "El acta de boda nombra a Santiago Iver y Marcela Branan. Al primero lo describe como irlandés y a la segunda como natural del país.",
+          "matGalvan03"
+        ]
       ]
     },
     "ramonSosa": {
       "nombre": "Ramón Sosa",
       "rol": "Padre de Claudina Sosa",
-      "fecha": "Fallecido",
-      "nota": "Figura junto a Ramona Ahumada en la ficha de Claudina. Falta una partida que identifique a los dos padres.",
+      "fecha": "n. c. 1880 · Río Cuarto",
+      "nota": "Natural de Río Cuarto. Vivía en Canals y tenía 24 años cuando se casó. La partida omite sus padres. En el bautismo de Cipriano aparece Justino Sosa como padrino, sin parentesco declarado.",
       "fuentes": [
-        "mhClaudina"
+        "matSosa04",
+        "bapClau",
+        "tomas13",
+        "fsRamo",
+        "mhClaudina",
+        "cip15"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1880",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "matSosa04",
+            "bapClau"
+          ]
+        ],
+        [
+          "RESI",
+          "1904",
+          "Canals, Córdoba, Argentina",
+          [
+            "matSosa04"
+          ]
+        ],
+        [
+          "RESI",
+          "1907",
+          "Las Liebres, Córdoba, Argentina",
+          [
+            "petrona07"
+          ]
+        ],
+        [
+          "RESI",
+          "1908",
+          "Médano de las Cañas, Córdoba, Argentina",
+          [
+            "antonia08"
+          ]
+        ],
+        [
+          "RESI",
+          "1909",
+          "Monte Maíz, Córdoba, Argentina",
+          [
+            "justo09"
+          ]
+        ],
+        [
+          "RESI",
+          "1913",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "tomas13"
+          ]
+        ],
+        [
+          "RESI",
+          "1918",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "bapClau"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "8 dic 1904",
+          "Matrimonio con la hija de Regina",
+          "La partida de San Gerónimo da las edades de los novios y sitúa a la novia en La Carlota por nacimiento. Coincide con la procedencia que consigna el bautismo de Claudina.",
+          "matSosa04",
+          "bapClau"
+        ],
+        [
+          "1907–1918",
+          "El rastro de los hijos",
+          "Las partidas sitúan a la familia en Las Liebres (hoy Laborde), Médano de las Cañas (hoy Wenceslao Escalante), Monte Maíz, La Carlota y Río Cuarto.",
+          "petrona07",
+          "antonia08",
+          "justo09",
+          "tomas13",
+          "bapClau",
+          "nombresUnion"
+        ]
       ]
     },
     "ramonaA": {
       "nombre": "Ramona Ahumada",
       "rol": "Madre de Claudina Sosa",
-      "fecha": "Fallecida",
-      "nota": "Figura junto a Ramón Sosa en la ficha de Claudina. Falta una partida que identifique a los dos padres.",
+      "fecha": "n. c. 1885 · La Carlota",
+      "nota": "En el bautismo de Claudina figura como Ramona Ahumada. En el de Tomás aparece la inicial N y en el censo se lee Naciancena. Su boda nombra a Regina Ludueña como madre. El bautismo de 1885 nombra además a Ramón Aumada.",
       "fuentes": [
-        "mhClaudina"
+        "bapRamo85",
+        "censAhu95",
+        "matReg96",
+        "matSosa04",
+        "bapClau",
+        "tomas13",
+        "fsRamo",
+        "mhClaudina",
+        "memGladys"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1885",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "bapRamo85",
+            "matSosa04",
+            "bapClau"
+          ]
+        ],
+        [
+          "BAPM",
+          "20 SEP 1885",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "bapRamo85"
+          ]
+        ],
+        [
+          "CENS",
+          "1895",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "censAhu95"
+          ]
+        ],
+        [
+          "RESI",
+          "1907",
+          "Las Liebres, Córdoba, Argentina",
+          [
+            "petrona07"
+          ]
+        ],
+        [
+          "RESI",
+          "1908",
+          "Médano de las Cañas, Córdoba, Argentina",
+          [
+            "antonia08"
+          ]
+        ],
+        [
+          "RESI",
+          "1909",
+          "Monte Maíz, Córdoba, Argentina",
+          [
+            "justo09"
+          ]
+        ],
+        [
+          "RESI",
+          "1913",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "tomas13"
+          ]
+        ],
+        [
+          "RESI",
+          "1918",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "bapClau"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Ramona N. /Aumada/",
+        "Naciancena /Ahumada/",
+        "Nasimisena /Ahumada/",
+        "Ramona Nasimicena /Aumada/"
+      ],
+      "hechos": [
+        [
+          "20 sep 1885",
+          "Ramona N.",
+          "Recibió los óleos a los tres meses y veinte días. El libro identifica a Ramón Aumada y Regina Ludueña como padres.",
+          "bapRamo85"
+        ],
+        [
+          "1895",
+          "Una alumna de diez años",
+          "En el censo de La Carlota, Naciancena Ahumada figura justo debajo de Rejina Ludueña. El censista anotó que iba a la escuela y sabía leer y escribir.",
+          "censAhu95"
+        ],
+        [
+          "8 dic 1904",
+          "El casamiento con Ramón Sosa",
+          "El registro llama a la novia «hija natural de Regina Ludueña». La edad, la madre y el lugar enlazan los registros, pero esta diferencia impide dar la paternidad por resuelta.",
+          "matSosa04",
+          "bapRamo85"
+        ],
+        [
+          "1907–1918",
+          "El rastro de los hijos",
+          "Las partidas sitúan a la familia en Las Liebres (hoy Laborde), Médano de las Cañas (hoy Wenceslao Escalante), Monte Maíz, La Carlota y Río Cuarto.",
+          "petrona07",
+          "antonia08",
+          "justo09",
+          "tomas13",
+          "bapClau",
+          "nombresUnion"
+        ]
       ]
     },
     "cleliaG": {
@@ -9603,6 +9935,551 @@
           ]
         ]
       ]
+    },
+    "joseGv": {
+      "nombre": "José Galván",
+      "rol": "Padre de Rafael Galván",
+      "fecha": "Mencionado en 1903",
+      "nota": "El casamiento de Rafael en Saladillo lo nombra junto a Gerónima. Ambos figuran como naturales del país.",
+      "fuentes": [
+        "matGalvan03"
+      ],
+      "variantes": [
+        "José /Galvan/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Argentina",
+          [
+            "matGalvan03"
+          ]
+        ]
+      ]
+    },
+    "geronimaG": {
+      "nombre": "Gerónima Gonzales",
+      "rol": "Madre de Rafael Galván",
+      "fecha": "Mencionada en 1903",
+      "nota": "La boda de Rafael y María registra su nombre y el de José Galvan.",
+      "fuentes": [
+        "matGalvan03"
+      ],
+      "variantes": [
+        "Gerónima /González/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Argentina",
+          [
+            "matGalvan03"
+          ]
+        ]
+      ]
+    },
+    "santiagoI": {
+      "nombre": "Santiago Iver",
+      "rol": "Padre de María Iver",
+      "fecha": "Irlanda · citado en 1903",
+      "nota": "La boda de María en Saladillo lo describe como irlandés. Su localidad de origen y la fecha de su llegada a la Argentina están abiertas. La pareja Evers y Brennan es una pista.",
+      "fuentes": [
+        "matGalvan03"
+      ],
+      "investigacion": [
+        "evers89"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Irlanda",
+          [
+            "matGalvan03"
+          ]
+        ]
+      ]
+    },
+    "marcelaB": {
+      "nombre": "Marcela Branan",
+      "rol": "Madre de María Iver",
+      "fecha": "Mencionada en 1903",
+      "nota": "Figura como natural del país en el casamiento de María. La variante Brennan se investiga a partir de otra pareja de nombres similares.",
+      "fuentes": [
+        "matGalvan03"
+      ],
+      "investigacion": [
+        "evers89"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Argentina",
+          [
+            "matGalvan03"
+          ]
+        ]
+      ]
+    },
+    "ramonAhu": {
+      "nombre": "Ramón Ahumada",
+      "rol": "Posible padre de Ramona Ahumada",
+      "fecha": "c. 1860 · fallecido antes de 1896",
+      "nota": "Jornalero de 24 años al casarse con Regina. El bautismo de Ramona lo nombra como padre. La boda de ella solo menciona a Regina y la llama hija natural.",
+      "fuentes": [
+        "matAhu84",
+        "bapRamo85",
+        "matReg96",
+        "matSosa04"
+      ],
+      "variantes": [
+        "Ramón /Aumada/"
+      ],
+      "investigacion": [
+        "ramonIsch"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1860",
+          "",
+          [
+            "matAhu84"
+          ]
+        ],
+        [
+          "RESI",
+          "1885",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "bapRamo85"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 22 JUN 1896",
+          "",
+          [
+            "matReg96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "30 abr 1884",
+          "Boda en Reducción",
+          "Hijo de Mateo Aumada y Genara Ordóñez. Para la fecha de la boda ya había fallecido su padre.",
+          "matAhu84"
+        ],
+        [
+          "1860 · por cotejar",
+          "El nombre de su madre no coincide",
+          "El bautismo de Ramón del Tránsito en Ischilín menciona a Aurora Ordóñez. El matrimonio de Reducción dice Genara. No se atribuye el bautismo a este Ramón.",
+          "ramonIsch",
+          "matAhu84"
+        ]
+      ]
+    },
+    "reginaL": {
+      "nombre": "Regina Ludueña",
+      "rol": "Madre de Ramona Ahumada",
+      "fecha": "n. c. 1855 · Pampayasta",
+      "nota": "Planchadora, nacida en Pampayasta. Las dos partidas de matrimonio nombran a sus padres, Ramón Ludueña y Manuela Ferreira. La segunda confirma que había enviudado de Ramón Ahumada.",
+      "fuentes": [
+        "matAhu84",
+        "bapRamo85",
+        "censAhu95",
+        "matReg96",
+        "matSosa04"
+      ],
+      "variantes": [
+        "Rejina /Ludueña/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1855",
+          "Pampayasta, Córdoba, Argentina",
+          [
+            "matAhu84",
+            "matReg96",
+            "censAhu95"
+          ]
+        ],
+        [
+          "RESI",
+          "1885",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "bapRamo85"
+          ]
+        ],
+        [
+          "CENS",
+          "1895",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "censAhu95"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "30 abr 1884",
+          "La planchadora y el jornalero",
+          "Regina tenía unos treinta años al casarse con Ramón Aumada en la capilla de la Reducción.",
+          "matAhu84"
+        ],
+        [
+          "1895",
+          "En el censo urbano",
+          "La anotaron como Rejina, viuda de 40 años, con un hijo. En el renglón siguiente figura Naciancena Ahumada.",
+          "censAhu95"
+        ],
+        [
+          "22 jun 1896",
+          "Segundo matrimonio",
+          "Viuda de Ramón Ahumada, se casó en La Carlota con Román Montenegro. La edad que figura en la boda, 39 años, difiere de la del censo.",
+          "matReg96"
+        ]
+      ]
+    },
+    "romanMont": {
+      "nombre": "Román Montenegro",
+      "rol": "Segundo esposo de Regina Ludueña",
+      "fecha": "n. c. 1859",
+      "nota": "Viudo de Manuela Juárez. Tenía 37 años al casarse en La Carlota con Regina, viuda de Ramón Ahumada.",
+      "fuentes": [
+        "matReg96"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1859",
+          "",
+          [
+            "matReg96"
+          ]
+        ]
+      ]
+    },
+    "mateoA": {
+      "nombre": "Mateo Aumada",
+      "rol": "Padre de Ramón Ahumada",
+      "fecha": "Fallecido antes de 1884",
+      "nota": "Su hijo se casó en la capilla de la Reducción. La partida identifica a Mateo como fallecido.",
+      "fuentes": [
+        "matAhu84"
+      ],
+      "variantes": [
+        "Mateo /Ahumada/"
+      ],
+      "investigacion": [
+        "ramonIsch"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 30 APR 1884",
+          "",
+          [
+            "matAhu84"
+          ]
+        ]
+      ]
+    },
+    "genaraO": {
+      "nombre": "Genara Ordóñez",
+      "rol": "Madre de Ramón Ahumada",
+      "fecha": "Mencionada en 1884",
+      "nota": "Esta es la lectura del nombre en la boda de Ramón. El registro de Ischilín que propone el árbol colaborativo da otro nombre de pila para la madre.",
+      "fuentes": [
+        "matAhu84"
+      ],
+      "variantes": [
+        "Jenara /Ordóñez/"
+      ],
+      "investigacion": [
+        "ramonIsch"
+      ]
+    },
+    "ramonL": {
+      "nombre": "Ramón Ludueña",
+      "rol": "Padre de Regina Ludueña",
+      "fecha": "Fallecido antes de 1884",
+      "nota": "Los matrimonios de Regina y el entierro de Manuela identifican a la misma pareja de Villa Nueva.",
+      "fuentes": [
+        "matAhu84",
+        "matReg96",
+        "manuela68"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 30 APR 1884",
+          "",
+          [
+            "matAhu84"
+          ]
+        ]
+      ]
+    },
+    "manuelaFer": {
+      "nombre": "Manuela Ferreyra",
+      "rol": "Madre de Regina Ludueña",
+      "fecha": "f. 1868 · Villa Nueva",
+      "nota": "El libro de defunciones la identifica como esposa de Ramón Ludueña. Las bodas de su hija usan la forma Ferreira.",
+      "fuentes": [
+        "manuela68",
+        "matAhu84",
+        "matReg96"
+      ],
+      "variantes": [
+        "Manuela /Ferreira/"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "1868",
+          "Villa Nueva, Córdoba, Argentina",
+          [
+            "manuela68"
+          ]
+        ]
+      ]
+    },
+    "carmenS": {
+      "nombre": "Carmen Sosa",
+      "rol": "Familia de Claudina Sosa",
+      "fecha": "n. 1905",
+      "nota": "Carmen nació en Las Liebres, hoy Laborde. La ficha de enrolamiento y el bautismo identifican a Ramón Sosa y Ramona Ahumada.",
+      "fuentes": [
+        "carmen06",
+        "milCarmen",
+        "nombresUnion",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "15 DEC 1905",
+          "Las Liebres, Córdoba, Argentina",
+          [
+            "carmen06",
+            "milCarmen"
+          ]
+        ],
+        [
+          "BAPM",
+          "22 APR 1906",
+          "Médano de las Cañas, Córdoba, Argentina",
+          [
+            "carmen06",
+            "nombresUnion"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "15 dic 1905",
+          "Nacimiento en Las Liebres",
+          "El libro de Médano da la fecha y el enrolamiento identifica la localidad, hoy Laborde.",
+          "carmen06",
+          "milCarmen",
+          "nombresUnion"
+        ],
+        [
+          "1906",
+          "Bautismo en Médano",
+          "La partida de Médano nombra a Ramón Sosa y Ramona Aumada y sitúa el nacimiento en diciembre de 1905.",
+          "carmen06"
+        ]
+      ]
+    },
+    "petronaS": {
+      "nombre": "María Petrona Sosa",
+      "rol": "Hermana de Claudina Sosa",
+      "fecha": "n. 1907",
+      "nota": "Cuando la bautizaron en Médano, la familia vivía en Las Liebres.",
+      "fuentes": [
+        "petrona07",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "29 APR 1907",
+          "",
+          [
+            "petrona07"
+          ]
+        ],
+        [
+          "BAPM",
+          "6 OCT 1907",
+          "Médano de las Cañas, Córdoba, Argentina",
+          [
+            "petrona07",
+            "nombresUnion"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1907",
+          "Bautismo en Médano",
+          "Hija de Ramón Sosa y Ramona Ahumada, vecinos de Las Liebres. El acta indica que nació el 29 de abril de 1907 y que la bautizaron en Médano.",
+          "petrona07"
+        ]
+      ]
+    },
+    "ramonaAnt": {
+      "nombre": "Ramona Antonia Sosa",
+      "rol": "Hermana de Claudina Sosa",
+      "fecha": "n. 1908",
+      "nota": "Hija de Ramón Sosa y Ramona Ahumada. Tenía dos días al recibir el bautismo.",
+      "fuentes": [
+        "antonia08",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "18 JUL 1908",
+          "",
+          [
+            "antonia08"
+          ]
+        ],
+        [
+          "BAPM",
+          "20 JUL 1908",
+          "Médano de las Cañas, Córdoba, Argentina",
+          [
+            "antonia08",
+            "nombresUnion"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1908",
+          "Bautismo en Médano",
+          "Nació el 18 de julio de 1908 y la bautizaron dos días después. Ramón Sosa y Ramona Ahumada figuran como vecinos de Médano de las Cañas.",
+          "antonia08"
+        ]
+      ]
+    },
+    "justoSosa": {
+      "nombre": "Justo Pastor Sosa",
+      "rol": "Hermano de Claudina Sosa",
+      "fecha": "n. 1909",
+      "nota": "La parroquia de San Gerónimo registró su bautismo en la iglesia de Monte Maíz, donde vivían sus padres.",
+      "fuentes": [
+        "justo09",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "9 AUG 1909",
+          "",
+          [
+            "justo09"
+          ]
+        ],
+        [
+          "BAPM",
+          "8 NOV 1909",
+          "Monte Maíz, Córdoba, Argentina",
+          [
+            "justo09"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1909",
+          "Bautismo en Monte Maíz",
+          "Nació el 9 de agosto y fue bautizado el 8 de noviembre de 1909 en la iglesia de Monte Maíz. Sus padres Ramón Sosa y Ramona Ahumada vivían en esa localidad.",
+          "justo09"
+        ]
+      ]
+    },
+    "tomasSosa": {
+      "nombre": "Tomás Regino Sosa",
+      "rol": "Hermano de Claudina Sosa",
+      "fecha": "n. 1912",
+      "nota": "Su bautismo da la inicial N de Ramona y la residencia de la familia en La Carlota.",
+      "fuentes": [
+        "tomas13",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "29 DEC 1912",
+          "",
+          [
+            "tomas13"
+          ]
+        ],
+        [
+          "BAPM",
+          "25 JAN 1913",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "tomas13"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1913",
+          "Bautismo en Río Cuarto",
+          "Nació el 29 de diciembre de 1912. Sus padres eran Ramón Sosa y Ramona N. Aumada, vecinos de Carlota.",
+          "tomas13"
+        ]
+      ]
+    },
+    "ciprianoSosa": {
+      "nombre": "Cipriano Cornelio Sosa",
+      "rol": "Hermano de Claudina Sosa",
+      "fecha": "n. 1914",
+      "nota": "La partida de 1915 sitúa el nacimiento en 1914 y menciona al padrino Justino Sosa.",
+      "fuentes": [
+        "cip15",
+        "fsRamo"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "16 SEP 1914",
+          "",
+          [
+            "cip15"
+          ]
+        ],
+        [
+          "BAPM",
+          "6 APR 1915",
+          "Río Cuarto, Córdoba, Argentina",
+          [
+            "cip15"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1915",
+          "Bautismo en Río Cuarto",
+          "Nació el 16 de septiembre de 1914, hijo de Ramón Sosa y Ramona Aumada. Entre los padrinos se lee Justino Sosa. El asiento no especifica el parentesco del padrino.",
+          "cip15"
+        ]
+      ]
     }
   },
   "familias": [
@@ -10977,7 +11854,22 @@
       "fuentes": [
         "mhGladys",
         "mhJoseFG",
-        "mhClaudina"
+        "mhClaudina",
+        "bapGalvan06"
+      ],
+      "nota": "Casamiento anotado en el margen del bautismo de José Fernando. La nota no indica fecha de matrimonio civil.",
+      "eventos": [
+        [
+          "MARR",
+          "22 AUG 1964",
+          "Del Carril, Saladillo, Buenos Aires, Argentina",
+          [
+            "bapGalvan06"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Según nota marginal"
       ]
     },
     {
@@ -10989,7 +11881,23 @@
         "joseFG"
       ],
       "fuentes": [
-        "mhJoseFG"
+        "mhJoseFG",
+        "matGalvan03",
+        "bapGalvan06",
+        "milGalvan"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "19 FEB 1903",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "matGalvan03"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
       ]
     },
     {
@@ -10998,10 +11906,38 @@
         "ramonaA"
       ],
       "hijos": [
-        "claudinaS"
+        "claudinaS",
+        "carmenS",
+        "petronaS",
+        "ramonaAnt",
+        "justoSosa",
+        "tomasSosa",
+        "ciprianoSosa"
       ],
       "fuentes": [
-        "mhClaudina"
+        "mhClaudina",
+        "matSosa04",
+        "bapClau",
+        "fsRamo",
+        "carmen06",
+        "petrona07",
+        "antonia08",
+        "justo09",
+        "tomas13",
+        "cip15"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "8 DEC 1904",
+          "Bell Ville, Córdoba, Argentina",
+          [
+            "matSosa04"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
       ]
     },
     {
@@ -11622,6 +12558,110 @@
         ]
       ],
       "nota": "Matrimonio tomado de la bibliografía. Falta cotejar la partida original."
+    },
+    {
+      "progenitores": [
+        "joseGv",
+        "geronimaG"
+      ],
+      "hijos": [
+        "rafaelG"
+      ],
+      "fuentes": [
+        "matGalvan03"
+      ]
+    },
+    {
+      "progenitores": [
+        "santiagoI",
+        "marcelaB"
+      ],
+      "hijos": [
+        "mariaIbor"
+      ],
+      "fuentes": [
+        "matGalvan03"
+      ]
+    },
+    {
+      "progenitores": [
+        "ramonAhu",
+        "reginaL"
+      ],
+      "hijos": [
+        "ramonaA"
+      ],
+      "fuentes": [
+        "bapRamo85",
+        "matSosa04",
+        "matAhu84",
+        "matReg96",
+        "censAhu95"
+      ],
+      "nota": "La madre consta en el bautismo y en el matrimonio de Ramona. El padre figura en el bautismo, mientras que el casamiento la llama hija natural de Regina. La filiación paterna se considera probable.",
+      "eventos": [
+        [
+          "MARR",
+          "30 APR 1884",
+          "Reducción, Córdoba, Argentina",
+          [
+            "matAhu84"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
+    },
+    {
+      "progenitores": [
+        "mateoA",
+        "genaraO"
+      ],
+      "hijos": [
+        "ramonAhu"
+      ],
+      "fuentes": [
+        "matAhu84"
+      ]
+    },
+    {
+      "progenitores": [
+        "ramonL",
+        "manuelaFer"
+      ],
+      "hijos": [
+        "reginaL"
+      ],
+      "fuentes": [
+        "matAhu84",
+        "matReg96",
+        "manuela68"
+      ]
+    },
+    {
+      "progenitores": [
+        "romanMont",
+        "reginaL"
+      ],
+      "hijos": [],
+      "fuentes": [
+        "matReg96"
+      ],
+      "lateral": true,
+      "eventos": [
+        [
+          "MARR",
+          "22 JUN 1896",
+          "La Carlota, Córdoba, Argentina",
+          [
+            "matReg96"
+          ]
+        ]
+      ],
+      "tipos_matrimonio": [
+        "Religioso"
+      ]
     }
   ],
   "equivalenciasEnEstudio": {

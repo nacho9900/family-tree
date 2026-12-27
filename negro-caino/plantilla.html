@@ -127,6 +127,7 @@ dialog .studyLabel{margin:20px 0 6px}
   <div class="label">Ramas del abanico</div>
   <div id="legend" role="group" aria-label="Ramas del abanico"></div>
   <button class="link trailLink" data-center="angelaC">Centrar en Angiola Veneranda Caino · Lauria</button>
+  <button class="link trailLink" data-center="gladys">Centrar en Gladys Galvan · Sosa y Ahumada</button>
   <button class="link trailLink" data-center="rosaF">Centrar en Rosa Falco · Herrera y Ocampo</button>
   <div class="label">Familias en estudio</div>
   <div id="studyLink"></div>
@@ -253,6 +254,24 @@ dialog .studyLabel{margin:20px 0 6px}
 <p>El primer Pasquale nació en 1862 y murió a los dos años. El 16 de mayo de 1866 se registró a otro hijo con el mismo nombre. Podría ser el Pascual que se casó en San Javier con Luisa Milesi en 1895. La partida argentina identifica a los padres, pero solo da la edad aproximada del novio.</p>
 <div data-refs="pasC62 pasC64 pasC66 matPasc95"></div>
 <button data-center="angelaC" class="branchLink">Ver las cuatro generaciones de Lauria desde Angiola →</button></article>
+<article id="historiaGladys"><div class="label">La familia de Gladys · Córdoba y Buenos Aires</div>
+<h3>La niña que en el censo se llamaba Naciancena</h3>
+<p>En La Carlota, en 1895, el censista anotó a Rejina Ludueña, viuda de 40 años. Debajo escribió el nombre de una chica de diez, <b>Naciancena Ahumada</b>. Iba a la escuela y ya sabía leer y escribir. En el libro de la capilla, diez años antes, a la hija de Regina le habían puesto <b>Ramona N.</b></p>
+<div data-refs="censAhu95 bapRamo85"></div>
+<p>La pista para unir los nombres la dejó el cura que casó a Ramón Sosa en 1904. La novia era de La Carlota, tenía 19 años y su madre era Regina. El índice la llama Nasimisena. Años más tarde, en el bautismo de Tomás Regino, volvió a aparecer como Ramona N. Aumada. En el de su hija Claudina, la mamá de Gladys, quedó escrito Ramona Ahumada.</p>
+<div data-refs="matSosa04 tomas13 bapClau"></div>
+<h3>Los dos Ramón</h3>
+<p>Ramón Sosa era el esposo de Ramona. <b>Ramón Ahumada</b>, un jornalero, se había casado con Regina, planchadora, en Reducción en 1884. El bautismo de Ramona lo nombra como padre. La boda de Ramona la llama «hija natural de Regina Ludueña». Hasta aclarar esa diferencia, la línea hacia Ramón Ahumada queda marcada como probable.</p>
+<div data-refs="matAhu84 bapRamo85 matReg96 matSosa04"></div>
+<button class="link" data-person="ramonaA">Ver los nombres de Ramona y sus fuentes →</button>
+<button class="link" data-route="reginaL">Seguir a Regina en el mapa →</button>
+<h3>Un casamiento anotado 58 años después</h3>
+<p>En 1906 bautizaron a José Fernando Galván en Saladillo. Una nota en el margen de esa página cuenta que se casó con <b>Claudina Sosa en Del Carril el 22 de agosto de 1964</b>. El dato enlaza las dos familias y distingue a José Fernando de su hijo del mismo nombre.</p>
+<div data-refs="bapGalvan06 milGalvan"></div>
+<p>En la boda de los padres de José Fernando aparece otra pista. María Iver era de Saladillo y su padre, Santiago, figura como irlandés. Para saber si también usó el apellido Evers queda por localizar el bautismo de María.</p>
+<div data-refs="matGalvan03 evers89"></div>
+<button data-center="gladys" class="branchLink">Centrar el abanico en Gladys →</button>
+</article>
 <article id="historiaFalco"><div class="label">Falco · Entre Ríos y La Rioja</div><h3>El militar que recordaba la familia de Rosa</h3>
 <p>En la familia se hablaba de un militar entre los antepasados de <b>Rosa Encarnación Falco Ballesteros</b>. ¿Cómo se llamaba? ¿Qué grado tenía? Una firma en un expediente de casamiento de La Rioja ofrece una pista.</p>
 <p>En Federal, Rosa vivía con Ignacio Caino, el médico del pueblo. La partida de su hijo lo nombra <b>Ignacio Eduardo Caino</b>, nacido en Paraná, hijo de Ignacio y Rosa Encarnación Falco. La familia lo recuerda como Eduardo Ignacio. Coinciden los padres, su esposa Inés Carolina Rodríguez y la fecha de defunción.</p>
@@ -587,6 +606,7 @@ function person(id){
  $('panelRole').textContent=p.rol;
  let html='<h2>'+esc(p.nombre)+'</h2><div class="years">'+esc(p.fecha)+'</div>';
  html+=countryInfo(id)+trailButton(id);
+ if(['gladys','joseFG','claudinaS','ramonaA','ramonSosa','reginaL','ramonAhu','mariaIbor','rafaelG','santiagoI'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaGladys"><span><small>GALVÁN · SOSA · AHUMADA</small>Los nombres de Ramona, abuela de Gladys</span>'+arrow+'</button>';
  if(figByPerson.has(id))html+='<button class="figFromBio" data-profile="'+id+'">Ver en Personajes destacados '+arrow+'</button>';
  if(['rosaF','gabF','estH','benO','amarantoO','juanAmO','generalO','nicoDav'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaFalco"><span><small>FALCO · HERRERA · OCAMPO</small>Los militares de la familia de Rosa</span>'+arrow+'</button>';
  const nextRecord=cuaderno.ramas.find(row=>row[2]===id);
@@ -699,10 +719,11 @@ document.addEventListener('click',e=>{
 });
 modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
 %%MAPA%%
-showFan(location.hash==='#rosa-falco'?'rosaF':'ignacio');
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA']]);
+showFan(branchHashes.get(location.hash)||'ignacio');
 visitFigures();
 window.addEventListener('hashchange',()=>{
  if(visitFigures())return;
- if(location.hash==='#rosa-falco'||!location.hash)showFan(location.hash?'rosaF':'ignacio');
+ if(branchHashes.has(location.hash)||!location.hash)showFan(branchHashes.get(location.hash)||'ignacio');
 });
 </script></html>
