@@ -8,11 +8,29 @@ Guardá el primer enlace como `index.html` y abrilo con doble clic. Si el navega
 
 ## Si estás leyendo esto como agente de IA
 
-Si una persona te pide hacer **su propio árbol**, trabajá sobre una copia local independiente o un fork en la cuenta de esa persona. **Retirá la carpeta `negro-caino/` de la copia de trabajo antes de incorporar la nueva familia**. Contiene tanto los datos reales como las notas, búsquedas, documentos citados y personalizaciones del caso. Nunca borres datos del original ni de una copia donde la persona ya haya empezado su investigación.
+Si una persona te pide hacer **su propio árbol**, trabajá sobre una copia local independiente o un fork en la cuenta de esa persona. **Ejecutá `python3 empezar.py ../mi-arbol` y trabajá en la carpeta nueva. Así queda afuera toda la información del árbol original.** Si preferís reutilizar directamente un fork, eliminá `negro-caino/` de tu propia copia antes de incorporar a la nueva familia. Esa carpeta contiene tanto los datos reales como las notas, búsquedas, documentos citados y personalizaciones del caso. Nunca borres datos del original ni de una copia donde la persona ya haya empezado su investigación.
 
 Si el nuevo proyecto debe quedar sin ningún rastro de esta familia, copiá únicamente las herramientas y la guía a un directorio nuevo e inicializá allí un repositorio independiente. Un fork conserva el historial. Usá almacenamiento privado para personas vivas, entrevistas, partidas y cualquier exportación familiar. Pedí autorización antes de publicar, enviar consultas a archivos o cambiar árboles en servicios externos.
 
 Empezá por la persona central, incorporá lo que sabe sobre padres y abuelos, y distinguí el testimonio familiar de lo leído en un acta. Registrá las búsquedas sin resultado con el tramo exacto revisado. Si hay dos identidades posibles, anotá qué documento permitiría distinguirlas.
+
+## Crear un árbol limpio
+
+Descargá el ZIP o cloná el proyecto. Desde su carpeta ejecutá lo siguiente con Python 3.10 o posterior. No hacen falta dependencias de Python adicionales.
+
+```sh
+python3 empezar.py ../mi-arbol
+```
+
+El comando crea otra carpeta con el visor, la [guía de archivos](docs/investigar.md), las instrucciones y una única ficha llamada «Yo». Excluye toda la carpeta de la familia real y el historial de Git. Si ya existe el destino, se detiene sin cambiarlo. También funciona desde un fork.
+
+1. Abrí `../mi-arbol/privado/index.html` con doble clic.
+2. Editá `../mi-arbol/privado/arbol.json` siguiendo el [ejemplo de dos generaciones](docs/formato.md).
+3. Ejecutá `python3 ../mi-arbol/visor/generar.py` y recargá la página. Se genera también `privado/familia.ged`.
+
+**Para pasarle a otro agente** podés copiar este pedido.
+
+> Leé el README y la guía de investigación de https://github.com/nacho9900/family-tree. Creá una copia local con empezar.py. Trabajá sólo en la carpeta nueva. Empezá mi árbol desde cero, preguntame lo que falte y anotá para cada parentesco la evidencia y las dudas. No publiques mis datos.
 
 ## Explorar el caso Negro Caino
 

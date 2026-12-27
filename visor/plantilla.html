@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es-AR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Árbol familiar · Archivo familiar</title>
+<style>
+:root{--paper:#f7f5ed;--card:#fffef9;--ink:#223e34;--muted:#617067;--rule:#d8dbcd;--clay:#9a492b;--pine:#204e40;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:normal 40px/1.1 var(--serif);letter-spacing:-.035em}h2{font-size:34px}h3{font-size:24px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}a,.link{text-decoration:underline;text-underline-offset:3px;color:var(--pine)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #bb793a;outline-offset:3px}
+[hidden]{display:none!important}svg{vertical-align:middle;flex:none}
+header,.brand,nav,.head,.meta,.tools,.top,.label,.entry,.links,.search,.docrow,.tag,.close{display:flex;align-items:center}
+header{height:72px;justify-content:space-between;padding:0 3.4vw;gap:26px;background:#fffef8;border-bottom:1px solid var(--rule)}
+.brand{gap:12px;font:22px var(--serif);letter-spacing:-.7px;white-space:nowrap}
+nav{align-items:stretch;align-self:stretch;gap:32px}nav button{color:var(--muted);font-size:14px;position:relative;font-weight:500}
+nav button[aria-current=true]{color:var(--pine);font-weight:650}
+nav button[aria-current=true]:after{content:"";height:3px;position:absolute;inset:auto 0 -1px;background:var(--pine)}
+.tools{gap:10px}.search{border:1px solid #d6daca;padding:9px 14px;border-radius:30px;color:var(--muted);gap:13px;font-size:14px;min-width:193px;justify-content:space-between}
+.close,.tool{width:40px;height:40px;display:inline-grid;place-items:center;border:1px solid var(--rule);border-radius:50%;background:var(--card)}
+.search:hover,.close:hover,.tool:hover,.ref:hover,.entry:hover,.docrow:hover{background:#eeeee2}
+.head,.top,.meta{justify-content:space-between;gap:10px}
+.head{margin:0 auto;max-width:1050px;align-items:end}
+.label,.tag{font:650 10.5px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;text-transform:uppercase;letter-spacing:1.7px;color:var(--clay);gap:7px}
+.years{font:18px var(--serif);margin-top:7px;color:var(--muted)}
+.desc,article p,dialog p{color:#47564f;margin:16px 0;font-size:15px;line-height:1.57}
+.ribbon{margin:20px 0 14px;display:block;width:100%;text-align:left}.ribbon img{width:100%;display:block;filter:sepia(.4) brightness(1.23);border-radius:5px}
+.ribbon span{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:12px}
+.section{margin:24px 0 16px;padding-top:20px;border-top:1px solid var(--rule);font:23px/1.2 var(--serif);letter-spacing:-.5px}
+.event{position:relative;line-height:1.45;padding:0 0 19px 21px;margin-left:4px;border-left:1px solid #cbd4c7}
+.event:last-child{border-color:transparent;padding-bottom:0}.event:before{content:"";position:absolute;left:-5px;top:4px;background:var(--pine);width:7px;height:7px;border-radius:50%;box-shadow:0 0 0 3px var(--card);border:1px solid var(--card)}
+.event b{display:block;font-size:16px;margin:4px 0}.event p{font-size:14px;color:#536259}
+.links{gap:6px;flex-wrap:wrap;margin-top:8px}.ref{font-size:12px;border:1px solid var(--rule);border-radius:5px;padding:3px 7px;background:#f7f7f0;display:inline-flex;align-items:center;gap:5px}
+.entry,.docrow{width:100%;text-align:left;gap:15px;padding:12px 5px;border-bottom:1px solid var(--rule)}.entry span,.docrow span{flex:1}.entry small,.docrow small{display:block;color:var(--muted)}
+.page{padding:45px 24px 70px;max-width:940px;margin:auto}.page h1,dialog h2{margin:10px 0 20px}.docrow{padding:16px 10px}.docrow img,.tile{width:82px;height:58px;border-radius:4px;object-fit:cover;background:#e8ebdf;display:grid;place-items:center}
+.docrow b{font:21px var(--serif)}.docrow small{font-size:14px}.page>p{color:var(--muted);margin-bottom:25px}
+dialog{width:min(680px,94vw);padding:30px;border:none;max-height:88svh;overflow:auto;background:var(--card);color:var(--ink);border-radius:16px;box-shadow:0 14px 75px #182d203b}
+dialog::backdrop{background:#182a22a6}body:has(dialog[open]){overflow:hidden}
+dialog img{width:100%;display:block;border-radius:5px}
+.zoom{display:block;width:100%;cursor:zoom-in;overflow:auto;margin-top:14px}
+.zoom.full{cursor:zoom-out}.zoom.full img{width:auto;max-width:none}
+dialog small{color:var(--muted);display:block;overflow-wrap:anywhere}
+dialog input{width:100%;margin:20px 0 10px;border:1px solid var(--rule);padding:12px;border-radius:6px;background:white}
+article{background:var(--card);border:1px solid var(--rule);padding:24px 30px;margin-top:18px;border-radius:10px}
+article h3{margin-top:10px;font-size:26px}article a,dialog a{margin:6px 14px 4px 0;display:inline-block;font-size:14px}
+details{margin-top:16px;background:#f2f3eb;padding:14px 18px;border-radius:6px}
+summary{cursor:pointer;font-weight:600}details p{white-space:pre-line}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid var(--rule);padding:6px 4px}
+.wide{font-weight:550;font-size:14px}.muted{color:var(--muted)}
+@media(min-width:961px){header{position:sticky;top:0;z-index:2}}
+@media(max-width:1150px){nav{gap:20px}}
+@media(max-width:960px){
+.search{min-width:0;padding:10px}.search span{display:none}.brand{font-size:20px}header{gap:14px}
+}
+@media(max-width:700px){
+header{height:auto;flex-wrap:wrap;padding:11px 5vw 0;gap:2px}nav{order:3;width:100%;justify-content:space-between;height:46px}
+h1{font-size:32px}
+.meta{align-items:flex-start}.meta .link{flex:none}dialog,article{padding:18px}.page{padding:25px 4vw}.docrow img,.tile{width:54px;height:52px}
+.docrow b{font-size:18px}.docrow small{font-size:12px}
+}
+@media print{header,.tools,.meta,#back,.links,.ribbon,dialog{display:none!important}.event,article{break-inside:avoid}}
+article summary{line-height:1.5}dialog a,article a{overflow-wrap:anywhere}
+#research h3{line-height:1.22}.docrow .tile svg{width:23px;height:23px}
+#research details[open] summary{margin-bottom:14px}#research p[lang]{font-family:var(--serif);font-size:17px;line-height:1.55;overflow-wrap:anywhere}
+#tree,.canvas{min-width:0}
+%%ABANICO_CSS%%
+#records,.docrow span,.entry span,dialog,.page{min-width:0;overflow-wrap:anywhere}
+#records:empty{display:none}
+#bio .event p,.desc,dialog p{white-space:pre-line}
+.sourceTable{overflow:auto;margin-block:14px}
+.preview{display:block;max-height:172px;object-fit:cover;object-position:center}
+%%MAPA_CSS%%
+@media(max-width:900px){nav{gap:13px}}
+@media(max-width:700px){nav{gap:7px}}
+%%REVISION_CSS%%
+</style>
+<header>
+<div class="brand"><svg width="38" height="40" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M13 38h16M21 38V13m0 17Q8 27 7 16m14 14q13-3 14-14M21 22 12 12m9 10 9-10"/><g fill="#315e49" stroke="none"><ellipse cx="21" cy="7" rx="3" ry="6"/><ellipse cx="11" cy="10" rx="3" ry="6" transform="rotate(-41 11 10)"/><ellipse cx="31" cy="10" rx="3" ry="6" transform="rotate(41 31 10)"/><path d="M8 22Q1 22 1 14q9 1 7 8m26 0q7 0 7-8-9 1-7 8M17 26Q10 25 11 18q7 1 6 8m8 0q7-1 6-8-7 1-6 8"/></g></svg>Archivo familiar</div>
+<nav><button data-view="tree" aria-current="true">Árbol</button><button data-view="map">Mapa</button><button data-view="docs">Fuentes</button><button data-view="research">Investigación</button></nav>
+<div class="tools"><button class="search" id="search" aria-label="Buscar persona"><span>Buscar persona</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+<button class="tool" id="save" aria-label="Descargar datos" title="Descargar datos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6"/></svg></button></div>
+</header>
+<main>
+<section id="tree" aria-label="Abanico familiar">
+<div class="canvas">
+ <div id="fanHeader" class="fanRow">
+  <div id="fanTitle"><h1>Árbol familiar</h1><div id="count"></div></div>
+  <div class="fanBar" role="group" aria-label="Vista del árbol">
+   <button id="choose" aria-label="Cambiar centro" title="Cambiar centro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg><span>Cambiar centro</span></button>
+   <button id="fanOptions" aria-controls="fanSettings" aria-expanded="false" aria-label="Opciones de vista" title="Opciones de vista"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg><span>Vista</span></button>
+   <button id="fanSearch" aria-label="Buscar en el abanico" title="Buscar persona" hidden><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+   <button id="fanExpand" title="Pantalla completa" aria-label="Pantalla completa" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
+  </div>
+ </div>
+ <div id="fanSettings" class="fanMenu" aria-label="Opciones de vista" role="group" hidden>
+  <label class="pendingControl"><input type="checkbox" id="markPending" checked>Marcar pendientes con rayas</label>
+  <button id="generations">Ver 5 generaciones</button>
+  <button data-notebook="links">Revisar vínculos</button>
+  <button data-notebook="press">Hemeroteca</button>
+  <p id="zoomHelp">Pellizcá para ampliar. Arrastrá o deslizá dos dedos para moverte. Tocá el porcentaje para volver a encuadrar.</p>
+ </div>
+ <div id="fanNotices"></div>
+ <div id="viewport" tabindex="0" aria-label="Abanico de antepasados. Pellizcá con el trackpad o usá las teclas más y menos para ampliar o reducir.">
+  <div id="fanSurface"><svg id="chart" role="group" xmlns="http://www.w3.org/2000/svg"></svg></div>
+ </div>
+ <div id="fanBottom" class="fanRow">
+  <div class="fanBar">
+   <button id="fanBranches" aria-expanded="false" aria-controls="fanBranchMenu"><span class="colorKey" aria-hidden="true"><i></i><i></i><i></i></span>Ramas<svg viewBox="0 0 16 16"><path d="m3 10 5-5 5 5"/></svg></button>
+   <div id="rootShortcuts" role="group" aria-label="Acercar una rama"></div>
+   <button id="home" aria-label="Volver al inicio" hidden><svg viewBox="0 0 20 20"><path d="M4 9a7 7 0 1 1 2 6M4 3v6h6"/></svg>Volver al inicio</button>
+  </div>
+  <div class="fanBar scale" role="group" aria-label="Zoom del abanico">
+   <button id="smaller" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+   <button id="fit" aria-label="Ajustar a la pantalla" title="Volver al 100 %"><span id="zoomValue">100%</span></button>
+   <button id="bigger" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></button>
+  </div>
+ </div>
+ <div id="fanBranchMenu" class="fanMenu" role="group" aria-label="Explorar las ramas" hidden>
+  <div class="label">Ramas del abanico</div>
+  <div id="legend" role="group" aria-label="Ramas del abanico"></div>
+ </div>
+</div>
+<aside id="panel" aria-label="Ficha personal" hidden>
+ <div class="top"><div class="label" id="panelRole"></div><button class="close" id="back" aria-label="Cerrar ficha" title="Cerrar ficha (Esc)"></button></div>
+ <div id="bio"></div>
+</aside>
+</section>
+<section id="map" hidden aria-label="Geografía familiar">
+ <div id="geocanvas"><p>Abriendo el mapa…</p></div>
+ <div id="atlasTools">
+  <div class="atlasBar">
+   <button id="browseTown" aria-label="Buscar lugares o personas" title="Buscar lugares o personas"><svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><span>Lugares</span></button>
+   <div class="zones" aria-label="Encuadrar el mapa"><button data-zone="all">Mundo</button><button data-zone="ar">Argentina</button><button data-zone="eu">Europa</button></div>
+  </div>
+  <div class="atlasBar atlasModes">
+   <button id="heatSwitch" aria-pressed="true" aria-label="Mostrar calor por hexágonos" title="Mostrar u ocultar el calor"><svg viewBox="0 0 20 20"><path d="m10 1 8 4.5v9L10 19l-8-4.5v-9Z"/><path d="M10 5 14.5 7.5v5L10 15l-4.5-2.5v-5Z" fill="currentColor"/></svg><span>Calor</span></button>
+   <button id="atlasExpand" title="Pantalla completa" aria-label="Pantalla completa" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
+  </div>
+ </div>
+ <div id="atlasLegend" class="atlasBar">
+  <label><select id="heatKind" aria-label="Medir el calor por"><option value="present">Personas</option><option value="born">Nacimientos</option></select></label>
+  <div id="heatKey"></div>
+  <button id="heatHelp" aria-label="Cómo se calcula el mapa" title="Cómo se calcula el mapa">i</button>
+ </div>
+ <section id="townPanel" aria-label="Historias y lugares" hidden>
+  <div class="townHeader"><button id="townBack" class="link">Todos los lugares</button><button id="dismissTown" aria-label="Cerrar panel de lugares"></button></div>
+  <div id="mapFacts"></div>
+ </section>
+ <div id="atlasStatus" role="status" hidden></div>
+ <div class="mapCredit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · © <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · <a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre</a></div>
+</section>
+<section id="docs" class="page" hidden>
+<div class="label">Archivo documental</div><h1>Fuentes</h1>
+<p id="docsHint">Los textos y las imágenes incorporadas se pueden consultar sin conexión. Los enlaces externos requieren internet.</p>
+<div id="records"></div>
+</section>
+<section id="research" class="page" hidden>
+<div class="label">Cuaderno de trabajo</div><h1>Investigación</h1>
+<div id="bookMenu" role="group" aria-label="Secciones de investigación">
+<button data-notebook="tasks" aria-pressed="true">Prioridades</button>
+<button data-notebook="byBranch" aria-pressed="false">Por rama</button>
+<button data-notebook="datesReview" aria-pressed="false">Fechas a revisar</button>
+<button data-notebook="links" aria-pressed="false">Filiaciones</button>
+<button data-notebook="log" aria-pressed="false">Bitácora</button>
+<button data-notebook="press" aria-pressed="false">Hemeroteca</button>
+<button data-notebook="notes" aria-pressed="false">Notas y borradores</button>
+</div>
+<div id="tasks"></div>
+<div id="byBranch" hidden></div>
+<div id="datesReview" hidden></div>
+<div id="links" hidden></div>
+<div id="log" hidden>
+<div class="logFilters">
+<input type="search" id="filterLog" aria-label="Filtrar búsquedas" placeholder="Lugar, apellido, año o película">
+<select id="logState" aria-label="Filtrar por resultado"><option value="">Todos los resultados</option></select>
+</div>
+<p id="logTotal" aria-live="polite"></p>
+<div id="logList"></div>
+</div>
+<div id="press" hidden></div>
+<div id="notes" hidden></div>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="heading"></dialog>
+%%FOTOS%%
+<script>
+const ged=%%GED%%, data=%%FAMILIA%%, docs=%%FUENTES%%;
+const $=id=>document.getElementById(id), P=data.personas, F=data.familias||[];
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+document.title=(data.titulo||P[data.raiz].nombre)+' · Archivo familiar';
+const hasPhoto=id=>!!$('photo-'+id);
+const photo=id=>{
+ const src=$('photo-'+id)?.textContent.trim()||'';
+ return /^data:image\/(?:jpeg|png|webp|gif|avif);base64,/i.test(src)?src:'';
+};
+const arrow='<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>';
+const closeIcon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m6 6 12 12M6 18 18 6"/></svg>';
+const docIcon='<svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 2h8l4 4v12H4zM11 2v5h5M7 10h6M7 13h6"/></svg>';
+const modal=$('modal'), chart=$('chart');
+function referenceKeys(ids){
+ const keys=Array.isArray(ids)?ids:String(ids||'').split(/\s+/);
+ return [...new Set(keys.filter(k=>k&&Object.hasOwn(docs,k)))];
+}
+function references(ids){
+ const keys=referenceKeys(ids);
+ if(!keys.length)return '';
+ return '<div class="links">'+keys.map(k=>'<button class="ref" data-doc="'+esc(k)+'">'+docIcon+esc(docs[k].titulo)+'</button>').join('')+'</div>';
+}
+const nameCount=new Map();
+for(const p of Object.values(P))nameCount.set(p.nombre,(nameCount.get(p.nombre)||0)+1);
+function entry(id){
+ const p=P[id];
+ const date=nameCount.get(p.nombre)>1&&p.fecha?' · '+esc(p.fecha):'';
+ return '<button class="entry" data-person="'+esc(id)+'"><span>'+esc(p.nombre)+date+'<small>'+esc(p.rol)+'</small></span>'+arrow+'</button>';
+}
+let lastFocus;
+%%ABANICO%%
+const cuaderno=%%CUADERNO%%;
+%%REVISION%%
+function notebookArticles(id,rows,empty){
+ $(id).innerHTML=rows?.length?rows.map(([title,text,keys])=>
+  '<article><h3>'+esc(title)+'</h3><p>'+esc(text)+'</p>'+references(keys)+'</article>').join(''):
+  '<p class="bookIntro">'+esc(empty)+'</p>';
+}
+notebookArticles('press',cuaderno.prensa,'Todavía no hay menciones de prensa.');
+notebookArticles('notes',cuaderno.notas,'Todavía no hay notas.');
+function sheet(title,category,html){
+ modal.innerHTML='<div class="top"><div class="label">'+esc(category)+'</div><button class="close" aria-label="Cerrar" data-close>'+closeIcon+'</button></div><h2 id="heading">'+esc(title)+'</h2>'+html;
+ if(!modal.open)modal.showModal();
+ modal.scrollTop=0;
+}
+function view(v){
+ closeFanMenu();closePerson();
+ if(v!=='tree'&&$('tree').classList.contains('expanded'))expandFan(false);
+ if(v!=='map'&&!$('map').hidden)expandMap(false);
+ for(const id of ['tree','map','docs','research'])$(id).hidden=v!==id;
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.view===v)));
+ window.scrollTo(0,0);if(v==='tree')sizeFan();
+ if(v==='docs')loadRecords();
+}
+function person(id){
+ closeFanMenu();
+ const p=P[id];
+ if(modal.open)modal.close();
+ if($('tree').hidden)view('tree');
+ if($('panel').hidden)lastFocus=viewport.contains(document.activeElement)?document.activeElement:viewport;
+ selectSector(id);
+ const parent=F.find(f=>f.hijos.includes(id));
+ const possible=F.filter(f=>f.pistas?.includes(id));
+ const families=F.filter(f=>f.progenitores.includes(id));
+ function list(label,ids){
+  const others=[...new Set(ids)].filter(k=>k!==id&&Object.hasOwn(P,k));
+  return others.length?'<div class="section">'+esc(label)+'</div>'+others.map(entry).join(''):'';
+ }
+ $('panelRole').textContent=p.rol||'Ficha personal';
+ let html='<h2>'+esc(p.nombre)+'</h2>'+(p.fecha?'<div class="years">'+esc(p.fecha)+'</div>':'');
+ html+=countryInfo(id)+trailButton(id);
+ const nextRecord=cuaderno.ramas?.find(row=>row[2]===id);
+ if(nextRecord)html+='<details class="nextRecord"><summary>Próximo documento</summary><p><b>'+esc(nextRecord[3])+'</b></p><p>'+esc(nextRecord[4])+'</p>'+references(nextRecord[5])+'</details>';
+ if(trades[id]?.[0])html+='<p class="desc"><b>'+esc(trades[id][0])+'</b></p>'+references(trades[id][1]);
+ if(id!==fanRoot&&parentsOf(id).length)html+='<button class="recenter" data-center="'+esc(id)+'">Centrar el abanico en '+esc(p.nombre.trim().split(/\s+/)[0])+arrow+'</button>';
+ if(p.estudio||p.pista)html+='<p class="desc">Esta ficha forma parte de una hipótesis de parentesco.</p>';
+ if(p.nota)html+='<p class="desc">'+esc(p.nota)+'</p>';
+ const refs=referenceKeys(p.fuentes);
+ const picture=refs.find(k=>docs[k].imagenes?.some(hasPhoto));
+ if(picture){
+  const doc=docs[picture],img=doc.imagenes.find(hasPhoto);
+  html+='<button class="ribbon" data-doc="'+esc(picture)+'"><img class="preview" alt="" src="'+esc(photo(img))+'"><span>'+esc(doc.titulo)+arrow+'</span></button>';
+ }
+ const sitios=places.filter(v=>v.people.includes(id));
+ if(sitios.length>1)html+='<button class="recenter" data-route="'+esc(id)+'">Ver recorrido · '+sitios.length+' lugares '+arrow+'</button>';
+ if(sitios.length)html+='<div class="section">Ver en el mapa</div><div class="links">'+sitios.map(v=>'<button class="ref" data-geo="'+esc(v.id)+'">'+esc(v.name)+arrow+'</button>').join('')+'</div>';
+ html+=references(refs);
+ const alternatives=data.equivalenciasEnEstudio||{};
+ const match=Object.hasOwn(alternatives,id)?alternatives[id]:null;
+ if(match){
+  html+=list('Posible coincidencia en otra partida',[match])+list('Posibles padres',parentsOf(match));
+  if(parentsOf(match).length)html+='<button class="recenter" data-center="'+esc(match)+'">Explorar la ascendencia en estudio'+arrow+'</button>';
+ }
+ html+=list('Posible coincidencia en el árbol',Object.keys(alternatives).filter(k=>alternatives[k]===id));
+ if(p.hechos?.length)html+='<div class="section">Cronología</div><div>'+p.hechos.map(([date,title,text,...sources])=>'<div class="event"><span class="tag">'+esc(date)+'</span><b>'+esc(title)+'</b><p>'+esc(text)+'</p>'+references(sources)+'</div>').join('')+'</div>';
+ const research=references(p.investigacion);
+ if(research)html+='<div class="section">Dónde seguir investigando</div>'+research;
+ if(parent){
+  html+=list(parent.por_verificar?'Padres según el árbol familiar':'Padres',parent.progenitores)+list('Hermanos',parent.hijos);
+  const related=F.filter(f=>f!==parent&&f.progenitores.some(k=>parent.progenitores.includes(k)));
+  html+=list('Otros hijos de sus progenitores',related.flatMap(f=>f.hijos));
+ }
+ for(const hypothesis of possible){
+  html+=list('Posibles padres',hypothesis.progenitores)+list('Posibles hermanos',hypothesis.hijos);
+ }
+ for(const fam of families){
+  const weddings=(fam.eventos||[]).filter(e=>e[0]==='MARR');
+  const year=weddings[0]?.[1]?.match(/\d{4}/)?.[0];
+  html+=list(weddings.length?'Matrimonio'+(year?' · '+year:''):'Pareja',fam.progenitores);
+  html+=references(weddings.flatMap(e=>e[3]));
+  html+=list('Hijos',fam.hijos);
+ }
+ html+=list('Parentesco por verificar',[...(parent?.pistas||[]),...families.flatMap(f=>f.pistas||[])]);
+ $('bio').innerHTML=html;
+ $('panel').hidden=false;
+ $('bio').scrollTop=0;
+ $('back').focus({preventScroll:true});
+}
+function closePerson(restore=false){
+ const panel=$('panel');
+ if(panel.hidden)return;
+ panel.hidden=true;
+ panel.classList.remove('onLeft','onTop');
+ selectSector(null);
+ $('bio').replaceChildren();
+ if(restore)(lastFocus?.isConnected?lastFocus:viewport).focus({preventScroll:true});
+ lastFocus=null;
+}
+function sourceLink([title,url]){
+ try{
+  const link=new URL(url);
+  if(!['http:','https:'].includes(link.protocol)||link.username||link.password)return '';
+  return '<a href="'+esc(link.href)+'" target="_blank" rel="noopener noreferrer">'+esc(title||link.hostname)+' ↗</a>';
+ }catch{return ''}
+}
+function source(k){
+ if(!Object.hasOwn(docs,k))return;
+ const s=docs[k],pictures=(s.imagenes||[]).filter(hasPhoto);
+ let html=s.texto?'<p>'+esc(s.texto)+'</p>':'';
+ if(s.filas?.length){
+  const row=(r,tag)=>'<tr>'+r.map(c=>'<'+tag+'>'+esc(c)+'</'+tag+'>').join('')+'</tr>';
+  const head=s.encabezados?.length?'<thead>'+row(s.encabezados,'th')+'</thead>':'';
+  html+='<div class="sourceTable"><table>'+head+'<tbody>'+s.filas.map(r=>row(r,'td')).join('')+'</tbody></table></div>';
+ }
+ if(s.nota)html+='<p>'+esc(s.nota)+'</p>';
+ if(pictures.length)html+='<small>Seleccioná una imagen para verla en tamaño original.</small>'+pictures.map(i=>
+  '<button class="zoom" aria-label="Ampliar o reducir '+esc(s.titulo)+'" aria-pressed="false"><img alt="'+esc(s.titulo)+'" src="'+esc(photo(i))+'"></button>').join('');
+ if(s.procedencia)html+='<p class="label">'+esc(s.procedencia)+'</p>';
+ html+=(s.ficheros||[]).map(f=>'<small>'+esc(f)+'</small>').join('');
+ html+=[[s.rotulo,s.enlace],...(s.otros||[])].map(sourceLink).join('');
+ sheet(s.titulo,s.lugar||'Fuente',html);
+}
+function loadRecords(){
+ if($('records').childElementCount)return;
+ if(!Object.keys(docs).length){$('docsHint').textContent='Todavía no hay fuentes registradas.';return}
+ $('records').innerHTML=Object.entries(docs).map(([k,s])=>{
+  const picture=s.imagenes?.find(hasPhoto);
+  const thumb=picture?'<img alt="" loading="lazy" decoding="async" data-preview="'+esc(picture)+'">':'<i class="tile">'+docIcon+'</i>';
+  return '<button class="docrow" data-doc="'+esc(k)+'">'+thumb+'<span><b>'+esc(s.titulo)+'</b><small>'+esc(s.lugar)+'</small></span>'+arrow+'</button>';
+ }).join('');
+ $('records').querySelectorAll('[data-preview]').forEach(img=>{img.src=photo(img.dataset.preview)});
+}
+function search(){
+ sheet('Buscar persona','Índice familiar','<input type="search" id="query" placeholder="Nombre o apellido" aria-label="Nombre o apellido"><div id="results"></div>');
+ const normalize=x=>cleanLog(x).replaceAll('/',' ');
+ const rows=Object.entries(P).map(([id,p])=>[id,normalize([p.nombre,p.breve,p.alias,...(p.variantes||[]),p.fecha].join(' '))]);
+ const query=$('query');
+ query.oninput=()=>{
+  const terms=normalize(query.value.trim()).split(/\s+/);
+  $('results').innerHTML=rows.filter(([,name])=>terms.every(term=>name.includes(term))).map(([id])=>entry(id)).join('')||'<p>No se encontraron personas.</p>';
+ };
+ query.oninput();query.focus();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button, g[data-person]');if(!b)return;
+ const d=b.dataset;
+ if(d.view==='map')openMap();
+ else if(d.view){if(modal.open)modal.close();view(d.view)}
+ if(d.zone)mapZone(d.zone);
+ if(d.place!==undefined)locate(+d.place);
+ if(d.geo!==undefined)openMap(+d.geo);
+ if(d.route)mapRoute(d.route);
+ if(d.notebook)openBook(d.notebook);
+ if(d.trail)showTrail(d.trail);
+ if(d.person)person(d.person);
+ if(d.center){showFan(d.center);window.scrollTo(0,0)}
+ if(b.id==='choose')chooseRoot();
+ if(d.doc)source(d.doc);
+ if(b.classList.contains('zoom'))b.setAttribute('aria-pressed',String(b.classList.toggle('full')));
+ if(b.hasAttribute('data-close'))modal.close();
+ if(b.id==='back')closePerson(true);
+ if(b.id==='search'||b.id==='fanSearch')search();
+ if(b.id==='save')sheet('Descargar datos','Copia local','<p>Los archivos pueden contener datos familiares sensibles. Revisalos antes de compartirlos.</p><button class="entry" id="ged"><span>GEDCOM · .ged<small>Para importar el árbol en otros programas de genealogía.</small></span>'+arrow+'</button><button class="entry" id="json"><span>Datos y referencias · .json<small>Incluye fuentes, investigación, oficios y lugares.</small></span>'+arrow+'</button><p>El archivo HTML conserva también las imágenes incorporadas.</p>');
+ if(b.id==='ged'||b.id==='json'){
+  const a=document.createElement('a');
+  a.download='arbol.'+b.id;
+  const content=b.id==='ged'?ged:JSON.stringify({...data,fuentes:docs,investigacion:cuaderno,oficios:trades},null,2);
+  a.href=URL.createObjectURL(new Blob([content],{type:b.id==='ged'?'text/plain':'application/json'}));
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ }
+});
+modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
+%%MAPA%%
+showFan(data.raiz);
+</script></html>
