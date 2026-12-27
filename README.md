@@ -75,6 +75,8 @@ El bautismo de un hermano de María Iver permite ubicar a su padre en el [condad
 
 Los anillos del mapa indican nacimientos de los que solo conocemos el país, la provincia o el condado. Se pueden consultar sin atribuir todos esos nacimientos a un mismo pueblo en el mapa de calor.
 
+En [las partidas de Irlanda](https://nacho9900.github.io/family-tree/#irlanda) se pueden comparar cuatro bautismos de James con las edades que figuran para Santiago en Argentina. Para repetir la búsqueda, probá Evers, Eivers, Ivers y Evars en los índices. Abrí la parroquia en la [Biblioteca Nacional de Irlanda](https://registers.nli.ie/), revisá los nombres de padres y padrinos y anotá el rollo y el número de imagen del visor de la biblioteca. La numeración de otro visor puede ser distinta. En [Milltown, imagen 19](https://registers.nli.ie/registers/vtls000635245#page/19/mode/1up) aparecen bautismos de 1829 y matrimonios de 1830 en columnas separadas. Comprobá el año de cada columna.
+
 ## Aportar un hallazgo
 
 Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.

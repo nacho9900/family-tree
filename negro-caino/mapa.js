@@ -53,12 +53,12 @@ function addBirthAreas(){
  }
  for(const p of groups.values()){
   if(p.area==='Condado'&&p.born.includes('santiagoI')){
-   p.note='En 1887, al bautizar a su hijo en Lobos, Santiago Evers quedó registrado como pastor de Westmeath. De este condado salieron otros pastores hacia las pampas en el siglo XIX. El anillo señala el condado. Falta identificar el pueblo de Santiago.';
-   p.refs.push('westmeath');
+   p.note='En el bautismo de su hijo en Lobos, en 1887, Santiago Evers figura como pastor de Westmeath. En los libros de cuatro parroquias encontramos a cuatro James que podrían ser Santiago. El anillo señala el condado mientras buscamos su pueblo.';
+   p.refs.push('westmeath','irJ33','irJ37','irJ38','irJ39');
   }
   if(p.area==='País'&&p.born.includes('miguelBren')&&p.born.includes('anaGillon')){
    p.note='El bautismo de Marcela Brenan en Lobos, en 1851, sitúa el origen de Miguel y Ana en Irlanda. Falta confirmar que la niña de ese asiento fue la esposa de Santiago Evers. El condado de Westmeath solo está documentado para Santiago.';
-   p.refs.push('santEv87','bessGrant');
+   p.refs.push('santEv87','bessGrant','irPax','irA28','irA29','irM30');
   }
   p.born.sort((a,b)=>(p.facts[a][0][0]||9999)-(p.facts[b][0][0]||9999));
   p.people=p.present=p.born;
@@ -113,6 +113,7 @@ function mapInfo(p){
  const refs=geoList(p.refs.concat(p.people.flatMap(k=>trades[k]?.[1]||[])));
  const related=p.area?places.filter(q=>q!==p&&q.country===p.country&&(p.area==='País'||q.area==='País')):[];
  townPanel('<div class="label">'+esc(p.region)+'</div><h2>'+esc(geoLabel(p))+'</h2><div class="geoMeta">'+esc(geoDates(p))+'</div><p>'+esc(p.note)+'</p>'+
+  (p.country==='Irlanda'?'<button class="link" data-notebook="notes" data-story="historiaIrlanda">Comparar los bautismos irlandeses →</button>':'')+
   section(p.area?p.area+' de nacimiento':'Nacieron acá',p.born)+section('Otros vínculos',others)+
   (related.length?'<div class="section">Otros orígenes en '+esc(p.country)+'</div>'+related.sort(byName).map(q=>townRow(q)).join(''):'')+
   '<details><summary>Fuentes · '+refs.length+'</summary>'+references(refs)+'</details><a rel="noopener noreferrer" href="'+link+'" target="_blank">Ver en OpenStreetMap ↗</a>');

@@ -10099,9 +10099,21 @@
       ],
       "investigacion": [
         "sant69",
-        "westmeath"
+        "westmeath",
+        "irJ33",
+        "irJ37",
+        "irJ38",
+        "irJ39",
+        "irCivil"
       ],
       "hechos": [
+        [
+          "Saladillo",
+          "El oficio de pastor",
+          "La partida de Santiago Francisco da el oficio de su padre. En los años previos a la llegada documentada de la familia, el partido contaba con casi dos millones de ovejas. En 1869 ya vivían allí 150 irlandeses e hijos de irlandeses.",
+          "santEv87",
+          "irSal"
+        ],
         [
           "10 abr 1887",
           "El origen del padre en el acta del hijo",
@@ -10119,12 +10131,14 @@
           "tomasEv97"
         ],
         [
-          "Edad por cotejar",
-          "Tres edades para Santiago",
-          "Tenía 50 años según el bautismo de María en 1884, 45 en el de Santiago Francisco en 1887 y 58 en el de Miguel en 1891. Falta identificar su bautismo en Irlanda.",
+          "1884–1891",
+          "Cuatro edades para Santiago",
+          "Las partidas de sus hijos le atribuyen 50 años en 1884, 45 en 1887, 46 en 1889 y 58 en 1891. El bautismo de James Eivers en Milltown en 1833 encaja mejor con la primera y la última edad. En otras tres parroquias hay candidatos que también se llamaban James.",
           "maria84",
           "santEv87",
-          "miguel91"
+          "evers89",
+          "miguel91",
+          "irJ33"
         ]
       ]
     },
@@ -10203,7 +10217,8 @@
       ],
       "investigacion": [
         "marcela69",
-        "bessGrant"
+        "bessGrant",
+        "irPax"
       ],
       "hechos": [
         [
@@ -10695,7 +10710,10 @@
         "Miguel /Brennan/"
       ],
       "investigacion": [
-        "bessGrant"
+        "bessGrant",
+        "irM30",
+        "irB25",
+        "irPax"
       ],
       "eventos": [
         [
@@ -10718,7 +10736,10 @@
         "santEv87"
       ],
       "investigacion": [
-        "bessGrant"
+        "bessGrant",
+        "irA28",
+        "irA29",
+        "irPax"
       ],
       "eventos": [
         [
