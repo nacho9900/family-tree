@@ -265,8 +265,9 @@
     ]
   ],
   "gregorioB": [
-    "Gobernador del Paraguay, según Allende Navarro",
+    "Gobernador y capitán general del Paraguay",
     [
+      "gobAsuncion",
       "antiguosO"
     ]
   ],
@@ -274,32 +275,37 @@
     "General al frente de la expedición de 1810",
     [
       "gralO",
-      "parentO"
+      "parentO",
+      "mhnOcampo"
     ]
   ],
   "leonorHer": [
     "Religiosa dominica",
     [
       "famOcampo",
-      "leonorO"
+      "leonorO",
+      "sorVaticano"
     ]
   ],
   "rubenGob": [
     "Gobernador de La Rioja",
     [
-      "sagO"
+      "sagO",
+      "gobRuben"
     ]
   ],
   "jaminGob": [
     "Gobernador de La Rioja",
     [
-      "sagO"
+      "sagO",
+      "cartaJamin"
     ]
   ],
   "nicoDav": [
     "Jefe del Batallón de Famatina y gobernador de La Rioja",
     [
-      "ayroloD"
+      "ayroloD",
+      "copiapo17"
     ]
   ]
 }

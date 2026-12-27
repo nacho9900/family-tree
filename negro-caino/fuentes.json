@@ -2475,11 +2475,17 @@
   },
   "famOcampo": {
     "titulo": "Benjamina, hermana de sor Leonor de Santa María",
-    "lugar": "Arancibia · Itinerantes, UNSTA · p. 18, notas 24–27",
-    "texto": "Benjamina pertenecía a la familia de Juan Santiago Amaranto Ocampo y Francisca Solana Dávila, casados en 1824. Entre sus hermanos aparecen Isora María, futura sor Leonor, Rubén y Jamín.",
+    "lugar": "José María Arancibia · Itinerantes, UNSTA · 2019 · pp. 17–18 y 22",
+    "texto": "Benjamina pertenecía a la familia de Juan Santiago Amaranto Ocampo y Francisca Solana Dávila, casados en 1824. Entre sus hermanos aparecen Isora María, futura sor Leonor, Rubén y Jamín. En San Juan, Isora vivió con Benjamina y la ayudó a cuidar a su familia.",
     "nota": "El estudio y las notas de la autobiografía permiten seguir la rama bajo las variantes Ocampo, Ortiz de Ocampo, Dávila y Brizuela y Doria.",
-    "enlace": "https://revistas.unsta.edu.ar/index.php/Itinerantes/article/download/129/146/#page=11",
-    "rotulo": "Ver el artículo · p. 18"
+    "enlace": "https://revistas.unsta.edu.ar/index.php/Itinerantes/article/download/129/146/431#page=11",
+    "rotulo": "Ver el artículo · p. 18",
+    "otros": [
+      [
+        "La casa de Benjamina en San Juan",
+        "https://revistas.unsta.edu.ar/index.php/Itinerantes/article/download/129/146/431#page=15"
+      ]
+    ]
   },
   "leonorO": {
     "titulo": "Benjamina Ocampo y Agustín Herrera Lima",
@@ -2744,5 +2750,103 @@
     "lugar": "Memoria familiar · Rama de Rosa Encarnación Falco Ballesteros",
     "texto": "Ignacio confirma que su tía le ha contado muchas veces lo que le decía su abuela. Ocampo y del Moral formaban parte de los apellidos que la abuela reconocía como propios.",
     "nota": "Los dos apellidos figuran juntos en la boda de 1878. Benjamina Ocampo y Cesaria del Moral eran las madres de los novios. El recuerdo respalda la presencia de ambos apellidos en la familia. Queda por documentar cómo se inscribió a Rosa y quiénes figuran como sus padres."
+  },
+  "mhnOcampo": {
+    "titulo": "Francisco Ortiz de Ocampo y la orden sobre Liniers",
+    "lugar": "Museo Histórico Nacional · Tiempo de Revolución, tiempo de provincias · p. 219, hoja 110 del PDF",
+    "texto": "En 1810 Ortiz de Ocampo dirigió la expedición al norte. Tras la captura de los contrarrevolucionarios de Córdoba se negó a fusilarlos. La Junta confió entonces la misión a Juan José Castelli.",
+    "nota": "El catálogo también identifica un óleo anónimo de hacia 1813. El retrato reproducido en la galería procede de la edición de 1964 de Historia de la Nación Argentina y tiene su propio crédito.",
+    "enlace": "https://museohistoriconacional.cultura.gob.ar/media/uploads/site-6/catalogo_mhn_tiempo_de_revolucion-tiempo_de_provincias_baja.pdf#page=110",
+    "rotulo": "Abrir el catálogo del museo",
+    "otros": [
+      [
+        "Retrato de la galería · autor desconocido · Wikimedia Commons",
+        "https://commons.wikimedia.org/wiki/File:Ortiz_de_Ocampo.jpg"
+      ]
+    ]
+  },
+  "rioja1820": {
+    "titulo": "El gobierno riojano cambió de manos",
+    "lugar": "Valentina Ayrolo · Quinto Sol, 2022 · pp. 9 y 14–16",
+    "texto": "En 1820 Nicolás Dávila recuperó la ciudad de La Rioja y reemplazó a Francisco Antonio Ortiz de Ocampo en el gobierno. En 1823 Miguel Gregorio Dávila, hermano de Nicolás, murió en el combate de El Puesto contra las fuerzas de Facundo Quiroga.",
+    "nota": "Es el mismo estudio citado para el parentesco de los Dávila. Se conserva solo el año del combate porque otras obras difieren en el mes.",
+    "enlace": "https://dialnet.unirioja.es/descarga/articulo/8490196.pdf#page=9",
+    "rotulo": "Leer el cambio de gobierno · p. 9",
+    "otros": [
+      [
+        "El Puesto · p. 16",
+        "https://dialnet.unirioja.es/descarga/articulo/8490196.pdf#page=16"
+      ],
+      [
+        "Mis montañas · nota 69",
+        "https://sedici.unlp.edu.ar/bitstream/handle/10915/150389/Documento_completo.pdf?isAllowed=y&sequence=1#page=258"
+      ]
+    ]
+  },
+  "copiapo17": {
+    "titulo": "Nicolás Dávila y el paso de Come Caballos",
+    "lugar": "Museo Jesuítico Nacional de Jesús María · Travesía de la columna riojana · 1817",
+    "texto": "Tras cruzar la cordillera, las fuerzas se dividieron. Francisco Zelada marchó al puerto de Huasco y Nicolás Dávila condujo la columna que ocupó Copiapó el 12 de febrero de 1817.",
+    "nota": "Ese día se libró también la batalla de Chacabuco, en otro frente. El mapa del recorrido permite distinguir las dos operaciones.",
+    "enlace": "https://museojesuitico.cultura.gob.ar/media/uploads/site-20/multimedia/caminero_2023.pdf#page=24",
+    "rotulo": "Consultar la ruta y el relato del museo",
+    "otros": [
+      [
+        "Biblioteca Nacional de Chile · Copiapó",
+        "https://www.bibliotecanacionaldigital.gob.cl/colecciones/BND/00/SM/SM0000604.pdf#page=207"
+      ]
+    ]
+  },
+  "sorVaticano": {
+    "titulo": "Isora María Ocampo, sor Leonor de Santa María",
+    "lugar": "Santa Sede · Dicasterio de las Causas de los Santos y boletín del 21 de mayo de 2018",
+    "texto": "Isora María Ocampo profesó el 7 de julio de 1869 en el monasterio de Santa Catalina de Córdoba. Fue enfermera, sacristana y portera. Murió el 28 de diciembre de 1900. La Santa Sede reconoció sus virtudes heroicas en 2018 y la presenta como venerable.",
+    "nota": "La biografía vaticana da el 14 de agosto de 1841 como fecha de nacimiento. El relato autobiográfico recogido por Arancibia indica el 15. En la ficha se conserva el mes.",
+    "enlace": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2018/05/21/dec.html",
+    "rotulo": "Leer el boletín de la Santa Sede",
+    "otros": [
+      [
+        "Biografía del Dicasterio · en italiano",
+        "https://www.causesanti.va/it/venerabili/eleonora-di-santa-maria-al-secolo-isora-maria-ocampo.html"
+      ]
+    ]
+  },
+  "gobRuben": {
+    "titulo": "Rubén Ocampo y la Guardia Nacional",
+    "lugar": "Universidad Nacional de La Plata · Historia política de La Rioja · p. 175",
+    "texto": "Rubén Ocampo gobernó La Rioja de 1874 a 1877. El 25 de septiembre de 1874 movilizó la Guardia Nacional durante la revolución contra el gobierno nacional.",
+    "nota": "El pasaje sitúa su mandato después del de Pedro Gordillo. El parentesco con Benjamina se documenta en los trabajos de Arancibia y Saguier.",
+    "enlace": "https://sedici.unlp.edu.ar/bitstream/handle/10915/14945/Documento_completo.pdf?sequence=1#page=27",
+    "rotulo": "Consultar la publicación de la UNLP"
+  },
+  "cartaJamin": {
+    "titulo": "El telegrama y la política riojana",
+    "lugar": "Eduardo R. Saguier · Tomo V, sección A, capítulo 4 · nota 12 · Archivo Roca, legajo 40",
+    "texto": "En agosto de 1884 el gobernador Jamín Ocampo escribió a Julio A. Roca. Protestaba por la suspensión del telegrafista Herrera y advertía que la comunicación quedaba en manos del yerno de un senador.",
+    "nota": "Es la versión de Jamín citada por Saguier. El apellido del telegrafista no basta para relacionarlo con los Herrera de este árbol.",
+    "enlace": "https://www.er-saguier.org/obras/gta/Tomo-V/Seccion-A/Capitulo-4/0-BUR-14.pdf#page=2",
+    "rotulo": "Leer el pasaje y su referencia"
+  },
+  "gobAsuncion": {
+    "titulo": "Juan Gregorio Bazán de Pedraza, gobernador del Paraguay",
+    "lugar": "Archivo Nacional de Asunción · Sección Historia · PY-ANA-SH-88n3-9-61 · 1716",
+    "texto": "El archivo identifica a Juan Gregorio Bazán de Pedraza como gobernador y capitán general de la provincia del Paraguay. El expediente reúne 53 folios con resoluciones y escritos sobre causas judiciales.",
+    "nota": "La descripción archivística respalda el cargo. Para el vínculo con Mariana se consultaron Allende Navarro y el estudio de Boixadós.",
+    "enlace": "https://historia.archivonacional.gov.py/index.php/resoluciones-del-gobernador-juan-gregorio-bazan-de-pedraza-y-varios-escritos-relativos-causas-judiciales",
+    "rotulo": "Ver la descripción del expediente",
+    "otros": [
+      [
+        "Mariana y sus padres · Boixadós, tesis UBA, p. 186",
+        "https://repositorio.filo.uba.ar/server/api/core/bitstreams/c1087d19-ab96-4ad5-ae8c-9a908fb2897d/content#page=188"
+      ]
+    ]
+  },
+  "villeta14": {
+    "titulo": "La plaza y las calles de Villeta",
+    "lugar": "Academia Nacional de la Historia · VI Congreso Internacional de Historia Americana · tomo III, 1982 · pp. 280–281",
+    "texto": "El 5 de marzo de 1714, el gobernador dirigió el trazado de la población que hoy se conoce como Villeta. Se fijaron los sitios para la plaza y la iglesia, se trazaron calles y se repartieron solares.",
+    "nota": "El estudio describe las condiciones impuestas a los pobladores y el trabajo forzado de indígenas en la construcción.",
+    "enlace": "https://repositorio.anh.org.ar/bitstream/anh/526/1/VI%20Congreso%20Internacional%20de%20Historia%20Americana%20%28Tomo%20III%20-%201982%29.pdf#page=281",
+    "rotulo": "Consultar el estudio sobre Villeta"
   }
 }

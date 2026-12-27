@@ -2,7 +2,7 @@
 
 Una investigación genealógica real y un visor local para recorrer generaciones, lugares y documentos. Podés consultar la familia Negro Caino, contrastar un parentesco con sus fuentes o aprovechar el método para armar tu propio árbol.
 
-**[Abrir el árbol en línea](https://nacho9900.github.io/family-tree/)** · **[Ver la rama de Rosa Falco](https://nacho9900.github.io/family-tree/#rosa-falco)** · **[Guía de investigación](docs/investigar.md)**
+**[Abrir el árbol en línea](https://nacho9900.github.io/family-tree/)** · **[Personajes destacados](https://nacho9900.github.io/family-tree/#personajes)** · **[Ver la rama de Rosa Falco](https://nacho9900.github.io/family-tree/#rosa-falco)** · **[Guía de investigación](docs/investigar.md)**
 
 Para tener una copia local, [guardá el HTML](https://raw.githubusercontent.com/nacho9900/family-tree/main/negro-caino/index.html) como `index.html` o [descargá el ZIP](https://github.com/nacho9900/family-tree/archive/refs/heads/main.zip), descomprimilo y abrí `negro-caino/index.html`. El árbol se puede recorrer sin cuenta. El mapa en línea usa MapLibre, OpenFreeMap y OpenStreetMap. Algunas imágenes de archivo requieren acceso al sitio de origen.
 
@@ -38,6 +38,7 @@ Al actualizar `negro-caino/index.html` en `main`, [GitHub Actions](https://githu
 
 - **Árbol** abre el abanico con los colores de las ramas. Se puede ampliar con el trackpad, elegir a una persona, cambiar el centro y revisar sus vínculos, fechas, oficios y documentos.
 - **Mapa** permite explorar los puntos y la densidad por hexágonos, distinguir nacimientos de otras menciones y recorrer los lugares asociados con cada persona.
+- **Personajes** reúne historias como las de [Francisco Antonio Ortiz de Ocampo](https://nacho9900.github.io/family-tree/#personajes/francisco-ortiz-de-ocampo) y [sor Leonor de Santa María](https://nacho9900.github.io/family-tree/#personajes/sor-leonor). Podés filtrar por línea directa o colateral, abrir el parentesco con Ignacio, consultar los documentos y copiar el enlace de cada historia.
 - **Fuentes** conserva las lecturas y los enlaces a los originales. Esta edición pública no incluye los escaneos privados de documentos, las credenciales ni enlaces privados a cuentas.
 - **Investigación** reúne preguntas por rama, controles de fechas, filiaciones, bitácora, hemeroteca y borradores de pedidos. Una pista queda identificada aunque todavía no sepamos si pertenece a la familia.
 - El **botón de descarga** exporta a GEDCOM 5.5.1 o JSON. Para reconstruir el HTML desde los datos, ejecutá `python3 negro-caino/generar.py` con Python 3.10 o posterior.
@@ -65,5 +66,7 @@ La [partida de defunción de Ignacio Eduardo Caino en Nogoyá](https://www.famil
 Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.
 
 ## Licencia y créditos
+
+El [retrato de Francisco Antonio Ortiz de Ocampo](https://commons.wikimedia.org/wiki/File:Ortiz_de_Ocampo.jpg), de autor desconocido, procede de *Historia de la Nación Argentina* (1964) y se muestra desde Wikimedia Commons. Las ilustraciones de [objetos y paisajes](negro-caino/motivos) se dibujaron para esta galería.
 
 El código y la documentación propia se comparten bajo [MIT](LICENSE). Los registros, árboles, mapas y materiales de terceros conservan sus condiciones de uso. El proyecto tomó ideas metodológicas de [Paper Trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), [las guías de Cuth](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) y [Family Tree Builder](https://www.aitmpl.com/component/skills/productivity/family-tree-builder).

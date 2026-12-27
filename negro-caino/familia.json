@@ -9346,9 +9346,11 @@
       "rol": "Padre de Mariana",
       "fecha": "Boda en 1689",
       "fuentes": [
-        "antiguosO"
+        "antiguosO",
+        "gobAsuncion",
+        "villeta14"
       ],
-      "nota": "Allende Navarro lo identifica como el cuarto de su nombre y gobernador del Paraguay. Ubica su matrimonio con Petronila en Buenos Aires.",
+      "nota": "El Archivo Nacional de Asunción conserva resoluciones de su gobierno en 1716. Allende Navarro lo identifica como el cuarto de su nombre y sitúa su matrimonio con Petronila en Buenos Aires.",
       "breve": "J. Gregorio Bazán",
       "apellido": "Bazán de Pedraza"
     },
@@ -9371,7 +9373,9 @@
         "parentO",
         "andesO",
         "gralO",
-        "antiguosO"
+        "antiguosO",
+        "mhnOcampo",
+        "rioja1820"
       ],
       "nota": "En 1810 comandó la Primera Expedición Auxiliadora al Perú. La línea hacia Rosa pasa por su hermano Juan Amaranto.",
       "eventos": [
@@ -9399,35 +9403,58 @@
     "leonorHer": {
       "nombre": "Isora María Ocampo",
       "rol": "Hermana de Benjamina",
-      "fecha": "Sor Leonor",
+      "fecha": "1841 – 1900",
       "fuentes": [
         "famOcampo",
-        "leonorO"
+        "leonorO",
+        "sorVaticano"
       ],
-      "nota": "Fue sor Leonor de Santa María. Las notas de su autobiografía ayudaron a localizar a la familia Herrera Ocampo en San Juan.",
+      "nota": "Isora María vivió con su hermana Benjamina en San Juan. Como sor Leonor de Santa María fue religiosa dominica en Córdoba. Las notas de su autobiografía permitieron identificar al marido de Benjamina. En 2018 la Santa Sede reconoció sus virtudes heroicas.",
       "variantes": [
-        "Sor Leonor de Santa María"
+        "Sor Leonor de Santa María",
+        "María Isora /Ocampo/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "AUG 1841",
+          "Cerro Famatina, Provincia de La Rioja, Argentina",
+          [
+            "sorVaticano",
+            "famOcampo"
+          ]
+        ],
+        [
+          "DEAT",
+          "28 DEC 1900",
+          "Córdoba, Argentina",
+          [
+            "sorVaticano"
+          ]
+        ]
       ]
     },
     "rubenGob": {
       "nombre": "Rubén Ocampo",
       "rol": "Hermano de Benjamina",
-      "fecha": "La Rioja",
+      "fecha": "Gob. 1874–1877",
       "fuentes": [
         "famOcampo",
-        "sagO"
+        "sagO",
+        "gobRuben"
       ],
-      "nota": "Los estudios sobre la familia lo sitúan entre los hijos de Amaranto y Francisca Solana."
+      "nota": "Fue gobernador de La Rioja entre 1874 y 1877. Era hermano de Benjamina, Jamín e Isora María."
     },
     "jaminGob": {
       "nombre": "Jamín Ocampo",
       "rol": "Hermano de Benjamina",
-      "fecha": "La Rioja",
+      "fecha": "Gob. en 1884",
       "fuentes": [
         "famOcampo",
-        "sagO"
+        "sagO",
+        "cartaJamin"
       ],
-      "nota": "Los estudios sobre la familia lo sitúan entre los hijos de Amaranto y Francisca Solana."
+      "nota": "Como gobernador de La Rioja escribió a Julio A. Roca sobre el servicio de telégrafos. Su hermano Rubén había ocupado el mismo cargo."
     },
     "nicoDav": {
       "nombre": "Nicolás Dávila",
@@ -9435,7 +9462,9 @@
       "fecha": "1817 · Copiapó",
       "fuentes": [
         "ayroloD",
-        "boixD"
+        "boixD",
+        "rioja1820",
+        "copiapo17"
       ],
       "nota": "En febrero de 1817 llegó a Copiapó al mando del Batallón de Famatina. Su hermano José Ramón fue abuelo materno de Benjamina."
     },
@@ -9445,7 +9474,8 @@
       "fecha": "† 1823",
       "fuentes": [
         "ayroloD",
-        "boixD"
+        "boixD",
+        "rioja1820"
       ],
       "nota": "Murió en el combate de El Puesto en 1823.",
       "eventos": [

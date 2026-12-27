@@ -25,6 +25,25 @@ def ascendencia(clave):
     for padre in padres.get(clave, []):
         yield from ascendencia(padre)
 principal = set(ascendencia("ignacio"))
+personajes = json.loads(read("personajes.json"))
+assert len({p['slug'] for p in personajes}) == len({p['id'] for p in personajes}) == len(personajes)
+for perfil in personajes:
+    clave = perfil["id"]
+    assert clave in people and re.fullmatch('[a-z0-9-]+',perfil['slug']), clave
+    assert perfil["fuentes"] and set(perfil["fuentes"]) <= sources.keys(), clave
+    # Las fichas colaterales se unen al recorrido a través de un hermano del abanico.
+    if "hermano" in perfil:
+        enlace = perfil["hermano"]
+        assert clave not in principal and enlace in principal, clave
+        assert padres[clave] == padres[enlace] and padres[clave], clave
+        assert perfil['parentesco'] and set(perfil['parentesco']) <= sources.keys(), clave
+    else:
+        assert clave in principal, clave
+    if "motivo" in perfil:
+        assert re.fullmatch('[a-z]+',perfil['motivo'])
+        perfil["dibujo"] = read("motivos/"+perfil["motivo"]+".svg")
+    else:
+        assert perfil['retrato']['url'].startswith('https://upload.wikimedia.org/')
 for inicio, nombre, objetivo, archivo, motivo, refs in cuaderno["ramas"]:
     assert inicio in principal and objetivo in set(ascendencia(inicio)), nombre
     assert all((nombre,archivo,motivo,refs)) and set(refs.split()) <= sources.keys(), nombre
@@ -62,6 +81,8 @@ page = template.replace("%%GED%%",json.dumps(ged,ensure_ascii=False).replace("<"
 page = page.replace("%%MAPA%%",read("mapa.js")).replace("%%MAPA_CSS%%",read("mapa.css"))
 page = page.replace("%%REVISION%%",read("revision.js")).replace("%%REVISION_CSS%%",read("revision.css"))
 page = page.replace("%%ABANICO%%",read("abanico.js")).replace("%%ABANICO_CSS%%",read("abanico.css"))
+page = page.replace("%%PERSONAJES_JS%%",read("personajes.js")).replace("%%PERSONAJES_CSS%%",read("personajes.css"))
+page = page.replace("%%PERSONAJES%%",json.dumps(personajes,ensure_ascii=False).replace("<",r"\u003c"))
 for tag, obj in [("CUADERNO",cuaderno),("LUGARES",places),("OFICIOS",trades),("FAMILIA",data),("FUENTES",sources)]:
     page = page.replace("%%"+tag+"%%",json.dumps(obj, ensure_ascii=False).replace("<",r"\u003c"))
 (root / "index.html").write_text(page,encoding="utf8")
