@@ -194,14 +194,14 @@ function drawFan(){
  const center=group(fanRoot,`<circle class="sector" r="${core-1}" fill="#173f35"/>
   <circle class="ornament" r="${core-9}" stroke="#d4c695" stroke-width="1.3" fill="none"/>
   ${ornament}
-  ${central(first,-11,25)}${central(last,18,27)}${central(fanRoot==='sara'?'1915 · probable':root.fecha,47,18)}`,'#fffdf4');
+  ${first?central(first,-11,25)+central(last,18,27):central(last,8,27)}${central(root.estudio?'En estudio':fanRoot==='sara'?'1915 · probable':root.fecha,47,18)}`,'#fffdf4');
  artwork={width:maxX-minX+16,height:maxY-minY+16,core,step,rings,x:(minX+maxX)/2,y:(minY+maxY)/2,
   outline:outline.map(([x,y])=>[x-(minX+maxX)/2,y-(minY+maxY)/2])};
  chart.setAttribute('viewBox',`${minX-8} ${minY-8} ${artwork.width} ${artwork.height}`);
  chart.setAttribute('aria-label','Antepasados de '+root.nombre);
  chart.innerHTML='<defs><pattern id="uncertain" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M3 0V13" stroke="#fffef7" stroke-opacity=".28" stroke-width="4"/></pattern>'+curves.join('')+'</defs>'+sectors.join('')+center;
  $('fanTitle').querySelector('h1').textContent=fanRoot==='ignacio'?'Familia Negro Caino':root.nombre;
- $('count').textContent=`${levels+1} generaciones · ${sectors.length+1} personas`;
+ $('count').textContent=(root.estudio?'En estudio · ':'')+(levels?`${levels+1} generaciones · ${sectors.length+1} personas`:'Sin padres registrados');
  $('generations').hidden=fanRoot!=='ignacio';
  $('studyNotice').hidden=!exploreSara;
  $('rootShortcuts').hidden=fanRoot!=='ignacio';
@@ -225,9 +225,37 @@ function selectSector(id){
  if(id)chart.querySelectorAll('[data-person="'+id+'"]').forEach(g=>g.setAttribute('aria-pressed','true'));
 }
 function chooseRoot(){
- const options=Object.keys(P).filter(id=>parentsOf(id).length&&!P[id].estudio);
- sheet('Cambiar centro','Abanico familiar','<p>Elegí una persona con antepasados registrados.</p>'+
-  options.map(id=>entry(id).replace('data-person','data-center')).join(''));
+ const normalize=text=>text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const options=Object.keys(P)
+  .map(id=>({id,rank:(P[id].estudio?2:0)+(parentsOf(id).length?0:1),text:normalize(personNames(id)+' '+(P[id].apellido||''))}))
+  .sort((a,b)=>a.rank-b.rank);
+ sheet('Cambiar centro','Abanico familiar',
+  '<div class="centerSearch"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>'+
+  '<input type="search" id="centerQuery" aria-label="Buscar por nombre, apellido o año" placeholder="Nombre, apellido o año" aria-controls="centerResults" autocomplete="off" spellcheck="false" autofocus></div>'+
+  '<div id="centerCount" role="status" aria-atomic="true"></div><div id="centerResults" role="group" aria-label="Personas para centrar"></div>');
+ const input=$('centerQuery'),results=$('centerResults'),status=$('centerCount');
+ function filter(){
+  const terms=normalize(input.value).split(' ');
+  const matches=options.filter(({text})=>terms.every(term=>text.includes(term)));
+  status.textContent=matches.length===1?'1 persona · Enter para centrar':matches.length?matches.length+' personas':'No se encontraron personas. Probá con otro nombre o apellido.';
+  results.innerHTML=matches.map(({id})=>personRow(id,true)).join('');
+  results.scrollTop=0;
+ }
+ input.oninput=filter;
+ input.onkeydown=e=>{
+  if(e.isComposing||!['Enter','ArrowDown'].includes(e.key))return;
+  e.preventDefault();
+  if(e.key==='Enter'&&results.childElementCount===1)results.firstElementChild.click();
+  else results.firstElementChild?.focus();
+ };
+ results.onkeydown=e=>{
+  if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return;
+  e.preventDefault();
+  const next=e.key==='ArrowUp'?e.target.previousElementSibling||input:e.target.nextElementSibling;
+  next?.focus();
+ };
+ filter();
+ input.focus({preventScroll:true});
 }
 // El encuadre y las medidas de los controles sólo cambian al redimensionar o cambiar de raíz.
 // Las coordenadas de los gestos se expresan en píxeles respecto del centro del encuadre.
@@ -337,7 +365,7 @@ function sizeFan(reset=false){
  const headEdge=header.offsetTop+header.offsetHeight+10;
  const left=header.offsetLeft;
  const hasNote=exploreSara;
- const narrow=w<760||w<h*1.18||h<300;
+ const narrow=!artwork.rings.length||w<760||w<h*1.18||h<300;
  const sideNote=hasNote&&!narrow&&w-h>=450;
  const noteW=sideNote?Math.min(276,(w-h)/2-left-8):w-2*left;
  notices.style.setProperty('--noticeW',noteW+'px');
@@ -346,6 +374,7 @@ function sizeFan(reset=false){
  const top=hasNote&&!sideNote?headEdge+notices.offsetHeight+8:narrow?headEdge:pad;
  const bottom=narrow?h-footer.offsetTop+10:pad;
  let scale=Math.min((w-2*pad)/artwork.width,Math.max(64,h-top-bottom)/artwork.height);
+ if(!artwork.rings.length)scale=Math.min(scale,1.45);
  if(!narrow&&top===pad)scale=fitCorners(scale,w,h,header,footer);
  const width=artwork.width*scale,height=artwork.height*scale;
  const cx=w/2,cy=top+(h-top-bottom)/2;
@@ -507,7 +536,7 @@ function showFan(id,studySara=false){
  nearbyOnly=false;
  exploreSara=studySara&&id==='sara';
  fanRoot=id;
- rememberBranch(id);
+ rememberBranch(id,P[id].estudio?(['carlota','ulapes','mayo12'].includes(P[id].estudio)?'zarate':'garabello'):'negro');
  if(modal.open)modal.close();
  if(treeView.hidden)view('tree');
  closePerson();closeFanMenu();

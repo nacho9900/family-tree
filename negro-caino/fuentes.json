@@ -2928,10 +2928,10 @@
     "lectura_original": true
   },
   "evers89": {
-    "titulo": "Santiago Evers y Marcela Brennan · pista",
-    "lugar": "Bautismos 1889–1890 · 3 oct 1889 · DGS 004094137 · imagen 102",
-    "texto": "En el bautismo de Patricio José figuran Santiago Evers, de Irlanda, y Marcela Brennan, nacida en el país. La combinación de nombres y orígenes se parece a la de los padres de María Iver.",
-    "nota": "Queda como pista. El acta no nombra a María ni a Rafael. Hace falta un documento que los vincule con esta pareja antes de sumar a Patricio.",
+    "titulo": "Patricio José Evers y los McCormick",
+    "lugar": "Lobos · Parroquia del Salvador de Lobos · 3 oct 1889 · DGS 004094137 · imagen 102",
+    "texto": "Patricio José figura como hijo de Santiago Evers, irlandés, y de Marcela Brennan, de 38 años, natural del país. Los padres vivían en el partido de Lobos. El padrino Santiago McCormick era también de Irlanda.",
+    "nota": "El cura consigna 46 años para el padre. El apellido Evers aparece también en la partida del hermano Santiago Francisco. Para el nacimiento de Patricio se conserva el año anterior al bautismo, según el texto.",
     "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6YKH-DT",
     "rotulo": "Ver la imagen en FamilySearch",
     "otros": [
@@ -3241,6 +3241,169 @@
       [
         "Wenceslao Escalante en el mapa",
         "https://mapcarta.com/es/20010474"
+      ]
+    ]
+  },
+  "recClau": {
+    "titulo": "El recuerdo de Claudina",
+    "lugar": "Testimonio familiar · Ignacio",
+    "texto": "Ignacio recuerda que su bisabuela Claudina murió cuando él era chico. Cree que fue en la década de 1990 y tiene dudas sobre los primeros años del 2000. La familia también reconoce el vínculo con Del Carril y Saladillo.",
+    "nota": "Se conserva el recuerdo como intervalo de búsqueda. El lugar de fallecimiento y el día exacto siguen pendientes."
+  },
+  "archClau": {
+    "titulo": "Dónde buscar la defunción de Claudina",
+    "lugar": "Saladillo · Cementerio municipal y archivo regional",
+    "texto": "La Municipalidad publica un servicio de consultas del cementerio. Para revisar una inhumación conviene buscar a Claudina Sosa y a Claudina Sosa de Galván, esposa de José Fernando, desde 1995 hasta los primeros años del 2000.",
+    "nota": "Es una referencia de archivo. No se ha encontrado una inscripción a su nombre ni se ha enviado una solicitud.",
+    "enlace": "https://www.saladillo.gob.ar/?q=cementerio",
+    "rotulo": "Consultar la fuente",
+    "otros": [
+      [
+        "Museo y Archivo Histórico Regional de Saladillo",
+        "https://archivohistoricopba.gba.gob.ar/articulo-noticia/municipales/museo-y-archivo-historico-regional-de-saladillo-alberto-osvaldo"
+      ]
+    ]
+  },
+  "maria84": {
+    "titulo": "María Ivers, la hija de Santiago y Marcela",
+    "lugar": "Saladillo · Bautismos 1881–1885 · 13 sep 1884 · imagen 688 de 803, lado izquierdo",
+    "texto": "María nació el 12 de agosto de 1884. Sus padres, Santiago Ivers y Marcela Brennan, vivían en el partido de Saladillo. El párroco da 50 años al padre y 33 a la madre y anota Irlanda para ambos.",
+    "nota": "El índice transcribe Soeri. El manuscrito, la edad de la novia en 1903, el lugar y los dos nombres de los padres permiten identificar a María. Los demás registros de los hijos y la boda de María indican un origen argentino para Marcela.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-X989-WZP",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XN4T-QB6",
+        "https://www.familysearch.org/ark:/61903/1:1:XN4T-QB6"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "santEv87": {
+    "titulo": "El pastor de Westmeath y su familia en Saladillo",
+    "lugar": "Lobos · Nuestra Señora del Carmen · 10 abr 1887 · imágenes 334–335 de 471",
+    "texto": "Santiago Francisco Evers nació en Saladillo el 31 de julio de 1886 a las once de la mañana. Era el tercer hijo del matrimonio. Su padre Santiago Evers, de 45 años, trabajaba como pastor. En los campos de origen se leen Westmeath, Leinster e Irlanda. Su madre, Marcelina Brenan, de 36, nació en Lobos, Buenos Aires. La pareja vivía en Saladillo.",
+    "nota": "El nombre del condado está escrito en la línea reservada a partido o municipio. El padre y la madre sabían leer y escribir. El año de nacimiento del padre que se infiere por la edad cambia entre partidas.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-8G",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XNZW-MV4",
+        "https://www.familysearch.org/ark:/61903/1:1:XNZW-MV4"
+      ],
+      [
+        "Segunda página del asiento",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-81"
+      ],
+      [
+        "Westmeath County Library · La conexión argentina",
+        "https://www.westmeathcoco.ie/en/ourservices/library/explorewestmeath/localstudies/argentinianconnection/"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "miguel91": {
+    "titulo": "Miguel y la residencia en Lobos",
+    "lugar": "Saladillo · Bautismos 1889–1893 · 27 dic 1891 · imagen 465 de 792",
+    "texto": "Miguel, nacido el 21 de julio de 1891, hijo de Santiago Ibar, de 58 años, natural de Irlanda, y de Marcela Branan, de 40, natural del país. El matrimonio vivía en Lobos.",
+    "nota": "La parroquia del bautismo es Saladillo. El dato del domicilio ayuda a relacionar este registro con los de Lobos. La edad de Santiago difiere de las anotadas en 1887 y 1889.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-X3WL-9Q",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XNM9-R35",
+        "https://www.familysearch.org/ark:/61903/1:1:XNM9-R35"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "tomasEv97": {
+    "titulo": "Tomás Evers, bautizado a los dos años",
+    "lugar": "Saladillo · Bautismos 1895–1898 · n.º 94 · 21 feb 1897 · imagen 379",
+    "texto": "Tomás nació el 23 de agosto de 1894. La familia estaba domiciliada en el partido de Saladillo en 1897. El acta llama al padre Santiago Evers, natural de Irlanda, y a la madre Marcela, natural del país, de 46 años.",
+    "nota": "El índice registra el apellido materno como Breman. Los domicilios, nombres y edad de la madre coinciden con las partidas anteriores.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-65F9-CKC",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XN4R-HZD",
+        "https://www.familysearch.org/ark:/61903/1:1:XN4R-HZD"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "marcela51": {
+    "titulo": "Marcela Brenan y dos padres irlandeses",
+    "lugar": "Nuestra Señora del Carmen de Lobos · Bautismos, vol. 6 · 26 feb 1851 · n.º 1038 · DGS 004094317 · imagen 129",
+    "texto": "Marcela nació el 5 de febrero de 1851 y fue bautizada el 26 del mismo mes. Sus padres eran Miguel Brenan y Ana Gillon, naturales de Irlanda.",
+    "nota": "La placa del volumen 6 confirma Lobos, pese a que el índice ubica la partida en Caballito. El lugar, el nombre y la edad concuerdan con la madre de los Evers. El vínculo con Miguel y Ana es probable hasta localizar una segunda partida que identifique juntos a los padres y al esposo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PGJ-35",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · XNMY-PZ6",
+        "https://www.familysearch.org/ark:/61903/1:1:XNMY-PZ6"
+      ],
+      [
+        "Carátula original · Lobos, vol. 6",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HT-6PGN-32"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "marcela69": {
+    "titulo": "Marcelina Branen, de 18 años",
+    "lugar": "Lobos · Censo de 1869 · Cuartel 2.º · imagen 177, renglón 6",
+    "texto": "Marcelina Branen, soltera de 18 años, aparece como argentina nacida en Buenos Aires. A continuación figura Patricio Branen, de 15 años.",
+    "nota": "La edad y el lugar son compatibles. El censista no da la filiación ni menciona al futuro esposo. Se conserva como pista.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-69B9-WRW",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · M4W5-Z74",
+        "https://www.familysearch.org/ark:/61903/1:1:M4W5-Z74"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "sant69": {
+    "titulo": "Un Santiago Evers irlandés en Mercedes",
+    "lugar": "Mercedes, Buenos Aires · Censo rural de 1869 · imagen 346, renglón 10",
+    "texto": "El censo registra un Santiago Evers irlandés, de 30 años, soltero, peón.",
+    "nota": "La coincidencia de nombre y origen interesa, pero esta hoja no lo vincula con Marcela ni con Westmeath. No se atribuye al padre de María la residencia en Mercedes.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HT-62P3-MVM",
+    "rotulo": "Ver la imagen en FamilySearch",
+    "otros": [
+      [
+        "Consultar índice · M4W7-25D",
+        "https://www.familysearch.org/ark:/61903/1:1:M4W7-25D"
+      ]
+    ],
+    "lectura_original": true
+  },
+  "bessGrant": {
+    "titulo": "Dos nombres en el Bess Grant",
+    "lugar": "Liverpool a Buenos Aires · 19 feb 1849 · transcripción de Edmundo Murray",
+    "texto": "La lista del buque incluye a Michael Brennan, entrada 1027, y a Anne Gillon, entrada 1085. Dos años después, en Lobos, el cura anotó los nombres de Miguel Brenan y Ana Gillon en el bautismo de Marcela.",
+    "nota": "La transcripción remite a Eduardo Coghlan, páginas 29 y 60. La lista está ordenada por apellido y no identifica relación familiar, edades o condados. El viaje es una pista, sin asignarlo como hecho a la pareja.",
+    "enlace": "https://immigrantships.net/irish_arg/irish_arg1849b.html",
+    "rotulo": "Consultar la fuente"
+  },
+  "westmeath": {
+    "titulo": "De Westmeath a las pampas",
+    "lugar": "Biblioteca del condado de Westmeath · Colección de historia local",
+    "texto": "La biblioteca documenta la salida de pastores desde la región hacia la Argentina en el siglo XIX. Reúne estudios de Eduardo Coghlan, censos y prensa de la colectividad irlandesa. La partida de 1887 da el oficio de Santiago sin indicar para quién trabajaba.",
+    "nota": "El nombre James sirve para investigar en Irlanda. El condado abarca varias parroquias y la edad de Santiago varía mucho. Todavía faltan su localidad y los nombres de sus padres.",
+    "enlace": "https://www.westmeathcoco.ie/en/ourservices/library/explorewestmeath/localstudies/argentinianconnection/",
+    "rotulo": "Consultar la fuente",
+    "otros": [
+      [
+        "Registros parroquiales · Biblioteca Nacional de Irlanda",
+        "https://registers.nli.ie/"
+      ],
+      [
+        "The Southern Cross · Hemeroteca de la Biblioteca Nacional",
+        "https://hemerotecadigital.bn.gob.ar/collection/001220104/southern-cross"
       ]
     ]
   }

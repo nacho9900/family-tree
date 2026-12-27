@@ -1,6 +1,71 @@
 // Las relaciones y las fechas se resuelven localmente. El proveedor recibe solo solicitudes cartográficas.
 const places=%%LUGARES%%;
 const trades=%%OFICIOS%%;
+// Centros y encuadres orientativos en grados. Sólo se aceptan jurisdicciones explícitas.
+// Las coordenadas sirven para navegar, no forman parte de la partida.
+function addBirthAreas(){
+ const areas=new Map([
+  // Lugar, zona, centro [longitud, latitud], encuadre [oeste, sur, este, norte], zoom máximo.
+  ['Argentina',['ar',[-65,-38],[-74,-56,-53,-21],4]],
+  ['Irlanda',['eu',[-8,53.3],[-11,51.3,-5.3,55.5],6]],
+  ['Westmeath, Leinster, Irlanda',['eu',[-7.47,53.53],[-8.1,53.26,-6.9,53.85],8]],
+  ['Suiza',['eu',[8.2,46.8],[5.8,45.7,10.6,47.9],7]],
+  ['Italia',['eu',[12.5,42.4],[6.5,35.4,18.7,47.2],5]],
+  ['Francia',['eu',[2.4,46.5],[-5.3,41.2,9.7,51.3],5]],
+  ['España',['eu',[-3.7,40.1],[-9.5,35.8,4.5,44],5]],
+  ['Córdoba, Argentina',['ar',[-63.9,-32.2],[-65.9,-35.1,-61.7,-29.4],6]],
+  ['Entre Ríos, Argentina',['ar',[-59.2,-32],[-60.9,-34.2,-57.7,-30],6]],
+  ['Salta, Argentina',['ar',[-64.7,-24.4],[-68.7,-26.5,-62,-21.9],6]],
+  ['La Rioja, Argentina',['ar',[-67.4,-29.5],[-69.9,-32,-65,-27.5],6]],
+  ['San Juan, Argentina',['ar',[-68.9,-30.9],[-70.7,-32.8,-66.6,-28.3],6]]
+ ]);
+ const assigned=new Set(places.flatMap(p=>p.born)),groups=new Map();
+ for(const [id,person] of Object.entries(P)){
+  if(assigned.has(id))continue;
+  const event=person.eventos?.find(e=>e[0]==='BIRT'&&e[2]);
+  if(!event)continue;
+  const [,date,where,refs]=event;
+  // Ante un topónimo ambiguo (p. ej. Mercedes), conservarlo en la ficha y
+  // usar solo la jurisdicción más específica que sí se puede situar.
+  const parts=where.replace(/^Provincia de /,'').split(',').map(s=>s.trim());
+  const key=parts.map((_,i)=>parts.slice(i).join(', ')).find(k=>areas.has(k));
+  if(!key)continue;
+  if(!groups.has(key)){
+   const [zone,[lon,lat],bounds,zoom]=areas.get(key);
+   const [name,...parents]=key.split(', ');
+   const area=parents.length===2?'Condado':parents.length?'Provincia':'País';
+   const territory=area==='Condado'?'el condado':area==='Provincia'?'la provincia':'el país';
+   const place={id:places.length,area,zone,lon,lat,bounds,zoom,country:parents.at(-1)||name,
+    name:area==='Condado'?name+' · '+parents[1]:area==='Provincia'?'Provincia de '+name:name,
+    region:area==='Condado'?'Condado · '+parents.join(' · '):parents[0]||'País de origen',
+    date:'Ubicación aproximada del nacimiento',
+    note:'El anillo representa '+territory+' en conjunto. El centro es orientativo. Todavía falta ubicar con precisión el lugar de nacimiento.',
+    people:[],present:[],born:[],facts:{},refs:[]};
+   groups.set(key,place);
+   places.push(place);
+  }
+  const p=groups.get(key),year=date.match(/\d{4}/)?.[0];
+  const when=year?(date.startsWith('ABT ')?'c. ':date.startsWith('BEF ')?'antes de ':'')+year:'';
+  p.born.push(id);
+  const detail=key===parts.join(', ')?'':' · '+where;
+  p.facts[id]=[[year?+year:0,'Nacimiento'+(when?' · '+when:'')+detail]];
+  p.refs.push(...refs);
+ }
+ for(const p of groups.values()){
+  if(p.area==='Condado'&&p.born.includes('santiagoI')){
+   p.note='En 1887, al bautizar a su hijo en Lobos, Santiago Evers quedó registrado como pastor de Westmeath. De este condado salieron otros pastores hacia las pampas en el siglo XIX. El anillo señala el condado. Falta identificar el pueblo de Santiago.';
+   p.refs.push('westmeath');
+  }
+  if(p.area==='País'&&p.born.includes('miguelBren')&&p.born.includes('anaGillon')){
+   p.note='El bautismo de Marcela Brenan en Lobos, en 1851, sitúa el origen de Miguel y Ana en Irlanda. Falta confirmar que la niña de ese asiento fue la esposa de Santiago Evers. El condado de Westmeath solo está documentado para Santiago.';
+   p.refs.push('santEv87','bessGrant');
+  }
+  p.born.sort((a,b)=>(p.facts[a][0][0]||9999)-(p.facts[b][0][0]||9999));
+  p.people=p.present=p.born;
+  p.refs=[...new Set(p.refs)];
+ }
+}
+addBirthAreas();
 const heatBands=[[1,'#f7cd66'],[3,'#f8a142'],[6,'#f36b32'],[10,'#d43937'],[20,'#962048']];
 let atlas,loading=false,ready=false,offlineAtlas=false,pins=[],zone='all',chosen=-1,heatOn=true,kind='present',visited=[],routeId=null;
 const geoPoint=p=>[p.lon,p.lat];
@@ -9,6 +74,7 @@ const compactGeo=()=>matchMedia('(max-width:760px)').matches;
 const geoList=ids=>[...new Set(ids)];
 const geoNum=(n,s,p=s+'s')=>n+' '+(n===1?s:p);
 const geoCount=list=>geoNum(geoList(list.flatMap(p=>p[kind])).length,kind==='born'?'nacimiento':'persona');
+const geoPlaces=list=>list.some(p=>p.area)?geoNum(list.length,'lugar','lugares'):geoNum(list.length,'localidad','localidades');
 const geoLabel=p=>p.name.split(' · ')[0];
 const geoDates=p=>p.date;
 const geoPersonNote=(p,id)=>{
@@ -18,7 +84,7 @@ const geoPersonNote=(p,id)=>{
 };
 const geoEntry=(p,id)=>'<button class="entry" data-person="'+id+'"><span><b>'+esc(P[id].nombre)+'</b><small>'+esc(geoPersonNote(p,id))+'</small></span>'+arrow+'</button>';
 const byName=(a,b)=>a.name.localeCompare(b.name,'es');
-const townRow=(p,note='')=>'<button class="entry" data-place="'+p.id+'"><span><b>'+esc(p.name)+'</b><small>'+esc(note||p.region)+'</small></span>'+
+const townRow=(p,note='')=>'<button class="entry'+(p.area?' areaRow':'')+'" data-place="'+p.id+'"><span><b>'+esc(p.name)+'</b><small>'+esc(note||p.region)+(p.area?' · Ubicación aproximada':'')+'</small></span>'+
  (note?'':'<span class="rowN">'+(!p.present.length?geoNum(p.people.length,'vínculo')+' en estudio':heatOn?geoCount([p]):geoNum(p.present.length,'persona'))+'</span>')+arrow+'</button>';
 function townPanel(html,back=true){
  $('townPanel').hidden=false;$('townBack').hidden=!back;
@@ -26,15 +92,14 @@ function townPanel(html,back=true){
 }
 function showTowns(list=places){
  const sorted=[...list].sort(byName);
- townPanel('<div class="label" id="townTotal"></div><input id="townQuery" type="search" aria-label="Buscar en el mapa" placeholder="Localidad, persona u oficio"><div id="townMatches"></div>',list.length!==places.length);
+ townPanel('<div class="label" id="townTotal" role="status"></div><input id="townQuery" type="search" aria-label="Buscar en el mapa" placeholder="Lugar, persona u oficio"><div id="townMatches"></div>',list.length!==places.length);
  const q=$('townQuery');
+ const normalize=s=>cleanLog(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const index=sorted.map(p=>normalize([p.name,p.region,p.note,...p.people.map(id=>personNames(id)+' '+geoPersonNote(p,id))].join(' ')));
  function update(){
-  const words=cleanLog(q.value).trim().split(/\s+/);
-  const match=sorted.filter(p=>{
-   const text=cleanLog([p.name,p.region,p.note,...p.people.map(id=>P[id].nombre+' '+(trades[id]?.[0]||''))].join(' '));
-   return words.every(w=>text.includes(w));
-  });
-  $('townTotal').textContent=geoNum(match.length,'localidad','localidades')+(heatOn&&!q.value.trim()?' · '+geoCount(match):'');
+  const words=normalize(q.value).split(' ');
+  const match=sorted.filter((p,i)=>words.every(w=>index[i].includes(w)));
+  $('townTotal').textContent=geoPlaces(match)+(heatOn&&!q.value.trim()?' · '+geoCount(match):'');
   $('townMatches').innerHTML=match.map(p=>townRow(p)).join('')||'<p>Sin coincidencias en esta selección.</p>';
  }
  q.oninput=update;update();
@@ -44,10 +109,12 @@ function mapInfo(p){
  const born=new Set(p.born);
  const others=p.people.filter(k=>!born.has(k));
  const section=(title,ids)=>ids.length?'<div class="section">'+title+' · '+ids.length+'</div>'+ids.map(id=>geoEntry(p,id)).join(''):'';
- const link='https://www.openstreetmap.org/?mlat='+p.lat+'&mlon='+p.lon+'#map=13/'+p.lat+'/'+p.lon;
+ const link='https://www.openstreetmap.org/'+(p.area?'':'?mlat='+p.lat+'&mlon='+p.lon)+'#map='+(p.zoom||13)+'/'+p.lat+'/'+p.lon;
  const refs=geoList(p.refs.concat(p.people.flatMap(k=>trades[k]?.[1]||[])));
+ const related=p.area?places.filter(q=>q!==p&&q.country===p.country&&(p.area==='País'||q.area==='País')):[];
  townPanel('<div class="label">'+esc(p.region)+'</div><h2>'+esc(geoLabel(p))+'</h2><div class="geoMeta">'+esc(geoDates(p))+'</div><p>'+esc(p.note)+'</p>'+
-  section('Nacieron acá',p.born)+section('Otros vínculos',others)+
+  section(p.area?p.area+' de nacimiento':'Nacieron acá',p.born)+section('Otros vínculos',others)+
+  (related.length?'<div class="section">Otros orígenes en '+esc(p.country)+'</div>'+related.sort(byName).map(q=>townRow(q)).join(''):'')+
   '<details><summary>Fuentes · '+refs.length+'</summary>'+references(refs)+'</details><a rel="noopener noreferrer" href="'+link+'" target="_blank">Ver en OpenStreetMap ↗</a>');
 }
 function mapRoute(id){
@@ -80,7 +147,6 @@ function locate(i){
  chosen=i;if(routeId&&!visited.includes(p)){routeId=null;visited=[]}
  if(zone!=='all'&&zone!==p.zone)zone='all';
  mapInfo(p);$('townBack').textContent=routeId?'Volver al recorrido':'Todos los lugares';
- if(offlineAtlas){embedOSM(p);return}
  fitMap([p],true);
 }
 function expandMap(value){
@@ -93,19 +159,29 @@ function expandMap(value){
 function fitMap(list,panel=false){
  document.querySelectorAll('[data-zone]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.zone===zone&&!routeId)));
  $('townBack').textContent=routeId?'Volver al recorrido':'Todos los lugares';
- if(offlineAtlas){if(!panel)showTowns(list);return}
+ if(offlineAtlas){
+  if(!panel)showTowns(list);
+  if(list.length===1)embedOSM(list[0]);
+  return;
+ }
  if(!atlas||!list.length)return;
  const mob=compactGeo(),w=$('map').clientWidth,h=$('map').clientHeight;
  const padding={top:mob?78:102,left:panel&&!mob?$('townPanel').offsetWidth+40:mob?38:80,right:mob?43:80,bottom:panel&&mob?Math.round(h*.51):mob?80:96};
  const opts={duration:ready&&!matchMedia('(prefers-reduced-motion:reduce)').matches?430:0,retainPadding:false};
  atlas.stop();atlas.resize();
- if(list.length===1){
+ if(list.length===1&&!list[0].area){
   atlas.easeTo({...opts,center:geoPoint(list[0]),zoom:Math.max(atlas.getZoom(),11.5),offset:[(padding.left-padding.right)/2,(padding.top-padding.bottom)/2]});
  }else{
   const bb=new maplibregl.LngLatBounds();
-  list.forEach(p=>bb.extend(geoPoint(p)));
-  const cam=atlas.cameraForBounds(bb,{padding,maxZoom:12});
+  for(const p of list){
+   if(p.area){
+    bb.extend(p.bounds.slice(0,2));
+    bb.extend(p.bounds.slice(2));
+   }else bb.extend(geoPoint(p));
+  }
+  const cam=atlas.cameraForBounds(bb,{padding,maxZoom:list.length===1?list[0].zoom:12});
   if(cam)atlas.easeTo({...opts,center:cam.center,zoom:cam.zoom});
+  else if(list.length===1)atlas.easeTo({...opts,center:geoPoint(list[0]),zoom:list[0].zoom-1});
  }
  if(!atlas.isZooming())refreshGeo();
 }
@@ -115,6 +191,7 @@ function hexBins(list,z,metric){
  const radius=31/(512*2**(Math.round(z*2)/2));
  const cells=new Map(),root=Math.sqrt(3);
  for(const p of list){
+  if(p.area)continue;
   const x=p.lon/360/radius,y=-Math.asinh(Math.tan(p.lat*Math.PI/180))/(2*Math.PI*radius);
   const q=x/root-y/3,r=y*2/3,s=-q-r;
   let a=Math.round(q),b=Math.round(r),c=Math.round(s);
@@ -150,7 +227,7 @@ function refreshGeo(){
  atlas.getSource('densidad').setData(hexBins(list,zoom,kind));
  atlas.setLayoutProperty('calor','visibility',heatOn?'visible':'none');
  atlas.setLayoutProperty('bordes','visibility',heatOn?'visible':'none');
- // Sólo agrupar botones que se taparían entre sí. Los números indican localidades.
+ // Sólo agrupar botones que se taparían entre sí. Las zonas amplias conservan el anillo.
  const groups=[];
  for(const p of list){
   const pos=atlas.project(geoPoint(p));
@@ -164,12 +241,15 @@ function refreshGeo(){
  }
  pins.forEach(m=>m.remove());pins=[];
  for(const {members,x,y} of groups){
-  const v=members[0],group=members.length>1;
-  const label=group?geoNum(members.length,'localidad','localidades'):v.name;
+  const v=members[0],group=members.length>1,hasArea=members.some(p=>p.area);
+  const selected=members.find(p=>p.id===chosen);
+  const county=members.find(p=>p.area==='Condado');
+  const label=selected?.area?selected.name:county&&members.every(p=>p.country===county.country)?county.name:group?geoPlaces(members):v.name;
   const el=document.createElement('button');
-  el.className='pin'+(group?' cluster':'')+(members.some(p=>p.id===chosen)?' active':'');
-  el.setAttribute('aria-label','Ver '+label+(group?' · '+members.slice(0,3).map(p=>p.name).join(', '):''));
-  const detail=heatOn&&members.some(p=>p[kind].length)?' · '+geoCount(members):'';
+  el.className='pin'+(group?' cluster':'')+(hasArea?' areaPin':'')+(county?' countyPin':'')+(selected?' active':'');
+  const detail=hasArea?(group&&!selected?.area?' · Incluye zonas aproximadas':' · Ubicación aproximada'):
+   heatOn&&members.some(p=>p[kind].length)?' · '+geoCount(members):'';
+  el.setAttribute('aria-label','Ver '+label+detail+(group?' · '+members.slice(0,3).map(p=>p.name).join(', '):''));
   el.innerHTML='<i>'+(group?members.length:'')+'</i><label>'+esc(label+detail)+'</label>';
   el.onclick=e=>{e.stopPropagation();chooseGroup(members)};
   pins.push(new maplibregl.Marker({element:el}).setLngLat(group?atlas.unproject([x,y]):geoPoint(v)).addTo(atlas));
@@ -180,10 +260,14 @@ function closeTown(){
  if(routeId)mapZone('all');else refreshGeo();
 }
 function heatHelp(){
- const all=routeId?visited:geoFilter(),used=all.filter(p=>p[kind].length);
- sheet('Cómo leer el mapa','Geografía familiar','<p>El calor muestra '+geoCount(all)+' en '+geoNum(used.length,'localidad','localidades')+'.</p><p>Cada hexágono cuenta una vez a cada persona con un hecho en esa zona. Una persona puede figurar en varias zonas. <b>Nacimientos</b> incluye los lugares probables. Los destinos previstos y las menciones indirectas quedan fuera del cálculo.</p><p>Los números en los círculos verdes cuentan localidades cercanas. Tocá uno para acercarte. Los puntos representan localidades, nunca domicilios.</p>');
+ const all=routeId?visited:geoFilter(),used=all.filter(p=>!p.area&&p[kind].length);
+ const broad=all.filter(p=>p.area).flatMap(p=>p.born);
+ sheet('Cómo leer el mapa','Geografía familiar','<p>El calor muestra '+geoCount(used)+' en '+geoPlaces(used)+'.</p><p>Cada hexágono cuenta una vez a cada persona con un hecho en esa zona. Una persona puede figurar en varias zonas. <b>Nacimientos</b> incluye los lugares probables. Los destinos previstos y las menciones indirectas quedan fuera del cálculo.</p>'+
+  '<p><b>Los anillos</b> indican que solo conocemos el país, la provincia o el condado de nacimiento. Su centro es orientativo. Esos nacimientos quedan fuera del calor'+(broad.length?' ('+geoNum(broad.length,'nacimiento')+' en esta vista)':'')+'.</p>'+
+  '<p>Los números indican cuántos lugares cercanos se agruparon. Si el grupo lleva un anillo, incluye al menos una zona aproximada. Tocá el grupo para elegir un lugar. Los puntos de localidades tampoco representan domicilios.</p>');
 }
 $('heatKey').innerHTML=heatBands.map(([v,c])=>'<span><i style="background:'+c+'"></i>'+v+(v===20?'+':'')+'</span>').join('');
+if(places.some(p=>p.area))$('heatKey').insertAdjacentHTML('afterend','<span class="areaKey">Zona aproximada</span>');
 $('dismissTown').innerHTML=closeIcon;
 $('dismissTown').onclick=closeTown;
 $('townBack').onclick=()=>routeId?mapRoute(routeId):$('browseTown').click();
@@ -197,10 +281,10 @@ document.addEventListener('keydown',e=>{
  if(!$('townPanel').hidden)closeTown();else expandMap(false);
 });
 function embedOSM(p){
- const bbox=[p.lon-.055,p.lat-.036,p.lon+.055,p.lat+.036].join(',');
+ const bbox=(p.bounds||[p.lon-.055,p.lat-.036,p.lon+.055,p.lat+.036]).join(',');
  const frame=document.createElement('iframe');
  frame.title='OpenStreetMap · '+p.name;
- frame.src='https://www.openstreetmap.org/export/embed.html?bbox='+bbox+'&layer=mapnik&marker='+p.lat+','+p.lon;
+ frame.src='https://www.openstreetmap.org/export/embed.html?bbox='+bbox+'&layer=mapnik'+(p.area?'':'&marker='+p.lat+','+p.lon);
  $('geocanvas').replaceChildren(frame);
 }
 function fallbackMap(){
@@ -209,7 +293,7 @@ function fallbackMap(){
  if(atlas){atlas.remove();atlas=null}
  $('heatSwitch').hidden=$('atlasLegend').hidden=true;
  $('atlasStatus').hidden=false;$('atlasStatus').textContent='Sin capa vectorial. Explorá los lugares en la lista.';
- embedOSM(places[chosen>=0?chosen:0]);if($('townPanel').hidden)showTowns(geoFilter());
+ embedOSM(places[chosen]||visited[0]||geoFilter()[0]);if($('townPanel').hidden)showTowns(geoFilter());
 }
 function startAtlas(){
  if(atlas||loading||offlineAtlas)return;

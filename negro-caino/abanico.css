@@ -81,6 +81,22 @@
 #bio .trailLink{display:block}
 #bio .branchLink,#bio .countryInfo+.linkStatus{margin-top:12px}
 .recenter{color:var(--pine);font-size:13px;margin-top:14px;gap:7px;min-height:38px;padding:7px 14px;border:1px solid #cdd3c5;background:var(--card);border-radius:24px;font-weight:500;text-align:left}
+#modal[open]:has(#centerQuery){display:flex;flex-direction:column;width:min(570px,94vw);height:min(640px,86dvh);overscroll-behavior:contain}
+.centerSearch{position:relative}
+.centerSearch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);height:19px;color:var(--pine);pointer-events:none}
+#centerQuery{display:block;font-size:16px;padding:11px 12px 11px 42px;margin:0;border-radius:12px}
+#centerQuery:focus{outline:2px solid var(--pine);outline-offset:1px}
+#centerCount{font-size:13px;color:var(--muted);margin:14px 0 5px;font-variant-numeric:tabular-nums}
+#centerResults{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;min-height:75px}
+#centerResults .entry{padding-inline:9px;overflow-wrap:anywhere}
+#centerResults .entry:focus-visible{outline-offset:-3px;background:#e9efe5}
+@media(max-height:510px){
+ #modal[open]:has(#centerQuery){height:94dvh;max-height:94dvh;padding:14px 20px}
+ #modal:has(#centerQuery) .top{position:absolute;right:16px;top:10px}
+ #modal:has(#centerQuery) .label{display:none}
+ #modal:has(#centerQuery) h2{font-size:24px;margin:0 40px 14px 0}
+ #centerCount{margin-top:8px}
+}
 @media(max-width:960px){
  #tree{--inset:12px}
  #fanTitle{margin:2px 0 0 2px}

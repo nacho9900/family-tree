@@ -91,7 +91,7 @@ dialog .studyLabel{margin:20px 0 6px}
  <div id="fanHeader" class="fanRow">
   <div id="fanTitle"><h1>Familia Negro Caino</h1><div id="count"></div></div>
   <div class="fanBar" role="group" aria-label="Vista del árbol">
-   <button id="choose" aria-label="Cambiar centro" title="Cambiar centro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg><span>Cambiar centro</span></button>
+   <button id="choose" aria-label="Cambiar centro" title="Cambiar centro" aria-haspopup="dialog" aria-controls="modal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg><span>Cambiar centro</span></button>
    <button id="fanOptions" aria-controls="fanSettings" aria-expanded="false" aria-label="Opciones de vista" title="Opciones de vista"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg><span>Vista</span></button>
    <button id="fanSearch" aria-label="Buscar en el abanico" title="Buscar persona" hidden><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
    <button id="fanExpand" title="Pantalla completa" aria-label="Pantalla completa" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
@@ -254,7 +254,7 @@ dialog .studyLabel{margin:20px 0 6px}
 <p>El primer Pasquale nació en 1862 y murió a los dos años. El 16 de mayo de 1866 se registró a otro hijo con el mismo nombre. Podría ser el Pascual que se casó en San Javier con Luisa Milesi en 1895. La partida argentina identifica a los padres, pero solo da la edad aproximada del novio.</p>
 <div data-refs="pasC62 pasC64 pasC66 matPasc95"></div>
 <button data-center="angelaC" class="branchLink">Ver las cuatro generaciones de Lauria desde Angiola →</button></article>
-<article id="historiaGladys"><div class="label">La familia de Gladys · Córdoba y Buenos Aires</div>
+<article id="historiaGladys"><div class="label">La familia de Gladys · Córdoba, Buenos Aires e Irlanda</div>
 <h3>La niña que en el censo se llamaba Naciancena</h3>
 <p>En La Carlota, en 1895, el censista anotó a Rejina Ludueña, viuda de 40 años. Debajo escribió el nombre de una chica de diez, <b>Naciancena Ahumada</b>. Iba a la escuela y ya sabía leer y escribir. En el libro de la capilla, diez años antes, a la hija de Regina le habían puesto <b>Ramona N.</b></p>
 <div data-refs="censAhu95 bapRamo85"></div>
@@ -268,8 +268,17 @@ dialog .studyLabel{margin:20px 0 6px}
 <h3>El casamiento de 1964 en un libro de 1906</h3>
 <p>En 1906 bautizaron a José Fernando Galván en Saladillo. Una nota en el margen de esa página cuenta que se casó con <b>Claudina Sosa en Del Carril el 22 de agosto de 1964</b>. El dato enlaza las dos familias y distingue a José Fernando de su hijo del mismo nombre.</p>
 <div data-refs="bapGalvan06 milGalvan"></div>
-<p>En la boda de los padres de José Fernando aparece otra pista. María Iver era de Saladillo y su padre, Santiago, figura como irlandés. Para saber si también usó el apellido Evers queda por localizar el bautismo de María.</p>
-<div data-refs="matGalvan03 evers89"></div>
+<h3>El pastor de Westmeath</h3>
+<p>La abuela paterna de Gladys se casó en Saladillo como <b>María Iver</b>. Buscar a su madre, Marcela Brennan, permitió encontrar el bautismo de María bajo un apellido inesperado. El índice dice «Soeri», pero en el libro se lee «Ivers». María nació en Saladillo el 12 de agosto de 1884.</p>
+<div data-refs="matGalvan03 maria84"></div>
+<p>El dato más preciso sobre su padre aparece en el bautismo de un hermano de María. En abril de 1887, el cura de Lobos anotó el oficio de <b>Santiago Evers</b>, pastor, y su lugar de origen, el <b>condado de Westmeath, en Leinster, Irlanda</b>. La biblioteca de Westmeath conserva la historia de los pastores que cruzaron el Atlántico para trabajar en las pampas.</p>
+<div data-refs="santEv87 evers89 westmeath"></div>
+<button class="link" data-route="santiagoI">Seguir a Santiago de Irlanda a Saladillo y Lobos →</button>
+<h3>Dos nombres entre los pasajeros de 1849</h3>
+<p>El bautismo de María da Irlanda como origen de ambos padres. Sin embargo, el de su hermano sitúa el nacimiento de Marcela en Lobos. Allí, el 26 de febrero de 1851, bautizaron a una <b>Marcela Brenan</b>, hija de Miguel Brenan y Ana Gillon, los dos irlandeses. Su edad coincide con la que dio Marcela al bautizar a sus hijos. Aún buscamos su matrimonio con Santiago para confirmar los nombres de sus padres.</p>
+<div data-refs="marcela51 miguel91 tomasEv97"></div>
+<p>Dos años antes, el <i>Bess Grant</i> había llegado a Buenos Aires desde Liverpool. La lista incluye a Michael Brennan y Anne Gillon. ¿Eran los padres de Marcela? La lista no dice si viajaban juntos.</p>
+<div data-refs="bessGrant"></div>
 <button data-center="gladys" class="branchLink">Centrar el abanico en Gladys →</button>
 </article>
 <article id="historiaFalco"><div class="label">Falco · Entre Ríos y La Rioja</div><h3>El militar que recordaba la familia de Rosa</h3>
@@ -537,7 +546,15 @@ const modal=$('modal'), chart=$('chart');
 const references=ids=>'<div class="links">'+ids.map(k=>'<button class="ref" data-doc="'+k+'">'+docIcon+esc(docs[k].titulo)+'</button>').join('')+'</div>';
 const nameCount=new Map();
 for(const p of Object.values(P))nameCount.set(p.nombre,(nameCount.get(p.nombre)||0)+1);
-const entry=id=>'<button class="entry" data-person="'+id+'"><span>'+esc(P[id].nombre)+(nameCount.get(P[id].nombre)>1||/^Jos[eé] Fernando Galvan$/.test(P[id].nombre)?' · '+esc(P[id].fecha):'')+'<small>'+esc(P[id].rol)+'</small></span>'+arrow+'</button>';
+const personRow=(id,center=false)=>{
+ const p=P[id],dated=nameCount.get(p.nombre)>1||/^Jos[eé] Fernando Galvan$/.test(p.nombre);
+ const note=center&&!parentsOf(id).length?' · Sin padres registrados':'';
+ const status=center&&p.estudio&&!p.rol.startsWith('En estudio')?'En estudio · ':'';
+ return '<button class="entry" data-'+(center?'center':'person')+'="'+id+'"><span>'+esc(p.nombre)+(dated?' · '+esc(p.fecha):'')+'<small>'+status+esc(p.rol)+note+'</small></span>'+arrow+'</button>';
+};
+const entry=id=>personRow(id);
+const personAliases={angelaC:'Angiola Veneranda Caino Angiola Caino Angela Caino de Mogliocchini',gladys:'Gladys Mercedes Galvan',mariaIbor:'María Iver',giuseppe:'José Negro',ravinale:'Juana Rabinale',juana:'Juana Garabelo',giovanni:'Juan Negro',luigi:'Luis Garabelo'};
+const personNames=id=>[P[id].nombre,P[id].breve,personAliases[id],P[id].alias,P[id].variantes,P[id].fecha].join(' ');
 const children=f=>[...f.hijos,...(f.pistas||[])];
 let lastFocus;
 const branchLink='<button class="branchLink" data-study><span><small>LA MORRA Y MONTELUPO</small>Garabello y Bergui · 1879–1893</span>'+arrow+'</button>';
@@ -592,7 +609,7 @@ function view(v){
  window.scrollTo(0,0);if(v==='tree')sizeFan();
  if(v==='docs')loadRecords();
  if(v==='figures')loadFigures();
- else if(location.hash.startsWith('#personajes')||(v!=='research'&&location.hash==='#historia-gladys'))history.replaceState(null,'',location.pathname+location.search);
+ else if(location.hash.startsWith('#personajes')||(v!=='research'&&location.hash==='#historia-gladys')||(v!=='map'&&location.hash==='#westmeath'))history.replaceState(null,'',location.pathname+location.search);
 }
 function person(id){
  closeFanMenu();
@@ -612,7 +629,7 @@ function person(id){
  const nextRecord=cuaderno.ramas.find(row=>row[2]===id);
  if(nextRecord)html+='<details class="nextRecord"><summary>Próximo documento</summary><p><b>'+esc(nextRecord[3])+'</b></p><p>'+esc(nextRecord[4])+'</p>'+references(nextRecord[5].split(' '))+'</details>';
  if(trades[id])html+='<p class="desc"><b>'+esc(trades[id][0])+'</b></p>'+references(trades[id][1]);
- if(id!==fanRoot && !p.estudio && parentsOf(id).length)html+='<button class="recenter" data-center="'+id+'">Centrar el abanico en '+esc(p.nombre.split(' ')[0])+arrow+'</button>';
+ if(id!==fanRoot)html+='<button class="recenter" data-center="'+id+'">Centrar el abanico en '+esc(p.nombre.split(' ')[0])+(p.estudio?' · En estudio':'')+arrow+'</button>';
  html+='<p class="desc">'+esc(p.nota||'Vínculo consignado en el árbol familiar Negro Caino. Queda pendiente buscar una partida que lo documente.')+'</p>';
  const estudioZ=['carlota','ulapes','mayo12'].includes(p.estudio);
  if(estudioZ)html+='<p class="desc">El vínculo de esta familia con Sara Zárate sigue en estudio.</p>';
@@ -684,8 +701,7 @@ document.querySelectorAll('article a').forEach(a=>{a.target='_blank';a.rel='noop
 function search(){
  sheet('Buscar persona','Índice familiar','<input type="search" id="query" placeholder="Nombre o apellido" aria-label="Nombre o apellido"><div id="results"></div>');
  const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f/]/g,'');
- const aliases={angelaC:'Angiola Veneranda Caino Angiola Caino Angela Caino de Mogliocchini',gladys:'Gladys Mercedes Galvan',mariaIbor:'María Iver',giuseppe:'José Negro',ravinale:'Juana Rabinale',juana:'Juana Garabelo',giovanni:'Juan Negro',luigi:'Luis Garabelo'};
- $('query').oninput=()=>{$('results').innerHTML=Object.keys(P).filter(id=>norm([P[id].nombre,P[id].breve,aliases[id],P[id].alias,P[id].variantes,P[id].fecha].join(' ')).includes(norm($('query').value.trim()))).map(entry).join('')||'<p>No se encontraron personas.</p>'};
+ $('query').oninput=()=>{$('results').innerHTML=Object.keys(P).filter(id=>norm(personNames(id)).includes(norm($('query').value.trim()))).map(entry).join('')||'<p>No se encontraron personas.</p>'};
  $('query').oninput();$('query').focus();
 }
 document.addEventListener('click',e=>{
@@ -721,6 +737,11 @@ modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.ta
 %%MAPA%%
 const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],['#historia-gladys','gladys']]);
 function visitStory(){
+ if(location.hash==='#westmeath'){
+  const county=places.find(p=>p.area==='Condado'&&p.name.startsWith('Westmeath'));
+  if(county)openMap(county.id);
+  return;
+ }
  if(location.hash!=='#historia-gladys')return;
  openBook('notes');
  $('historiaGladys').scrollIntoView({block:'start'});
@@ -730,7 +751,7 @@ visitFigures();
 visitStory();
 window.addEventListener('hashchange',()=>{
  if(visitFigures())return;
- if(location.hash==='#historia-gladys')return visitStory();
+ if(location.hash==='#historia-gladys'||location.hash==='#westmeath')return visitStory();
  if(branchHashes.has(location.hash)||!location.hash)showFan(branchHashes.get(location.hash)||'ignacio');
 });
 </script></html>

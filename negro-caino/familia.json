@@ -136,7 +136,9 @@
       "mateoA",
       "genaraO",
       "ramonL",
-      "manuelaFer"
+      "manuelaFer",
+      "miguelBren",
+      "anaGillon"
     ],
     [
       "giovanni",
@@ -5961,14 +5963,15 @@
       "nombre": "Claudina Sosa",
       "rol": "Bisabuela paterna de Ignacio",
       "fecha": "1917 · La Cautiva",
-      "nota": "Claudina nació el 16 de febrero de 1917 en La Cautiva. Era la menor de los siete hijos de Ramón Sosa y Ramona Ahumada encontrados en los libros de Córdoba. Con José Fernando Galván tuvo a Gladys, Clelia, José Fernando, Nancy y Silvia.",
+      "nota": "Claudina nació el 16 de febrero de 1917 en La Cautiva. Era la menor de los siete hijos de Ramón Sosa y Ramona Ahumada encontrados en los libros de Córdoba. Con José Fernando Galván tuvo a Gladys, Clelia, José Fernando, Nancy y Silvia. Ignacio recuerda que falleció cuando él era chico, probablemente en los años noventa.",
       "fuentes": [
         "bapClau",
         "bapGalvan06",
         "mhClaudina",
         "mhGladys",
         "testimonioDirecto",
-        "fsRamo"
+        "fsRamo",
+        "recClau"
       ],
       "eventos": [
         [
@@ -5985,6 +5988,14 @@
           "Catedral Inmaculada Concepción, Río Cuarto, Córdoba, Argentina",
           [
             "bapClau"
+          ]
+        ],
+        [
+          "DEAT",
+          "",
+          "",
+          [
+            "recClau"
           ]
         ]
       ],
@@ -6008,7 +6019,17 @@
           "Una nota al margen del bautismo de José Fernando registra la boda con Claudina Sosa. Para conocer los testigos y la residencia de ambos hace falta el asiento de Del Carril.",
           "bapGalvan06",
           "histCarril"
+        ],
+        [
+          "Probablemente en los años 90",
+          "El recuerdo de Ignacio",
+          "Se empieza a buscar en 1995, año de nacimiento de Ignacio, sin descartar los primeros años del 2000. La familia recuerda el vínculo con Saladillo y Del Carril. Falta la partida de defunción.",
+          "recClau",
+          "archClau"
         ]
+      ],
+      "investigacion": [
+        "archClau"
       ]
     },
     "rafaelG": {
@@ -6056,22 +6077,32 @@
     "mariaIbor": {
       "nombre": "María Iver",
       "rol": "Madre de José Fernando Galvan",
-      "fecha": "n. c. 1885 · Saladillo",
-      "nota": "Nació en Saladillo y se casó a los 18 años con Rafael Galván. La partida de matrimonio dice Iver. En documentos de su hijo aparecen las grafías Ivor e Ibor.",
+      "fecha": "1884 · Saladillo",
+      "nota": "María nació en Saladillo el 12 de agosto de 1884. En la partida se lee Ivers. Se casó a los 18 años con Rafael Galván bajo la grafía Iver. Los registros de su hijo José Fernando también conservan Ivor e Ibor.",
       "fuentes": [
+        "maria84",
         "matGalvan03",
         "bapGalvan06",
         "milGalvan",
-        "mhJoseFG"
+        "mhJoseFG",
+        "santEv87"
       ],
       "eventos": [
         [
           "BIRT",
-          "ABT 1885",
+          "12 AUG 1884",
           "Saladillo, Buenos Aires, Argentina",
           [
-            "matGalvan03",
-            "bapGalvan06"
+            "maria84",
+            "matGalvan03"
+          ]
+        ],
+        [
+          "BAPM",
+          "13 SEP 1884",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "maria84"
           ]
         ],
         [
@@ -6084,18 +6115,24 @@
         ]
       ],
       "variantes": [
+        "María /Ivers/",
+        "María /Evers/",
         "María /Ibor/",
         "María /Ivor/"
       ],
-      "investigacion": [
-        "evers89"
-      ],
       "hechos": [
         [
+          "13 sep 1884",
+          "El apellido escondido en el índice",
+          "Se localizó el bautismo de María buscando por su madre Marcela Brennan. El índice transcribe Soeri, pero en la imagen se lee Ivers.",
+          "maria84"
+        ],
+        [
           "19 feb 1903",
-          "El origen de los padres",
-          "El acta de boda nombra a Santiago Iver y Marcela Branan. Al primero lo describe como irlandés y a la segunda como natural del país.",
-          "matGalvan03"
+          "Boda con Rafael Galván",
+          "La novia era hija de Santiago Iver y Marcela Branan. La edad, el lugar y los dos nombres de sus padres enlazan la partida con su nacimiento.",
+          "matGalvan03",
+          "maria84"
         ]
       ]
     },
@@ -6280,7 +6317,8 @@
         "Ramona N. /Aumada/",
         "Naciancena /Ahumada/",
         "Nasimisena /Ahumada/",
-        "Ramona Nasimicena /Aumada/"
+        "Ramona Nasimicena /Aumada/",
+        "Ramona /Aumada/"
       ],
       "hechos": [
         [
@@ -6312,6 +6350,14 @@
           "tomas13",
           "bapClau",
           "nombresUnion"
+        ],
+        [
+          "Aumada y Ahumada",
+          "Dos grafías en una misma familia",
+          "El cura de La Carlota escribió Aumada en 1885 y el de Río Cuarto anotó Ahumada en el bautismo de Claudina. Se conservan ambas formas en el buscador. La primera anotación familiar se hizo de oído.",
+          "bapRamo85",
+          "bapClau",
+          "tomas13"
         ]
       ]
     },
@@ -9981,46 +10027,201 @@
       ]
     },
     "santiagoI": {
-      "nombre": "Santiago Iver",
+      "nombre": "Santiago Evers",
       "rol": "Padre de María Iver",
-      "fecha": "Irlanda · citado en 1903",
-      "nota": "La boda de María en Saladillo lo describe como irlandés. Su localidad de origen y la fecha de su llegada a la Argentina están abiertas. La pareja Evers y Brennan es una pista.",
+      "fecha": "Westmeath · Irlanda",
+      "nota": "Pastor irlandés, padre de María. En el bautismo de Santiago Francisco el sacerdote precisó el condado de Westmeath, en la provincia de Leinster. Su apellido aparece como Evers, Ivers, Ibar e Iver. Se desconoce la localidad exacta.",
       "fuentes": [
-        "matGalvan03"
-      ],
-      "investigacion": [
-        "evers89"
+        "maria84",
+        "santEv87",
+        "evers89",
+        "miguel91",
+        "tomasEv97",
+        "matGalvan03",
+        "westmeath"
       ],
       "eventos": [
         [
           "BIRT",
           "",
-          "Irlanda",
+          "Westmeath, Leinster, Irlanda",
           [
-            "matGalvan03"
+            "santEv87",
+            "maria84",
+            "miguel91"
           ]
+        ],
+        [
+          "RESI",
+          "1884",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "maria84"
+          ]
+        ],
+        [
+          "RESI",
+          "1887",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "santEv87"
+          ]
+        ],
+        [
+          "RESI",
+          "1889",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "evers89"
+          ]
+        ],
+        [
+          "RESI",
+          "1891",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "miguel91"
+          ]
+        ],
+        [
+          "RESI",
+          "1897",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "tomasEv97"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Santiago /Ivers/",
+        "Santiago /Iver/",
+        "Santiago /Ibar/"
+      ],
+      "investigacion": [
+        "sant69",
+        "westmeath"
+      ],
+      "hechos": [
+        [
+          "10 abr 1887",
+          "El origen del padre en el acta del hijo",
+          "El sacerdote completó por separado el lugar, la provincia y la nación. Anotó también que Santiago era pastor y sabía leer y escribir.",
+          "santEv87"
+        ],
+        [
+          "1884–1897",
+          "Entre Saladillo y Lobos",
+          "La familia vivía en el partido de Saladillo en 1884 y 1887. Los bautismos de Patricio José y Miguel la sitúan en Lobos en 1889 y 1891. En 1897 el domicilio vuelve a ser Saladillo.",
+          "maria84",
+          "santEv87",
+          "evers89",
+          "miguel91",
+          "tomasEv97"
+        ],
+        [
+          "Edad por cotejar",
+          "Tres edades para Santiago",
+          "Tenía 50 años según el bautismo de María en 1884, 45 en el de Santiago Francisco en 1887 y 58 en el de Miguel en 1891. Falta identificar su bautismo en Irlanda.",
+          "maria84",
+          "santEv87",
+          "miguel91"
         ]
       ]
     },
     "marcelaB": {
-      "nombre": "Marcela Branan",
+      "nombre": "Marcela Brennan",
       "rol": "Madre de María Iver",
-      "fecha": "Mencionada en 1903",
-      "nota": "Figura como natural del país en el casamiento de María. La variante Brennan se investiga a partir de otra pareja de nombres similares.",
+      "fecha": "n. c. 1851 · Lobos",
+      "nota": "El bautismo de Santiago Francisco la identifica como Marcelina Brenan, de 36 años, natural de Lobos. La boda de María y los bautismos de Patricio, Miguel y Tomás también la dan como argentina. Solo el bautismo de María dice Irlanda.",
       "fuentes": [
-        "matGalvan03"
-      ],
-      "investigacion": [
-        "evers89"
+        "maria84",
+        "santEv87",
+        "evers89",
+        "miguel91",
+        "tomasEv97",
+        "matGalvan03",
+        "marcela51"
       ],
       "eventos": [
         [
           "BIRT",
-          "",
-          "Argentina",
+          "ABT 1851",
+          "Lobos, Buenos Aires, Argentina",
           [
-            "matGalvan03"
+            "santEv87",
+            "evers89",
+            "miguel91",
+            "tomasEv97"
           ]
+        ],
+        [
+          "RESI",
+          "1884",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "maria84"
+          ]
+        ],
+        [
+          "RESI",
+          "1887",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "santEv87"
+          ]
+        ],
+        [
+          "RESI",
+          "1889",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "evers89"
+          ]
+        ],
+        [
+          "RESI",
+          "1891",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "miguel91"
+          ]
+        ],
+        [
+          "RESI",
+          "1897",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "tomasEv97"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Marcela /Branan/",
+        "Marcela /Brenan/",
+        "Marcelina /Brenan/",
+        "Marcelina /Branen/"
+      ],
+      "investigacion": [
+        "marcela69",
+        "bessGrant"
+      ],
+      "hechos": [
+        [
+          "5 y 26 feb 1851",
+          "Una niña de Lobos",
+          "Una Marcela Brenan nació el 5 y recibió el bautismo el 26. Miguel Brenan y Ana Gillon, ambos irlandeses, figuran como sus padres. El nombre, la edad y el pueblo coinciden con la madre de los Evers. Falta otra fuente que una a sus padres con su esposo.",
+          "marcela51",
+          "santEv87"
+        ],
+        [
+          "1884–1897",
+          "Entre Saladillo y Lobos",
+          "La familia vivía en el partido de Saladillo en 1884 y 1887. Los bautismos de Patricio José y Miguel la sitúan en Lobos en 1889 y 1891. En 1897 el domicilio vuelve a ser Saladillo.",
+          "maria84",
+          "santEv87",
+          "evers89",
+          "miguel91",
+          "tomasEv97"
         ]
       ]
     },
@@ -10478,6 +10679,199 @@
           "Bautismo en Río Cuarto",
           "Nació el 16 de septiembre de 1914, hijo de Ramón Sosa y Ramona Aumada. Entre los padrinos se lee Justino Sosa. El asiento no especifica el parentesco del padrino.",
           "cip15"
+        ]
+      ]
+    },
+    "miguelBren": {
+      "nombre": "Miguel Brenan",
+      "rol": "Probable padre de Marcela Brennan",
+      "fecha": "Irlanda · citado en 1851",
+      "nota": "El bautismo de Marcela en Lobos nombra a Miguel y Ana como padres irlandeses. Queda por unir ese bautismo con el matrimonio de la madre de María.",
+      "fuentes": [
+        "marcela51",
+        "santEv87"
+      ],
+      "variantes": [
+        "Miguel /Brennan/"
+      ],
+      "investigacion": [
+        "bessGrant"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Irlanda",
+          [
+            "marcela51"
+          ]
+        ]
+      ]
+    },
+    "anaGillon": {
+      "nombre": "Ana Gillon",
+      "rol": "Probable madre de Marcela Brennan",
+      "fecha": "Irlanda · citada en 1851",
+      "nota": "El cura de Lobos anotó que ella y Miguel Brenan eran naturales de Irlanda. Se investiga una posible llegada de una Anne Gillon desde Liverpool.",
+      "fuentes": [
+        "marcela51",
+        "santEv87"
+      ],
+      "investigacion": [
+        "bessGrant"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Irlanda",
+          [
+            "marcela51"
+          ]
+        ]
+      ]
+    },
+    "santFranEv": {
+      "nombre": "Santiago Francisco Evers",
+      "rol": "Hermano de María Iver",
+      "fecha": "n. 1886",
+      "nota": "Tercer hijo del matrimonio. Su bautismo en Lobos conserva el nombre del condado de origen del padre.",
+      "fuentes": [
+        "santEv87",
+        "maria84"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "31 JUL 1886",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "santEv87"
+          ]
+        ],
+        [
+          "BAPM",
+          "10 APR 1887",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "santEv87"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1887",
+          "Bautismo en Lobos",
+          "Santiago Francisco Evers nació en Saladillo el 31 de julio de 1886 a las once de la mañana. Era el tercer hijo del matrimonio. Su padre Santiago Evers, de 45 años, trabajaba como pastor. En los campos de origen se leen Westmeath, Leinster e Irlanda. Su madre, Marcelina Brenan, de 36, nació en Lobos, Buenos Aires. La pareja vivía en Saladillo.",
+          "santEv87"
+        ]
+      ]
+    },
+    "patricioEv": {
+      "nombre": "Patricio José Evers",
+      "rol": "Hermano de María Iver",
+      "fecha": "n. 1888",
+      "nota": "El padrino Santiago McCormick era irlandés. Sus padres residían en Lobos.",
+      "fuentes": [
+        "evers89",
+        "maria84"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "1888",
+          "",
+          [
+            "evers89"
+          ]
+        ],
+        [
+          "BAPM",
+          "3 OCT 1889",
+          "Lobos, Buenos Aires, Argentina",
+          [
+            "evers89"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1889",
+          "Bautismo en Lobos",
+          "Patricio José figura como hijo de Santiago Evers, irlandés, y de Marcela Brennan, de 38 años, natural del país. Los padres vivían en el partido de Lobos. El padrino Santiago McCormick era también de Irlanda.",
+          "evers89"
+        ]
+      ]
+    },
+    "miguelEv": {
+      "nombre": "Miguel Ibar",
+      "rol": "Hermano de María Iver",
+      "fecha": "n. 1891",
+      "nota": "Se conserva Ibar, tal como lo registró el libro de Saladillo. Vivían en Lobos cuando lo bautizaron.",
+      "fuentes": [
+        "miguel91",
+        "maria84"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "21 JUL 1891",
+          "",
+          [
+            "miguel91"
+          ]
+        ],
+        [
+          "BAPM",
+          "27 DEC 1891",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "miguel91"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1891",
+          "Bautismo en Saladillo",
+          "Miguel, nacido el 21 de julio de 1891, hijo de Santiago Ibar, de 58 años, natural de Irlanda, y de Marcela Branan, de 40, natural del país. El matrimonio vivía en Lobos.",
+          "miguel91"
+        ]
+      ]
+    },
+    "tomasEv": {
+      "nombre": "Tomás Evers",
+      "rol": "Hermano de María Iver",
+      "fecha": "n. 1894",
+      "nota": "Tenía dos años al ser bautizado en Saladillo. Para entonces sus padres volvieron a figurar como vecinos de ese partido.",
+      "fuentes": [
+        "tomasEv97",
+        "maria84"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "23 AUG 1894",
+          "",
+          [
+            "tomasEv97"
+          ]
+        ],
+        [
+          "BAPM",
+          "21 FEB 1897",
+          "Saladillo, Buenos Aires, Argentina",
+          [
+            "tomasEv97"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1897",
+          "Bautismo en Saladillo",
+          "Tomás nació el 23 de agosto de 1894. La familia estaba domiciliada en el partido de Saladillo en 1897. El acta llama al padre Santiago Evers, natural de Irlanda, y a la madre Marcela, natural del país, de 46 años.",
+          "tomasEv97"
         ]
       ]
     }
@@ -12577,9 +12971,18 @@
         "marcelaB"
       ],
       "hijos": [
-        "mariaIbor"
+        "mariaIbor",
+        "santFranEv",
+        "patricioEv",
+        "miguelEv",
+        "tomasEv"
       ],
       "fuentes": [
+        "maria84",
+        "santEv87",
+        "evers89",
+        "miguel91",
+        "tomasEv97",
         "matGalvan03"
       ]
     },
@@ -12662,6 +13065,20 @@
       "tipos_matrimonio": [
         "Religioso"
       ]
+    },
+    {
+      "progenitores": [
+        "miguelBren",
+        "anaGillon"
+      ],
+      "hijos": [
+        "marcelaB"
+      ],
+      "fuentes": [
+        "marcela51",
+        "santEv87"
+      ],
+      "nota": "La partida de Lobos identifica a los padres de la niña. La identidad de esa niña con la esposa de Santiago es probable por edad, lugar y nombre."
     }
   ],
   "equivalenciasEnEstudio": {

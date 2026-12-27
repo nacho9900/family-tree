@@ -69,6 +69,12 @@ En la [rama de Ramona Ahumada](https://nacho9900.github.io/family-tree/#ramona-a
 
 También conviene leer los márgenes. En el [bautismo de José Fernando Galván de 1906](https://www.familysearch.org/ark:/61903/3:1:939D-KG5Y-8) se anotaron el nombre de su esposa, la localidad y la fecha de su boda de 1964. El [original de la ficha militar](https://www.familysearch.org/ark:/61903/3:1:3QHJ-SQ2P-2W41) permite corregir la provincia que proponía el índice automático.
 
+### De Saladillo a Irlanda
+
+El bautismo de un hermano de María Iver permite ubicar a su padre en el [condado de Westmeath](https://nacho9900.github.io/family-tree/#westmeath). La [partida de 1887](https://www.familysearch.org/ark:/61903/3:1:S3HT-6YN3-8G) aporta el oficio y el origen de Santiago Evers. Para buscar a una persona en **Cambiar centro**, probá con el apellido que figure en cualquiera de sus partidas, el nombre o el año. Las flechas recorren las coincidencias y Enter confirma la selección.
+
+Los anillos del mapa indican nacimientos de los que solo conocemos el país, la provincia o el condado. Se pueden consultar sin atribuir todos esos nacimientos a un mismo pueblo en el mapa de calor.
+
 ## Aportar un hallazgo
 
 Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, la fecha aproximada y la referencia pública al libro, folio o imagen. Evitá poner datos de personas vivas o copias de documentos de identidad en un issue público.

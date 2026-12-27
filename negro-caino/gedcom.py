@@ -25,7 +25,7 @@ def exportar(data, fuentes, filiaciones=(), oficios=None):
     ids = {p:f"@I{i}@" for i,p in enumerate(people,1)}
     refs = {k:f"@S{i}@" for i,k in enumerate(fuentes,1)}
     def event(level, tag, date, place, citations, kind=None):
-        line(level,tag)
+        line(level,tag,"Y" if tag=="DEAT" and not (date or place) else "")
         if kind:
             line(level+1,"TYPE",kind)
         if date:

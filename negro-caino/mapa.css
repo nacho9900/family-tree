@@ -22,6 +22,9 @@ body:has(#map.expanded){overflow:hidden}
 #heatKey{gap:9px;font-size:12px;font-variant-numeric:tabular-nums}
 #heatKey span{gap:4px}
 #heatKey i{width:15px;height:17px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+#atlasLegend .areaKey{font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:6px;border-left:1px solid var(--rule);padding-left:10px}
+.areaKey:before,#mapFacts .areaRow b:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;border:2px dashed #724779;background:#f9f2fb;vertical-align:middle}
+#mapFacts .areaRow b:before{margin-right:7px;vertical-align:-1px}
 #heatHelp{border:1px solid #94a59c;border-radius:50%;height:19px;width:19px;padding:0;font:italic bold 14px Georgia}
 .mapCredit{position:absolute;bottom:0;right:0;padding:2px 8px;background:#fffefaeb;border-radius:6px 0 0;font-size:11px}
 .mapCredit a{color:var(--ink)}
@@ -50,6 +53,11 @@ body:has(#map.expanded){overflow:hidden}
 #geocanvas .pin i{display:grid;place-items:center;background:#17483d;color:white;box-shadow:0 1px 4px #17342955;border:2.5px solid white;border-radius:50%;width:14px;height:14px;font:650 12px system-ui;transition:scale .12s}
 #geocanvas .pin.cluster i{width:27px;height:27px}
 #geocanvas .pin.active i{background:#9c3215;box-shadow:0 0 0 5px #9c321536}
+#geocanvas .pin.areaPin i{outline:2px dashed #724779;outline-offset:1px;box-shadow:0 0 0 4px #fffefaee}
+#geocanvas .pin.areaPin:not(.cluster) i{width:15px;height:15px;background:#f9f2fbd4;border-color:#f9f2fb}
+#geocanvas .pin.areaPin.active i{outline-color:#9c3215;box-shadow:0 0 0 4px #fffefa,0 0 0 8px #9c321536}
+#geocanvas .pin.countyPin{z-index:1}
+#geocanvas .pin.areaPin label{background:#613966;white-space:normal;text-align:center;width:max-content;max-width:min(235px,62vw)}
 #geocanvas .pin:hover i,#geocanvas .pin:focus-visible i{scale:1.22}
 #geocanvas .pin.active{z-index:1}
 #geocanvas .pin label{display:none;position:absolute;bottom:35px;white-space:nowrap;padding:6px 10px;background:var(--pine);border-radius:7px;color:white;font:550 12px/1.25 system-ui;box-shadow:var(--atlasShadow);pointer-events:none}
@@ -73,4 +81,8 @@ body:has(#map.expanded){overflow:hidden}
  .mapCredit{font-size:10px}
 }
 @media(max-width:700px){#map{height:calc(100dvh - 100px)}}
+@media(max-width:450px){
+ #atlasLegend{display:grid;grid-template-columns:auto auto auto}
+ #atlasLegend .areaKey{grid-column:1/4;grid-row:2;border:0;padding:0 0 0 3px}
+}
 @media(max-width:370px){.atlasBar button,.zones button{font-size:11px;padding:0 5px}#heatKey{gap:4px}#atlasLegend{gap:4px}}
