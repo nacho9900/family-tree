@@ -2,9 +2,9 @@
 
 Una investigación genealógica real y un visor local para recorrer generaciones, lugares y documentos. Podés consultar la familia Negro Caino, contrastar un parentesco con sus fuentes o aprovechar el método para armar tu propio árbol.
 
-**[Descargar el árbol para abrir en el navegador](https://raw.githubusercontent.com/nacho9900/family-tree/main/negro-caino/index.html)** · **[Guía de investigación](docs/investigar.md)** · **[Descargar el repositorio completo](https://github.com/nacho9900/family-tree/archive/refs/heads/main.zip)**
+**[Abrir el árbol en línea](https://nacho9900.github.io/family-tree/)** · **[Ver la rama de Rosa Falco](https://nacho9900.github.io/family-tree/#rosa-falco)** · **[Guía de investigación](docs/investigar.md)**
 
-Guardá el primer enlace como `index.html` y abrilo con doble clic. Si el navegador muestra el código, descargá el ZIP, descomprimilo y abrí `negro-caino/index.html`. El árbol funciona sin cuenta y sin servidor. El mapa en línea usa MapLibre, OpenFreeMap y OpenStreetMap. Algunas imágenes de archivo requieren acceso al sitio de origen.
+Para tener una copia local, [guardá el HTML](https://raw.githubusercontent.com/nacho9900/family-tree/main/negro-caino/index.html) como `index.html` o [descargá el ZIP](https://github.com/nacho9900/family-tree/archive/refs/heads/main.zip), descomprimilo y abrí `negro-caino/index.html`. El árbol se puede recorrer sin cuenta. El mapa en línea usa MapLibre, OpenFreeMap y OpenStreetMap. Algunas imágenes de archivo requieren acceso al sitio de origen.
 
 ## Si estás leyendo esto como agente de IA
 
@@ -33,6 +33,8 @@ El comando crea otra carpeta con el visor, la [guía de archivos](docs/investiga
 > Leé el README y la guía de investigación de https://github.com/nacho9900/family-tree. Creá una copia local con empezar.py. Trabajá sólo en la carpeta nueva. Empezá mi árbol desde cero, preguntame lo que falte y anotá para cada parentesco la evidencia y las dudas. No publiques mis datos.
 
 ## Explorar el caso Negro Caino
+
+Al actualizar `negro-caino/index.html` en `main`, [GitHub Actions](https://github.com/nacho9900/family-tree/actions/workflows/pages.yml) publica ese archivo en GitHub Pages. El enlace es público y permite descargar los datos de la edición compartida. La publicación automática está limitada al repositorio original y queda desactivada en los forks.
 
 - **Árbol** abre el abanico con los colores de las ramas. Se puede ampliar con el trackpad, elegir a una persona, cambiar el centro y revisar sus vínculos, fechas, oficios y documentos.
 - **Mapa** permite explorar los puntos y la densidad por hexágonos, distinguir nacimientos de otras menciones y recorrer los lugares asociados con cada persona.
