@@ -226,14 +226,15 @@ dialog .studyLabel{margin:20px 0 6px}
 <p>El nombre, el oficio y el pueblo coinciden. Para saber si la calle homenajea al bisabuelo de Ignacio, falta leer la ordenanza municipal que le dio nombre y sus fundamentos.</p><div data-refs="memFederal pasajeC"></div></article>
 <article><div class="label">Revistas · Genealogía de Entre Ríos</div><h3>Las pistas que llevan al libro parroquial</h3>
 <p>Las iniciales del índice llevaron al folio 461 del libro V de San Antonio de Padua de Concordia. La partida 727 confirma la boda de Horacio Caino y Corina Barrios en Villa Federal el 26 de septiembre de 1908. Queda por cotejar la boda de Barrios y Luna en el folio 199 del libro IV.</p><div data-refs="indHC matHC08 indBarL"></div>
-<p>El estudio de Carlos Fabián Romitti ubica el bautismo de Gotardo bajo el apellido Spinetti en 1897, diez años antes de la boda de su madre con Abraham Rodríguez. La paternidad sigue en estudio. La transcripción de Martínez Vivot permite contrastar el bautismo de Liborio de 1818.</p><div data-refs="romNog romAbr romLib romCor vivot1818 confGodoy"></div></article>
+<p>El estudio de Carlos Fabián Romitti ubica el bautismo de Gotardo bajo el apellido Spinetti en 1897, diez años antes de la boda de su madre con Abraham Rodríguez. El acta civil de 1925 confirma que Gotardo era hijo de Abraham y Clara. La transcripción de Martínez Vivot permite contrastar el bautismo de Liborio de 1818.</p><div data-refs="gallay25 romNog romAbr romLib romCor vivot1818 confGodoy"></div></article>
 <article><div class="label">Hemeroteca de Entre Ríos · Consulta pendiente</div><h3>El Diario de Paraná</h3>
 <p>El fondo del Archivo General abarca 1915–1980. Queda comprobar si conserva los ejemplares de los días siguientes a los fallecimientos de Horacio y Eduardo.</p><div data-refs="diarioER defHC63 defEdu67 mhC"></div>
 <details><summary>Consulta para el archivo provincial · Sin enviar</summary><p>Hola, estoy reconstruyendo la historia de la familia Caino de Federal y Nogoyá. ¿Podrían indicarme si en El Diario de Paraná hay avisos fúnebres o noticias de las localidades que mencionen a Horacio Caino entre el 15 y el 18 de febrero de 1963 o a Ignacio Eduardo Caino, también llamado Eduardo Ignacio, entre el 18 y el 25 de septiembre de 1967? Falleció en Nogoyá. Su familia recuerda un accidente. También podrían aparecer como Caíno. Me servirían la fecha, la página y, si fuera posible, una fotografía del recorte. Muchas gracias.</p></details></article></div>
 <div id="notes" hidden>
 <article><div class="label">Historias de familia · Europa y Argentina</div><h3>Tres recorridos en el mapa</h3>
 <p>El 27 de diciembre de 1860, Pierre François Gallay y Marie Rose Paccot se casaron en Vinzier. Apenas 24 días más tarde salieron de Burdeos. El nombre de Pedro Francisco y las fechas de la travesía apuntan al <i>Galilée</i>, que naufragó frente a Montevideo.</p>
-<button class="link" data-route="pierreFG">Seguir a Pierre François Gallay →</button><div data-refs="sabFS sabSavoie sabBarco"></div>
+<button class="link" data-route="pierreFG">Seguir a Pierre François Gallay →</button><div data-refs="vinzier60 sabSavoie sabBarco"></div>
+<p>En Colón bautizaron a su hijo Pedro Mauricio en 1870. En Nogoyá, al inscribir a su hija <button class="link" data-person="carolinaG">Carolina</button> en 1899, el escribiente anotó Galay y el padre firmó Gallay. En el bautismo se lee Galai. Años más tarde, en su boda con Gotardo Rodríguez, Carolina firmó el apellido igual que su padre.</p><div data-refs="gallay70 gallay92 gallay99 galai00 gallay25"></div>
 <p>En 1869, el registro de emigración del Valais anotó a Peter Mangisch, sastre, y a Carolina Heinzmann. El censo de Santa Fe de ese año ubica a Pedro y Carolina en Río Salado. Coinciden las edades, el origen suizo y el oficio de Pedro.</p>
 <button class="link" data-route="pedroM">Seguir a Pedro Mangisch →</button><div data-refs="visp14 suCenso"></div>
 <p>Giuseppe Negro nació en la casa 623 de Vergne, en una familia de agricultores. En su pasaporte quedó el sello del desembarco en Buenos Aires. Ocho años después, José y Juana se casaron en La Carlota.</p>
@@ -851,7 +852,7 @@ document.addEventListener('click',e=>{
 modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
 %%MAPA%%
 const storyHashes=new Map([['#historia-gladys','historiaGladys'],['#irlanda','historiaIrlanda'],['#boda-evers','bodaEvers'],['#historia-sara','historiaSara']]);
-const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...Array.from(storyHashes.keys(),h=>[h,h==='#historia-sara'?'sara':'gladys']),['#sara-zarate','sara']]);
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...Array.from(storyHashes.keys(),h=>[h,h==='#historia-sara'?'sara':'gladys']),['#sara-zarate','sara'],['#carolina-gallay','carolinaG']]);
 function visitStory(){
  if(location.hash==='#westmeath'){
   const county=places.find(p=>p.area==='Condado'&&p.name.startsWith('Westmeath'));

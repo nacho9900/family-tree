@@ -101,13 +101,13 @@ def compilar(datos, documentos, lugares, enlaces, oficios):
         texto='–'.join(anios)
         if fecha.startswith('ABT '):texto='c. '+texto
         if fecha.startswith('BEF '):texto='antes de '+texto
-        probable=tipo=='BIRT' and k in ('juana','pedroM','carolinaH','estH','johannZ','rosePacot')
+        probable=tipo=='BIRT' and k in ('juana','pedroM','carolinaH','estH','johannZ')
         titulo=TITULOS.get(tipo,tipo)
         if ceremonia:titulo+=' '+ceremonia.lower()
         if tipo=='CENS' and nombre=='San Jerónimo Norte':titulo='Censo · zona aproximada'
         if nombre in ('Pampayasta','Cerro Famatina'):titulo+=' · zona aproximada'
         if tipo=='EMIG' and nombre=='Visperterminen':titulo='Comuna de origen'
-        if tipo=='DEAT' and k=='carolinaH':titulo='Defunción según la familia'
+        if tipo=='DEAT' and k in ('carolinaH','carolinaG'):titulo='Defunción según la familia'
         label=titulo+(' probable' if probable else '')+(' · '+texto if texto else '')
         orden=int(anios[0]) if anios else (0 if tipo=='BIRT' else 9999)
         registrar(nombre,k,label,orden,refs,nace=tipo=='BIRT')

@@ -51,10 +51,6 @@ def _fecha(evento):
 _BAUTISMOS = {
     'victorianaS': (('1883', '1884'), 'mhLei',
         'El árbol sitúa el bautismo en Nogoyá el 16 dic 1883 y el nacimiento en 1884. Revisar el libro de Nuestra Señora del Carmen.'),
-    'carolinaG': (('7 de enero', '24 de diciembre', '1900'), 'mhGal',
-        'El bautismo figura el 7 ene 1900 y el nacimiento el 24 dic del mismo año. Cotejar ambos asientos en Nogoyá.'),
-    'mauricioG': (('10 de mayo', '19 de septiembre', '1870'), 'mhGal mhHijosG',
-        'La cristianización del 10 may 1870 precede al nacimiento del 19 sep. El bautismo del 5 oct sí concuerda con ese nacimiento.'),
 }
 
 _GRUPOS = [
@@ -121,8 +117,8 @@ def controlar(data, fuentes):
             if boda and hijo[1] < boda[0]:
                 texto = f'El nacimiento ({_fecha(hijo)}) precede a la boda registrada ({_fecha(boda)}). Revisar las anotaciones marginales.'
                 if h == 'gotardo' and padres == ['abrahamR', 'claraS']:
-                    texto += ' El bautismo citado identifica a Clara Spinetti. La paternidad de Abraham sigue pendiente.'
-                agregar(('boda', h), h, 'Nacimiento anterior a la boda', texto, hijo[2], boda[2])
+                    texto += ' El bautismo citado identifica a Clara Spinetti. El acta civil de Gotardo de 1925 nombra a Abraham Rodríguez y Clara Spinetti como padres.'
+                agregar(('boda', h), h, 'Nacimiento anterior a la boda', texto, hijo[2], boda[2], familia.get('fuentes', []))
             for k in padres:
                 progenitor = nac[k]
                 if progenitor and _edad(progenitor[0], hijo[1]) < 14:

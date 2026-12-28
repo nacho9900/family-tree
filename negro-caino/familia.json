@@ -49,6 +49,8 @@
       "marieM",
       "jacquesP",
       "claudineB",
+      "jeanDutruel",
+      "francoiseGurnel",
       "antonH2",
       "katharinaG",
       "johannZ",
@@ -2446,8 +2448,12 @@
       "nombre": "Gotardo Secundino Rodríguez",
       "rol": "Tatarabuelo de Ignacio",
       "fecha": "1897 – †",
-      "nota": "El bautismo citado por Romitti da el apellido materno Spinetti. En la vida adulta usó Rodríguez. La ficha familiar indica que murió en Nogoyá, sin precisar la fecha.",
+      "nota": "Romitti lo encontró bautizado como Spinetti. En 1925 se casó con Carolina Gallay como Gotardo Secundino Rodríguez. El acta lo identifica como hijo de Abraham Rodríguez y Clara Spinetti y viudo de Adela Humberta Barbaccia. La familia sitúa su muerte en Nogoyá.",
       "fuentes": [
+        "gallay25",
+        "galai00",
+        "pedroRod26",
+        "pedroRod85",
         "mhRod",
         "romNog"
       ],
@@ -2492,18 +2498,33 @@
         ],
         [
           "18 nov 1907",
-          "La boda de Abraham y Clara",
-          "Gotardo tenía diez años cuando se casaron. Para verificar la paternidad hay que cotejar su partida de nacimiento, las notas marginales y la boda del propio Gotardo.",
+          "Matrimonio de sus padres",
+          "Gotardo tenía diez años cuando Abraham Rodríguez y Clara Spinetti se casaron.",
           "romNog"
+        ],
+        [
+          "24 abr 1925",
+          "Casamiento civil con Carolina Gallay",
+          "El novio era peluquero y vecino de Nogoyá. La boda religiosa se registró al día siguiente.",
+          "gallay25",
+          "galai00"
+        ],
+        [
+          "23 feb 1926",
+          "Nacimiento de Pedro Alberto Secundino",
+          "El índice identifica a los padres y los abuelos.",
+          "pedroRod26"
         ]
       ]
     },
     "abrahamR": {
       "nombre": "José Abraham Rodríguez",
-      "rol": "Padre atribuido a Gotardo",
+      "rol": "Padre de Gotardo",
       "fecha": "n. 1855",
-      "nota": "En la reconstrucción de Romitti nació en Victoria. La boda con Clara Spinetti es posterior al nacimiento de Gotardo. El enlace paterno sigue pendiente de una partida que los nombre a ambos.",
+      "nota": "Según Romitti nació en Victoria. El matrimonio civil de Gotardo lo nombra como padre junto a Clara Spinetti. Ambos reaparecen como abuelos de Pedro en 1926.",
       "fuentes": [
+        "gallay25",
+        "pedroRod26",
         "mhRod",
         "romAbr",
         "romNog"
@@ -2554,6 +2575,12 @@
           "El estudio registra a Abraham y Clara como viudos. Allí Abraham figura con 46 años, aunque la fecha del bautismo indica que habría tenido 52.",
           "romNog",
           "romAbr"
+        ],
+        [
+          "24 abr 1925",
+          "Boda de su hijo en Nogoyá",
+          "En la partida figura como Abraham Rodríguez, argentino y jubilado.",
+          "gallay25"
         ]
       ]
     },
@@ -2561,8 +2588,10 @@
       "nombre": "Clara Spinetti",
       "rol": "Madre de Gotardo",
       "fecha": "n. 1872",
-      "nota": "La ficha familiar indica «Mugo, Tessin», en Suiza. Sus padres aparecen vinculados a Muggio, en el mismo cantón. Falta el registro suizo para confirmar la localidad exacta de Clara.",
+      "nota": "La familia la sitúa en el Tesino y el bautismo de Gotardo citado por Romitti la describe como suiza. En la boda civil de su hijo en 1925 figura como italiana. Falta su partida para precisar el lugar de nacimiento.",
       "fuentes": [
+        "gallay25",
+        "pedroRod26",
         "mhRod",
         "romNog"
       ],
@@ -2588,6 +2617,12 @@
           "Matrimonio con Abraham",
           "La edad de 35 años es compatible con 1872. El nombre materno se lee en la publicación como Filomena Cereguetti.",
           "romNog"
+        ],
+        [
+          "24 abr 1925",
+          "Boda de su hijo en Nogoyá",
+          "Figura como madre de Gotardo junto a Abraham Rodríguez.",
+          "gallay25"
         ]
       ]
     },
@@ -2962,20 +2997,35 @@
       "breve": "Josefa Espíndola"
     },
     "carolinaG": {
-      "nombre": "Carolina Galai",
+      "nombre": "Carolina Gallay",
       "rol": "Tatarabuela de Ignacio",
-      "fecha": "c. 1900 · en revisión",
+      "fecha": "n. 1899",
       "fuentes": [
+        "gallay99",
+        "galai00",
+        "gallay25",
+        "pedroRod26",
+        "pedroRod85",
         "mhGal"
       ],
-      "nota": "La ficha de Carolina dice Galai y la de su padre Gallay. El nacimiento del 24 de diciembre de 1900 y el bautismo del 7 de enero de 1900 en Nuestra Señora del Carmen de Nogoyá están en orden inverso. Hasta revisar los originales, el nacimiento se estima hacia 1900 en Entre Ríos. Se desconoce la fecha de su muerte.",
+      "nota": "Hija de Pedro Mauricio Gallay y Albertina Mangisch. Una nota al margen de su bautismo la identifica por el nombre de su esposo, Gotardo Rodríguez. El árbol familiar sitúa su muerte en Nogoyá, sin fecha.",
       "eventos": [
         [
           "BIRT",
-          "ABT 1900",
-          "Entre Ríos, Argentina",
+          "26 DEC 1899",
+          "Nogoyá, Entre Ríos, Argentina",
           [
-            "mhGal"
+            "gallay99",
+            "galai00",
+            "gallay25"
+          ]
+        ],
+        [
+          "BAPM",
+          "7 JAN 1900",
+          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "galai00"
           ]
         ],
         [
@@ -2989,35 +3039,65 @@
       ],
       "hechos": [
         [
-          "Hacia 1900",
-          "Nacimiento",
-          "Entre Ríos, Argentina",
-          "mhGal"
+          "26 dic 1899",
+          "Nacimiento en Nogoyá",
+          "Nació al mediodía. Al día siguiente su padre la inscribió y dio los nombres de sus cuatro abuelos.",
+          "gallay99"
         ],
         [
-          "Hacia 1900",
-          "Bautismo en Nogoyá",
-          "La fecha del bautismo requiere cotejo con el libro parroquial.",
-          "mhGal"
+          "7 ene 1900",
+          "Bautismo en Nuestra Señora del Carmen",
+          "El párroco escribió Galai y consignó que había nacido el 26 de diciembre del año anterior.",
+          "galai00"
+        ],
+        [
+          "24 abr 1925",
+          "Casamiento civil con Gotardo Secundino Rodríguez",
+          "Se casaron en Nogoyá. Ella tenía 25 años y él, 27. Los dos firmaron el acta 47.",
+          "gallay25"
+        ],
+        [
+          "25 abr 1925",
+          "Casamiento religioso",
+          "La nota en el margen del bautismo registra la boda en la misma parroquia.",
+          "galai00"
+        ],
+        [
+          "23 feb 1926",
+          "Nacimiento de su hijo Pedro",
+          "El índice del nacimiento y el acta de defunción de Pedro Alberto Secundino Rodríguez nombran a su madre como Carolina Gallay.",
+          "pedroRod26",
+          "pedroRod85"
         ],
         [
           "Sin fecha",
-          "Fallecimiento",
-          "Nogoyá, Entre Ríos, Argentina",
+          "Fallecimiento según la familia",
+          "Nogoyá, Entre Ríos, Argentina.",
           "mhGal"
         ]
-      ]
+      ],
+      "variantes": [
+        "Carolina /Galai/",
+        "Carolina /Galay/",
+        "Carolina /Galay/ Manghis"
+      ],
+      "nota_nombre": "Carolina firmó Gallay en su casamiento, igual que su padre al inscribirla en 1899. En el cuerpo del acta de nacimiento dice Galay y en el bautismo, Galai."
     },
     "mauricioG": {
       "nombre": "Pedro Mauricio Gallay",
-      "rol": "Padre de Carolina Galai",
+      "rol": "Padre de Carolina Gallay",
       "fecha": "n. 1870",
       "fuentes": [
+        "gallay70",
+        "gallay92",
+        "gallay99",
+        "gallay25",
+        "galai00",
         "mhGal",
         "sabFS",
         "mhHijosG"
       ],
-      "nota": "MyHeritage da el 19 de septiembre de 1870 como nacimiento y el 5 de octubre como bautismo. También registra una cristianización el 10 de mayo de 1870, anterior al nacimiento atribuido. Conviene cotejar los asientos antes de combinar las fechas.",
+      "nota": "El bautismo da la fecha de nacimiento y los nombres de sus padres franceses. Su matrimonio dice que era natural de Colón. En los registros civiles de 1899 y 1925 figura como francés. Firmó Gallay al inscribir a su hija Carolina en Nogoyá.",
       "breve": "Pedro M. Gallay",
       "eventos": [
         [
@@ -3025,7 +3105,8 @@
           "19 SEP 1870",
           "Colón, Entre Ríos, Argentina",
           [
-            "mhGal"
+            "gallay70",
+            "gallay92"
           ]
         ],
         [
@@ -3033,38 +3114,51 @@
           "5 OCT 1870",
           "Santos Justo y Pastor, Colón, Entre Ríos, Argentina",
           [
-            "mhGal",
-            "mhHijosG"
+            "gallay70"
           ]
         ]
       ],
       "hechos": [
         [
           "19 sep 1870",
-          "Nacimiento",
-          "Colón, Entre Ríos, Argentina",
-          "mhGal"
+          "Nacimiento en Colón",
+          "El bautismo da el día y el matrimonio precisa la localidad.",
+          "gallay70",
+          "gallay92"
         ],
         [
           "5 oct 1870",
-          "Bautismo atribuido en Santos Justo y Pastor",
-          "La ficha familiar también menciona el 10 de mayo de 1870, fecha anterior al nacimiento atribuido.",
-          "mhGal",
-          "mhHijosG"
+          "Bautismo en Santos Justo y Pastor",
+          "Hijo de Pedro Gallay y María Pacot, ambos naturales de Francia.",
+          "gallay70"
         ],
         [
           "5 mar 1892",
           "Matrimonio con Albertina Mangisch",
-          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina. Fecha según el árbol familiar.",
-          "mhGal"
+          "En Nuestra Señora del Carmen de Nogoyá. Tenían 21 y 23 años.",
+          "gallay92"
+        ],
+        [
+          "27 dic 1899",
+          "Inscripción de Carolina",
+          "Declaró el nacimiento de su hija y firmó Pedro Mauricio Gallay.",
+          "gallay99"
         ]
+      ],
+      "variantes": [
+        "Pedro Mauricio /Galay/",
+        "Pedro Mauricio /Galai/"
       ]
     },
     "albertinaM": {
       "nombre": "Albertina Mangisch",
-      "rol": "Madre de Carolina Galai",
+      "rol": "Madre de Carolina Gallay",
       "fecha": "n. 1869",
       "fuentes": [
+        "gallay92",
+        "gallay99",
+        "gallay25",
+        "galai00",
         "mhGal",
         "visp14",
         "suMH",
@@ -3079,7 +3173,8 @@
           [
             "mhGal",
             "suMH",
-            "visp14"
+            "visp14",
+            "gallay92"
           ]
         ],
         [
@@ -3108,9 +3203,21 @@
         [
           "5 mar 1892",
           "Matrimonio con Pedro Mauricio Gallay",
-          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina. Fecha según el árbol familiar.",
-          "mhGal"
+          "En Nogoyá figura como Alvertina Mangisch, suiza e hija de Pedro Mangisch y Carolina Heinzmann.",
+          "gallay92"
+        ],
+        [
+          "26 dic 1899",
+          "Nacimiento de Carolina",
+          "En el registro civil aparece como Albertina Manghis. En el bautismo de su hija se lee Manguis.",
+          "gallay99",
+          "galai00"
         ]
+      ],
+      "variantes": [
+        "Alvertina /Mangisch/",
+        "Albertina /Manghis/",
+        "Albertina /Manguis/"
       ]
     },
     "pierreFG": {
@@ -3118,6 +3225,10 @@
       "rol": "Padre de Pedro Mauricio Gallay",
       "fecha": "1821 – 1902",
       "fuentes": [
+        "forclaz21",
+        "vinzier60",
+        "gallay70",
+        "gallay92",
         "mhGal",
         "sabCentro",
         "sabFS",
@@ -3134,8 +3245,8 @@
           "14 FEB 1821",
           "La Forclaz, Haute-Savoie, Francia",
           [
-            "sabFS",
-            "sabCentro"
+            "forclaz21",
+            "vinzier60"
           ]
         ],
         [
@@ -3170,15 +3281,14 @@
         [
           "14 feb 1821",
           "Nacimiento en La Forclaz",
-          "FamilySearch identifica a sus padres como Pierre Gallay y Marie Bouvet.",
-          "sabFS",
-          "sabBouvet"
+          "El registro identifica a Pierre Gallay y Marie Bouvet como sus padres.",
+          "forclaz21"
         ],
         [
           "27 dic 1860",
           "Boda en Vinzier",
-          "Pierre François y Marie Rose se casaron 24 días antes de zarpar, según las fechas de FamilySearch y de la asociación saboyana.",
-          "sabFS",
+          "El acta de Saint-Pierre identifica a los dos contrayentes y a sus cuatro padres. Faltaban 24 días para la partida de Burdeos.",
+          "vinzier60",
           "sabSavoie"
         ],
         [
@@ -3204,10 +3314,11 @@
         ],
         [
           "1862–1870",
-          "Cinco hijos",
-          "FamilySearch registra a María Verónica, Francisco, María Filomena, Luis Alfredo y Pedro Mauricio. El árbol familiar sitúa el nacimiento de Pedro en Colón.",
+          "Cinco hijos en el árbol familiar",
+          "FamilySearch enumera a María Verónica, Francisco, María Filomena, Luis Alfredo y Pedro Mauricio. El bautismo de Pedro Mauricio consta en Colón.",
           "sabFS",
-          "mhGal"
+          "gallay70",
+          "gallay92"
         ],
         [
           "22 sep 1902",
@@ -3218,7 +3329,8 @@
         ]
       ],
       "variantes": [
-        "Pedro Francisco /Gallay/"
+        "Pedro Francisco /Gallay/",
+        "Pedro /Gallay/"
       ]
     },
     "rosePacot": {
@@ -3226,6 +3338,10 @@
       "rol": "Madre de Pedro Mauricio Gallay",
       "fecha": "1827 – 1907",
       "fuentes": [
+        "vinzier27",
+        "vinzier60",
+        "gallay70",
+        "gallay92",
         "mhGal",
         "sabCentro",
         "sabFS",
@@ -3234,16 +3350,23 @@
         "sabVernaz",
         "sabVinzier"
       ],
-      "nota": "El Centro Saboyano, Savoie-Argentine y Geneanet apuntan a Vinzier. El árbol familiar dice La Forclaz y escribe Pacot. El día y el mes proceden de esa ficha y falta leer la partida de Vinzier.",
+      "nota": "Nació en Vinzier, hija de André Paccot y Jeanne Dutruel. La Forclaz era la localidad de su marido. En los registros argentinos de su hijo Pedro Mauricio aparece como María Pacot y María Rosa Pacot.",
       "eventos": [
         [
           "BIRT",
           "13 FEB 1827",
           "Vinzier, Haute-Savoie, Francia",
           [
-            "mhGal",
-            "sabCentro",
-            "sabVinzier"
+            "vinzier27",
+            "vinzier60"
+          ]
+        ],
+        [
+          "BAPM",
+          "14 FEB 1827",
+          "Vinzier, Haute-Savoie, Francia",
+          [
+            "vinzier27"
           ]
         ],
         [
@@ -3276,18 +3399,16 @@
       ],
       "hechos": [
         [
-          "13 feb 1827",
-          "Nacimiento atribuido a Vinzier",
-          "La pareja aparece en las dos entradas del Centro Saboyano. Allí se distingue su pueblo del de su marido.",
-          "sabCentro",
-          "mhGal",
-          "sabVinzier"
+          "13–14 feb 1827",
+          "Nacimiento y bautismo en Vinzier",
+          "Nació al atardecer del día 13 y fue bautizada al día siguiente. El acta identifica a su madre como Jeanne Dutruel.",
+          "vinzier27"
         ],
         [
           "27 dic 1860",
           "Boda en Vinzier",
-          "Pierre François y Marie Rose se casaron 24 días antes de zarpar, según las fechas de FamilySearch y de la asociación saboyana.",
-          "sabFS",
+          "El acta de Saint-Pierre identifica a los dos contrayentes y a sus cuatro padres. Faltaban 24 días para la partida de Burdeos.",
+          "vinzier60",
           "sabSavoie"
         ],
         [
@@ -3313,10 +3434,11 @@
         ],
         [
           "1862–1870",
-          "Cinco hijos",
-          "FamilySearch registra a María Verónica, Francisco, María Filomena, Luis Alfredo y Pedro Mauricio. El árbol familiar sitúa el nacimiento de Pedro en Colón.",
+          "Cinco hijos en el árbol familiar",
+          "FamilySearch enumera a María Verónica, Francisco, María Filomena, Luis Alfredo y Pedro Mauricio. El bautismo de Pedro Mauricio consta en Colón.",
           "sabFS",
-          "mhGal"
+          "gallay70",
+          "gallay92"
         ],
         [
           "15 jul 1907",
@@ -3328,7 +3450,9 @@
       ],
       "variantes": [
         "Maríe Rose /Pacot/",
-        "María Rosa /Paccot/"
+        "María Rosa /Paccot/",
+        "María Rosa /Pacot/",
+        "María /Pacot/"
       ]
     },
     "pedroM": {
@@ -3340,7 +3464,9 @@
         "visp14",
         "suCenso",
         "suMH",
-        "mhPeter"
+        "mhPeter",
+        "gallay92",
+        "gallay99"
       ],
       "nota": "En Suiza aparece como Peter y en Santa Fe como Pedro. Los dos registros coinciden en su oficio de sastre. La niña de 1868 del registro de Valais podría llamarse Christina o Ernestina. Falta identificarla y aclarar su relación con los dos hijos que el árbol sitúa en 1867. Lugar natal probable según los árboles suizos. La fuente cantonal indica la comuna de origen.",
       "eventos": [
@@ -3428,7 +3554,9 @@
         "suCenso",
         "suMH",
         "mhAnton",
-        "mhPeter"
+        "mhPeter",
+        "gallay92",
+        "gallay99"
       ],
       "nota": "La comuna de origen que figura en el registro de emigración es Visperterminen. Los árboles suizos la sitúan allí al nacer. El nombre de la niña de 1868 se podría leer Christina o Ernestina. Los dos hijos que el árbol familiar sitúa en 1867 se mantienen separados.",
       "eventos": [
@@ -3514,7 +3642,9 @@
       "fecha": "1793 – 1849",
       "fuentes": [
         "mhGal",
-        "sabBouvet"
+        "sabBouvet",
+        "forclaz21",
+        "vinzier60"
       ],
       "nota": "El día del nacimiento procede de MyHeritage. Jacques Gallay aporta el año de muerte.",
       "eventos": [
@@ -3563,7 +3693,9 @@
       "fecha": "1795 – 1845",
       "fuentes": [
         "mhGal",
-        "sabBouvet"
+        "sabBouvet",
+        "forclaz21",
+        "vinzier60"
       ],
       "nota": "Hija de François Bouvet y Marie Morel. En la ficha de Jacques Gallay aparecen seis hijos de su matrimonio con Pierre.",
       "eventos": [
@@ -3606,26 +3738,122 @@
       ]
     },
     "andreP": {
-      "nombre": "Andre Paccot",
-      "rol": "Padre de Maríe Rose Pacot",
-      "fecha": "Sin fechas",
+      "nombre": "André Paccot",
+      "rol": "Padre de Marie Rose Paccot",
+      "fecha": "1788 – antes de 1854",
       "fuentes": [
+        "feternes11",
+        "vinzier27",
+        "dutruel54",
+        "vinzier60",
         "mhGal",
         "sabCentro",
         "sabVinzier"
       ],
-      "nota": "El árbol familiar identifica a André Paccot y Anne Marie Dutreuil como padres. El Centro Saboyano da la grafía Dutruel. La posible pareja de Vinzier de 1811 lleva el nombre Jeanne, por lo que falta cotejar la filiación en 1827."
+      "nota": "En su matrimonio constan el día de nacimiento y los nombres de sus padres, Jacques Paccot y Claudine Baud. Su esposa ya era viuda al morir en 1854.",
+      "eventos": [
+        [
+          "BIRT",
+          "26 APR 1788",
+          "",
+          [
+            "feternes11"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 3 APR 1854",
+          "",
+          [
+            "dutruel54"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 abr 1788",
+          "Nacimiento",
+          "Fecha indicada en su matrimonio.",
+          "feternes11"
+        ],
+        [
+          "29 sep 1811",
+          "Casamiento en Féternes",
+          "André firmó Paccot. Su padre Jacques lo acompañó.",
+          "feternes11"
+        ],
+        [
+          "13 feb 1827",
+          "Nacimiento de Marie Rose",
+          "El bautismo de Vinzier nombra a la pareja.",
+          "vinzier27"
+        ]
+      ]
     },
     "anneD": {
-      "nombre": "Anne Marie Dutreuil",
-      "rol": "Madre de Maríe Rose Pacot",
-      "fecha": "Sin fechas",
+      "nombre": "Jeanne Dutruel",
+      "rol": "Madre de Marie Rose Paccot",
+      "fecha": "c. 1796 – 1854",
       "fuentes": [
+        "feternes11",
+        "vinzier27",
+        "dutruel54",
+        "vinzier60",
         "mhGal",
         "sabCentro",
         "sabVinzier"
       ],
-      "nota": "El árbol familiar identifica a André Paccot y Anne Marie Dutreuil como padres. El Centro Saboyano da la grafía Dutruel. La posible pareja de Vinzier de 1811 lleva el nombre Jeanne, por lo que falta cotejar la filiación en 1827."
+      "nota": "El bautismo y el matrimonio de su hija Marie Rose la llaman Jeanne Dutruel. La boda y la defunción de Jeanne la identifican como hija de Jean Dutruel y Françoise Gurnel. La ficha familiar le atribuía por error los nombres Anne Marie.",
+      "variantes": [
+        "Jeanne /Dutreuil/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1796",
+          "Féternes, Haute-Savoie, Francia",
+          [
+            "feternes11",
+            "dutruel54"
+          ]
+        ],
+        [
+          "DEAT",
+          "3 APR 1854",
+          "Vinzier, Haute-Savoie, Francia",
+          [
+            "dutruel54"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "Hacia 1796",
+          "Nacimiento en Féternes",
+          "Lugar documentado. El año se estima por las edades declaradas en la boda y la defunción.",
+          "feternes11",
+          "dutruel54"
+        ],
+        [
+          "29 sep 1811",
+          "Matrimonio con André Paccot",
+          "Su madre, Françoise Gurnel, la acompañó en Féternes. Su padre ya había fallecido.",
+          "feternes11"
+        ],
+        [
+          "13 feb 1827",
+          "Nacimiento de Marie Rose en Vinzier",
+          "El asiento y la boda de su hija en 1860 coinciden en el nombre de la madre.",
+          "vinzier27",
+          "vinzier60"
+        ],
+        [
+          "3 abr 1854",
+          "Fallecimiento en Vinzier",
+          "Murió en la casa Paccot a los 57 años, viuda de André.",
+          "dutruel54"
+        ]
+      ]
     },
     "antonH": {
       "nombre": "Anton Heinzmann",
@@ -3816,12 +4044,13 @@
     },
     "jacquesP": {
       "nombre": "Jacques Paccot",
-      "rol": "Padre de Andre Paccot",
+      "rol": "Padre de André Paccot",
       "fecha": "1752 – 1819",
       "fuentes": [
+        "feternes11",
         "mhGal"
       ],
-      "nota": "El parentesco figura en el árbol Negro Caino. Queda pendiente cotejarlo con los registros originales.",
+      "nota": "Acompañó a su hijo André en su boda con Jeanne Dutruel en Féternes en 1811. Sus propias fechas proceden del árbol familiar.",
       "eventos": [
         [
           "BIRT",
@@ -3857,12 +4086,13 @@
     },
     "claudineB": {
       "nombre": "Claudine Baud",
-      "rol": "Madre de Andre Paccot",
+      "rol": "Madre de André Paccot",
       "fecha": "n. 1748",
       "fuentes": [
+        "feternes11",
         "mhGal"
       ],
-      "nota": "El parentesco figura en el árbol Negro Caino. Queda pendiente cotejarlo con los registros originales.",
+      "nota": "El matrimonio de André con Jeanne Dutruel en 1811 la nombra como madre del novio y dice que ya había fallecido. La fecha de nacimiento procede del árbol familiar.",
       "eventos": [
         [
           "BIRT",
@@ -3870,6 +4100,14 @@
           "",
           [
             "mhGal"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 29 SEP 1811",
+          "",
+          [
+            "feternes11"
           ]
         ]
       ],
@@ -4811,23 +5049,50 @@
       ]
     },
     "pedroR": {
-      "nombre": "Pedro Alberto Secundino Rodriguez",
+      "nombre": "Pedro Alberto Secundino Rodríguez",
       "rol": "Bisabuelo materno de Ignacio",
-      "fecha": "n. 1926",
+      "fecha": "1926 – 1985",
       "fuentes": [
+        "pedroRod26",
+        "pedroRod85",
         "mhInes",
         "testimonioDirecto"
       ],
-      "nota": "Nacido en Nogoyá según el árbol. Ignacio confirmó que Pedro es el padre de Inés Carolina. El árbol lo vincula con Juana Inés Simona Leiva.",
-      "breve": "Pedro A. Rodriguez",
+      "nota": "Hijo de Gotardo Secundino Rodríguez y Carolina Gallay. La partida de defunción confirma la fecha de nacimiento del índice civil de Nogoyá. Ignacio confirmó que Pedro y Juana Inés Simona Leiva son los padres de Inés Carolina.",
+      "breve": "Pedro A. Rodríguez",
       "eventos": [
         [
           "BIRT",
           "23 FEB 1926",
           "Nogoyá, Entre Ríos, Argentina",
           [
+            "pedroRod26",
+            "pedroRod85",
             "mhInes"
           ]
+        ],
+        [
+          "DEAT",
+          "16 MAY 1985",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "pedroRod85"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "23 feb 1926",
+          "Nacimiento en Nogoyá",
+          "El índice del acta 48 identifica a sus padres y a sus cuatro abuelos.",
+          "pedroRod26",
+          "pedroRod85"
+        ],
+        [
+          "16 may 1985",
+          "Fallecimiento en Nogoyá",
+          "Tenía 59 años. El acta 75 confirma que nació en la misma ciudad.",
+          "pedroRod85"
         ]
       ]
     },
@@ -8968,11 +9233,12 @@
     },
     "arGall1896": {
       "nombre": "Juan Toribio Gallay",
-      "rol": "Hermano de Carolina Galai",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
+        "gallay25",
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El árbol lo incluye entre los hermanos de Carolina. En el casamiento de ella figura un testigo de 29 años como Toribio Juan Gallay que firma Juan Toribio Gallay.",
       "fecha": "n. 1896",
       "eventos": [
         [
@@ -8987,11 +9253,11 @@
     },
     "arGall1898": {
       "nombre": "Juana Gallay",
-      "rol": "Hermana de Carolina Galai",
+      "rol": "Hermana de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1898",
       "eventos": [
         [
@@ -9006,11 +9272,11 @@
     },
     "arGall1902": {
       "nombre": "Pedro Mauricio Gallay",
-      "rol": "Hermano de Carolina Galai",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1902",
       "eventos": [
         [
@@ -9025,11 +9291,11 @@
     },
     "arGall1904": {
       "nombre": "Francisco Gallais",
-      "rol": "Hermano de Carolina Galai",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1904",
       "eventos": [
         [
@@ -9044,11 +9310,11 @@
     },
     "arGall1907": {
       "nombre": "Ángel Eugenio Gallay",
-      "rol": "Hermano de Carolina Galai",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1907",
       "eventos": [
         [
@@ -9063,11 +9329,11 @@
     },
     "arGall1910": {
       "nombre": "Juan Carlos Gallay",
-      "rol": "Hermano de Carolina Galai",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1910",
       "eventos": [
         [
@@ -9082,11 +9348,11 @@
     },
     "arGall1913": {
       "nombre": "Ana Delia Gallay",
-      "rol": "Hermana de Carolina Galai",
+      "rol": "Hermana de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
+      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Gallay.",
       "fecha": "n. 1913",
       "eventos": [
         [
@@ -9100,17 +9366,21 @@
       ]
     },
     "arGallJose": {
-      "nombre": "José Constantino Galais",
-      "rol": "Hermano de Carolina Galai",
+      "nombre": "José Constantino Gallay",
+      "rol": "Hermano de Carolina Gallay",
       "fuentes": [
+        "gallay25",
         "mhHijosG"
       ],
-      "nota": "El perfil de Pedro Mauricio lo incluye entre sus hijos, junto a Carolina Galai.",
-      "fecha": "Sin fecha"
+      "nota": "El árbol familiar lo registra como Galais. En la boda de Carolina aparece un José Constantino Gallay, agricultor de 31 años. La identificación como su hermano se apoya en el nombre y el árbol familiar.",
+      "fecha": "Sin fecha",
+      "variantes": [
+        "José Constantino /Galais/"
+      ]
     },
     "arPedroG": {
       "nombre": "Pedro Gallay",
-      "rol": "Posible hermano de Carolina Galai",
+      "rol": "Posible hermano de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
@@ -9120,7 +9390,7 @@
     },
     "arMariaG": {
       "nombre": "María Albertina Gallay",
-      "rol": "Posible hermana de Carolina Galai",
+      "rol": "Posible hermana de Carolina Gallay",
       "fuentes": [
         "mhHijosG"
       ],
@@ -11907,6 +12177,54 @@
           "confZ"
         ]
       ]
+    },
+    "jeanDutruel": {
+      "nombre": "Jean Dutruel",
+      "rol": "Padre de Jeanne Dutruel",
+      "fecha": "† antes de 1811",
+      "nota": "La boda de Jeanne en Féternes nombra a su padre ya fallecido. En la defunción de su hija en Vinzier vuelve a figurar junto a Françoise Gurnel.",
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 29 SEP 1811",
+          "",
+          [
+            "feternes11"
+          ]
+        ]
+      ],
+      "fuentes": [
+        "feternes11",
+        "dutruel54"
+      ]
+    },
+    "francoiseGurnel": {
+      "nombre": "Françoise Gurnel",
+      "rol": "Madre de Jeanne Dutruel",
+      "fecha": "† antes de 1854",
+      "nota": "Acompañó a Jeanne en su matrimonio el 29 de septiembre de 1811 en Féternes. En la defunción de su hija figura como fallecida.",
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 3 APR 1854",
+          "",
+          [
+            "dutruel54"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "29 sep 1811",
+          "Casamiento de su hija",
+          "Aparece junto a Jeanne en la partida civil de Féternes.",
+          "feternes11"
+        ]
+      ],
+      "fuentes": [
+        "feternes11",
+        "dutruel54"
+      ]
     }
   },
   "familias": [
@@ -12446,6 +12764,8 @@
         "gotardo"
       ],
       "fuentes": [
+        "gallay25",
+        "pedroRod26",
         "mhRod",
         "romNog"
       ],
@@ -12459,7 +12779,7 @@
           ]
         ]
       ],
-      "nota": "La filiación paterna de Gotardo es probable. La publicación refiere un bautismo como Spinetti y una boda de los padres diez años más tarde."
+      "nota": "El matrimonio civil de Gotardo en 1925 nombra a Abraham Rodríguez y Clara Spinetti como padres. En el índice del nacimiento de Pedro figuran como abuelos paternos."
     },
     {
       "progenitores": [
@@ -12569,6 +12889,10 @@
         "arGallJose"
       ],
       "fuentes": [
+        "gallay92",
+        "gallay99",
+        "galai00",
+        "gallay25",
         "mhGal",
         "mhHijosG"
       ],
@@ -12578,7 +12902,7 @@
           "5 MAR 1892",
           "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
           [
-            "mhGal"
+            "gallay92"
           ]
         ]
       ],
@@ -12600,6 +12924,9 @@
         "frLuis"
       ],
       "fuentes": [
+        "vinzier60",
+        "gallay70",
+        "gallay92",
         "mhGal",
         "sabFS",
         "sabCentro"
@@ -12610,7 +12937,7 @@
           "27 DEC 1860",
           "Vinzier, Haute-Savoie, Francia",
           [
-            "sabFS"
+            "vinzier60"
           ]
         ]
       ]
@@ -12632,6 +12959,8 @@
         "suPedroAntonio"
       ],
       "fuentes": [
+        "gallay92",
+        "gallay99",
         "mhGal",
         "visp14",
         "suMH"
@@ -12651,6 +12980,8 @@
         "frAgathe"
       ],
       "fuentes": [
+        "forclaz21",
+        "vinzier60",
         "mhGal",
         "sabBouvet",
         "sabFS",
@@ -12676,9 +13007,23 @@
         "rosePacot"
       ],
       "fuentes": [
+        "feternes11",
+        "vinzier27",
+        "vinzier60",
+        "dutruel54",
         "mhGal",
         "sabCentro",
         "sabVinzier"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "29 SEP 1811",
+          "Féternes, Haute-Savoie, Francia",
+          [
+            "feternes11"
+          ]
+        ]
       ]
     },
     {
@@ -12747,6 +13092,7 @@
         "andreP"
       ],
       "fuentes": [
+        "feternes11",
         "mhGal"
       ]
     },
@@ -13011,6 +13357,10 @@
         "pedroR"
       ],
       "fuentes": [
+        "gallay25",
+        "galai00",
+        "pedroRod26",
+        "pedroRod85",
         "mhInes",
         "mhGal",
         "mhRod"
@@ -13018,15 +13368,26 @@
       "eventos": [
         [
           "MARR",
-          "24 DEC 1925",
-          "Entre Ríos, Argentina",
+          "24 APR 1925",
+          "Nogoyá, Entre Ríos, Argentina",
           [
-            "mhInes",
-            "mhGal",
-            "mhRod"
+            "gallay25"
+          ]
+        ],
+        [
+          "MARR",
+          "25 APR 1925",
+          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "galai00"
           ]
         ]
-      ]
+      ],
+      "tipos_matrimonio": [
+        "Civil",
+        "Religioso"
+      ],
+      "nota": "El acta 47 registra la boda civil. La ceremonia religiosa del día siguiente consta en la anotación marginal del bautismo de Carolina."
     },
     {
       "progenitores": [
@@ -14230,6 +14591,19 @@
         "defJ91"
       ],
       "nota": "La lectura del nombre de la madre es provisional."
+    },
+    {
+      "progenitores": [
+        "jeanDutruel",
+        "francoiseGurnel"
+      ],
+      "hijos": [
+        "anneD"
+      ],
+      "fuentes": [
+        "feternes11",
+        "dutruel54"
+      ]
     }
   ],
   "equivalenciasEnEstudio": {
