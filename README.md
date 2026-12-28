@@ -101,6 +101,6 @@ Si reconocés una rama, indicá en un issue el nombre histórico, la localidad, 
 
 ## Licencia y créditos
 
-El [retrato de Francisco Antonio Ortiz de Ocampo](https://commons.wikimedia.org/wiki/File:Ortiz_de_Ocampo.jpg), de autor desconocido, procede de *Historia de la Nación Argentina* (1964) y se muestra desde Wikimedia Commons. Las ilustraciones de [objetos y paisajes](negro-caino/motivos) se dibujaron para esta galería.
+Los retratos de [Francisco Antonio Ortiz de Ocampo](https://commons.wikimedia.org/wiki/File:Ortiz_de_Ocampo.jpg) y [Manuel Leiva](https://commons.wikimedia.org/wiki/File:Manuel_Leiva.jpg) se muestran desde Wikimedia Commons. Ambos son de autor desconocido. El primero procede de *Historia de la Nación Argentina* (1964). La ficha del segundo cita como fuente a `www.prodim.ic.gba.gov.ar`. Las ilustraciones de [objetos y paisajes](negro-caino/motivos) se dibujaron para esta galería.
 
 El código y la documentación propia se comparten bajo [MIT](LICENSE). Los registros, árboles, mapas y materiales de terceros conservan sus condiciones de uso. El proyecto tomó ideas metodológicas de [Paper Trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), [las guías de Cuth](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) y [Family Tree Builder](https://www.aitmpl.com/component/skills/productivity/family-tree-builder).

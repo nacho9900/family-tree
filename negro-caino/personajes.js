@@ -13,8 +13,10 @@ const figName=f=>f.nombre||P[f.id].nombre;
 function figCard(f){
  const {id,periodo,lugar,oficio,texto,relacion,detalle,retrato:r}=f;
  const title=esc(figName(f));
+ const surname=P[id].apellido||P[id].nombre.split(' ').at(-1);
+ const initials=(P[id].nombre[0]+surname[0]).toUpperCase();
  const art=r?
-  '<figure class="figPortrait"><div class="figFrame"><span aria-hidden="true">FO</span>'+
+  '<figure class="figPortrait"><div class="figFrame"><span aria-hidden="true">'+esc(initials)+'</span>'+
   '<img src="'+esc(r.url)+'" referrerpolicy="no-referrer" alt="Retrato de '+title+'"></div>'+
   '<figcaption><a href="'+esc(r.enlace)+'" target="_blank" rel="noopener noreferrer" title="'+esc(r.credito)+'">Retrato · Wikimedia Commons ↗</a></figcaption></figure>':
   '<div class="figPlate"><div class="figWhen"><span>'+esc(periodo)+'</span>'+esc(lugar)+'</div><div class="figEtching" aria-hidden="true">'+f.dibujo+'</div></div>';

@@ -29,7 +29,11 @@
     "hermano": "venturaLei",
     "parentesco": ["ventura86", "manuel94", "ventura35", "justo65", "linajesLei", "manuelRAH"],
     "fuentes": ["constitucion53", "manuelRAH", "litoralLeiva", "manuel94"],
-    "motivo": "pluma"
+    "retrato": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Manuel_Leiva.jpg",
+      "credito": "Autor desconocido · www.prodim.ic.gba.gov.ar",
+      "enlace": "https://commons.wikimedia.org/wiki/File:Manuel_Leiva.jpg"
+    }
   },
   {
     "id": "leonorHer",

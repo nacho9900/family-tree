@@ -50,6 +50,8 @@
 .figFrame{position:relative;display:grid;place-items:center;width:68%;max-width:224px;aspect-ratio:4/5;overflow:hidden;background:#244e40;border-radius:50%;outline:1px solid #d5b985;outline-offset:6px;border:2px solid #ebd8ad}
 .figFrame span{font:56px var(--serif);color:#dbbe8b;letter-spacing:-.08em}
 .figFrame img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 37%}
+/* La lámina de Leiva trae un marco ovalado impreso dentro del papel. */
+#perfil-manuel-leiva .figFrame img{transform:scale(1.16);transform-origin:50% 40%}
 .figPortrait figcaption{font-size:11px;text-align:center}
 .figPortrait a{margin:0;color:#dfdfc9;font-size:inherit;text-decoration:none}
 .figPortrait a:hover{text-decoration:underline}
