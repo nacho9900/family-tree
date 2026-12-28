@@ -5049,5 +5049,50 @@
     "nota": "El nombre Justo Pastor enlaza la biografía del constituyente con el matrimonio que figura en San Jerónimo de Coronda como Justo Leyva. El estudio usa Leguisamo para el apellido de Juana.",
     "enlace": "https://genealogiaderosario.com.ar/wp/wp-content/uploads/2021/03/CEGeHR_Boletin_nro_9.pdf#page=111",
     "rotulo": "Consultar el estudio sobre los Leiva de Coronda"
+  },
+  "aqLerida": {
+    "titulo": "El Aquitaine en la cartelera de noviembre de 1900",
+    "lugar": "El Pallaresa · Lérida · 15 nov 1900 · Año VI, n.º 1863, pág. 4",
+    "procedencia": "Fons Especials · Universitat de Lleida",
+    "texto": "En la parte superior derecha de la sección de anuncios, la Sociedad General de Transportes Marítimos de Marsella publicitaba la línea de Barcelona a Montevideo y Buenos Aires. Para el Aquitaine figuraba el 11 de noviembre.",
+    "nota": "El aviso impreso el 15 conserva el calendario del mes. Documenta la fecha prevista en Barcelona. El registro del pasajero Giuseppe Negro indica que embarcó en Génova.",
+    "enlace": "https://fonsespecials.udl.cat/bitstream/handle/10459/7461/pall_a1900m11d15.pdf?isAllowed=y&sequence=1#page=4",
+    "rotulo": "Ver el anuncio en la página 4"
+  },
+  "aqMontevideo": {
+    "titulo": "El viaje de regreso anunciado en Montevideo",
+    "lugar": "The Montevideo Times · 5 dic 1900 · N.º 3430, pág. 2 · Maritime",
+    "procedencia": "Anáforas · Universidad de la República · Uruguay",
+    "texto": "Un día después del sello de entrada de Giuseppe en Buenos Aires, el diario uruguayo anunciaba la próxima salida del Aquitaine para el 7 de diciembre. Mencionaba Santos, Bahía y Marsella.",
+    "nota": "Sección Mail Steamers, apartado Other Dates. El aviso da el itinerario previsto del vapor. No identifica a los pasajeros ni prueba la fecha efectiva de salida.",
+    "enlace": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/99015/1/TMT19001205_3430.pdf#page=2",
+    "rotulo": "Ver el aviso en la página 2"
+  },
+  "aqFed": {
+    "titulo": "La historia del vapor francés Aquitaine",
+    "lugar": "Federación Regional de Sociedades Españolas · Barcos de emigración · Aquitaine",
+    "procedencia": "Federación Regional de Sociedades Españolas",
+    "texto": "La reseña del barco sitúa su botadura en 1890. Recoge la llegada de una familia de Logroño que embarcó en Marsella y desembarcó en Buenos Aires el 4 de diciembre de 1900. Años después, entre 1915 y 1918, el vapor sirvió como depósito de municiones.",
+    "nota": "La nota incluye una imagen del vapor y permite cotejar la fecha del viaje. La identificación de Giuseppe procede del registro de pasajeros y de su pasaporte.",
+    "enlace": "https://federacionespanola.com.ar/barcos-de-emigracion/147-barcos-societ%C3%A9-generale-de-transports-maritimes.html#:~:text=BARCO%20AQUITAINE",
+    "rotulo": "Ver la imagen y la historia del barco"
+  },
+  "anpiPaolo": {
+    "titulo": "Paolo Negro, «Bianco» · Sin parentesco establecido",
+    "lugar": "Castino · 24 jul 1914 – jun 2003",
+    "procedencia": "Associazione Nazionale Partigiani d’Italia · ANPI",
+    "texto": "Durante la liberación de Alba, el partisano Paolo Negro, apodado Bianco, se las ingenió para dejar sin caballos a la caballería fascista local. Había ingresado en la Resistencia en febrero de 1945.",
+    "nota": "La biografía italiana identifica el pueblo natal y la fecha. Para buscar un antepasado común hacen falta los nombres de sus padres y abuelos y las partidas que los enlacen con los Negro de la familia.",
+    "enlace": "https://www.anpi.it/biografia/paolo-negro",
+    "rotulo": "Leer la biografía de Paolo en italiano"
+  },
+  "anpiGiovanni": {
+    "titulo": "Giovanni Negro, «Negrito» · Sin parentesco establecido",
+    "lugar": "San Bovo de Castino · 27 feb 1925 – Alba · 25 ene 2011",
+    "procedencia": "Associazione Nazionale Partigiani d’Italia · ANPI",
+    "texto": "Giovanni se incorporó a la Resistencia en 1943. Lo capturaron en 1944 y fue deportado a un campo cerca de Núremberg. Escapó con otros prisioneros en abril de 1945. Después contó su experiencia en escuelas.",
+    "nota": "Giovanni nació en una localidad del municipio de Castino. Se trata de una generación posterior a la de los dos Giovanni Battista Negro de Vergne.",
+    "enlace": "https://www.anpi.it/biografia/giovanni-negro",
+    "rotulo": "Leer la biografía de Giovanni en italiano"
   }
 }

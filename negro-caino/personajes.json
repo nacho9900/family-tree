@@ -143,6 +143,18 @@
     "motivo": "telegrafo"
   },
   {
+    "id": "giuseppe",
+    "slug": "giuseppe-negro",
+    "periodo": "1900",
+    "lugar": "Buenos Aires",
+    "oficio": "De agricultor en Barolo a jornalero en Córdoba",
+    "texto": "En 1900 llegaron a Buenos Aires dos pasajeros llamados Giuseppe Negro. El de enero tenía 42 años. El de diciembre tenía 22, la edad de Giuseppe, y viajó desde Génova en el Aquitaine. La fecha de llegada coincide con el sello del pasaporte familiar. Ocho años después, en La Carlota, Giuseppe firmó su acta de matrimonio como José Negro.",
+    "detalle": "Giuseppe nació el 27 de mayo de 1878 en la casa 623 de Vergne. El sello del pasaporte dice 4 de diciembre de 1900. Ese día llegó en tercera clase un jornalero de su nombre y edad. La identificación es muy probable, aunque el índice de pasajeros omite los padres y el pueblo natal. Dos diarios de la época permiten seguir la ruta anunciada del barco.",
+    "relacion": "Tatarabuelo de Ignacio, padre de Juan y abuelo de Norberto.",
+    "fuentes": ["orig78", "pas", "agn", "cisei", "aqLerida", "aqMontevideo", "aqFed", "ig08", "mat", "def"],
+    "motivo": "vapor"
+  },
+  {
     "id": "ignC",
     "slug": "ignacio-caino",
     "periodo": "1910",

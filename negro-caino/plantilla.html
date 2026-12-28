@@ -209,6 +209,12 @@ dialog .studyLabel{margin:20px 0 6px}
 </div>
 <div id="press" hidden>
 <p class="bookIntro">Los periódicos aportan nombres y lugares. Antes de incorporar una noticia a una biografía, buscamos un segundo dato que identifique a la persona. Las reproducciones de una misma nota cuentan una sola vez.</p>
+<article><div class="label">El Pallaresa y The Montevideo Times · 1900</div>
+<h3>El Aquitaine en la prensa de las dos orillas</h3>
+<p>El 15 de noviembre, el diario de Lérida publicó el calendario de los vapores que unían Barcelona con el Río de la Plata. El <i>Aquitaine</i> figuraba para el día 11. El 5 de diciembre, un diario de Montevideo ya anunciaba la vuelta a Marsella para el 7. Los avisos dan las fechas previstas de navegación.</p>
+<p>Entre ambos avisos hay una fecha que quedó en el pasaporte de <button class="link" data-person="giuseppe">Giuseppe Negro</button>. El sello del 4 de diciembre coincide con la entrada del barco en Buenos Aires. La lista de pasajeros registra a un italiano de su nombre y edad que había embarcado en Génova.</p>
+<div data-refs="aqLerida aqMontevideo pas agn cisei aqFed"></div>
+<button class="link" data-notebook="notes" data-story="viajeNegro">Ver los cuatro pasajeros que seguimos en el Aquitaine →</button></article>
 <article><div class="label">La Prensa y The Standard · Buenos Aires · 26 de junio de 1881</div>
 <h3>El casamiento de James Evers y Marcela Brennan</h3>
 <p>La última columna de la portada de <i>La Prensa</i> dio la fecha y la iglesia. El aviso de <i>The Standard</i> nombró al padre Clement y a «James Evers», de Saladillo. El acta parroquial permite identificar a los cuatro padres de la pareja.</p>
@@ -501,6 +507,13 @@ Ignacio Nicolás Negro Caino</p></details></article>
 <p>A las cuatro de la tarde, Giovanni, agricultor de Barolo que vivía en Narzole, se casó con Giovanna Maria, de Verduno. Ocho días después, Narzole copió la partida en su registro. La boda figura con el número 6 en Verduno y el 19 en Narzole.</p>
 <p>El acta de Giuseppe nombra a los padres de Giovanna. Son los mismos que constan en el matrimonio y en la partida de su hermana Caterina Maddalena. El 25 de junio de 1850 está documentado en Italia. La edad de 48 años indicada en Argentina en 1908 se queda diez años corta.</p>
 <div data-refs="verd72 nar72 ban72 orig78 cat75"></div></article>
+<article id="negroCastino"><div class="label">Castino · Parentesco en estudio</div>
+<h3>Dos partisanos de apellido Negro</h3>
+<p>El <button class="link" data-person="avo">abuelo de Giuseppe</button>, también llamado Giuseppe Negro, era natural de Castino según su partida de defunción. Más de un siglo después nacieron en ese municipio dos integrantes de la Resistencia italiana. <b>Por ahora solo coinciden el apellido y el pueblo.</b></p>
+<p><b>Paolo Negro</b>, nacido en 1914, eligió el apodo «Bianco». Durante la liberación de Alba consiguió quitarle todos los caballos a la caballería fascista local.</p>
+<p><b>Giovanni Negro</b>, nacido en San Bovo de Castino en 1925, usó el apodo «Negrito». En abril de 1945 escapó de un campo de prisioneros cerca de Núremberg. Años después contó su historia en las escuelas.</p>
+<p>Para saber si hay un antepasado común, el primer paso es localizar las actas de nacimiento de Paolo, del 24 de julio de 1914, y de Giovanni, del 27 de febrero de 1925. Sus padres y abuelos darían los nombres para cotejar con las familias del padrón de Castino.</p>
+<div data-refs="anpiPaolo anpiGiovanni neg71 cast"></div></article>
 <article><div class="label">Castino · Hacia 1794</div><h3>Los padres del abuelo Giuseppe</h3>
 <p>La defunción de 1871 identifica a Mattia Negro y Teresa Vacchetta. El próximo paso es comprobar el bautismo del hijo en Castino entre 1792 y 1795 y buscar el matrimonio de sus padres. El inventario del municipio también menciona el padrón de 1807 y el estado de almas de 1827. Falta comprobar si incluyen a la familia.</p>
 <p>El legajo 121 incluye las listas de reclutamiento de los nacidos en 1793 y 1794. Conviene comparar las entradas de Giuseppe Negro con el padrón de diciembre de 1807, cuando tendría 13 o 14 años. Los censos 140/4 a 140/6 cubren también las casas de campo aisladas.</p>
@@ -602,7 +615,7 @@ Ignacio Nicolás Negro Caino</p></details></article>
 <p>El enlace decisivo es la partida italiana de Juana, que debería nombrar a ambos padres. Hasta encontrarla mantenemos la familia de Montelupo en un grupo separado. Los nombres de sus ascendientes se pueden consultar en las fichas y buscar por apellido.</p>
 <button class="branchLink" data-study>Ver las tres generaciones de Montelupo →</button>
 <div data-refs="mon79 pub79 berg79 bel02 ga88 ga89 ga93 ig08 mat nona"></div></article>
-<article><div class="label">05 · La Morra y Génova</div><h3>¿Viajaron en el mismo barco?</h3>
+<article id="viajeNegro"><div class="label">05 · La Morra y Génova</div><h3>¿Viajaron en el mismo barco?</h3>
 <p>El sello de Giuseppe y el registro de entrada del Aquitaine coinciden el 4 de diciembre de 1900. En el mismo barco hay tres Garabelli. La niña Maria tenía cuatro años, la edad que habría tenido Maria Giovanna si nació en junio de 1896. Para comprobarlo hay que comparar el manifiesto original con su partida de La Morra y verificar el apellido de su madre. Compartir un barco no demuestra que se conocieran.</p>
 <p>CISEI y Altreitalie utilizan datos de CEMLA. Las cuatro fichas sitúan a los viajeros en tercera clase. Para verificar a la niña, el archivo de La Morra conserva tres registros de población del siglo XIX y documentación de pasaportes que llega hasta 1900.</p>
 <div data-refs="cisei gar mor agn pas nona"></div>
@@ -744,6 +757,8 @@ function person(id){
  if(['gladys','mariaIbor','santiagoI','marcelaB','anaGillon','miguelBren','johnEv','maryPal'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaIrlanda"><span><small>IRLANDA · EVERS · BRENNAN · GILLON</small>Comparar los bautismos de Westmeath</span>'+arrow+'</button>';
  if(['juanaL','isabelL','victorianaS','rosaRL','vicentaR','venturaLei','rufinaMar','manuelLei'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaLeiva"><span><small>LEIVA · ROMERO · SALAS</small>Los ocho hijos de Algarrobitos</span>'+arrow+'</button>';
  if(figByPerson.has(id))html+='<button class="figFromBio" data-profile="'+id+'">Ver en Personajes destacados '+arrow+'</button>';
+ if(['giuseppe','avo','mattia','giovanni'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="negroCastino"><span><small>NEGRO · CASTINO</small>Dos partisanos del mismo pueblo. Parentesco en estudio</span>'+arrow+'</button>';
+ if(id==='giuseppe')html+='<button class="branchLink" data-notebook="notes" data-story="viajeNegro"><span><small>GÉNOVA · BUENOS AIRES</small>Los pasajeros del Aquitaine</span>'+arrow+'</button>';
  if(['rosaF','gabF','estH','benO','amarantoO','juanAmO','generalO','nicoDav'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaFalco"><span><small>FALCO · HERRERA · OCAMPO</small>Los militares de la familia de Rosa</span>'+arrow+'</button>';
  const nextRecord=cuaderno.ramas.find(row=>row[2]===id);
  if(nextRecord)html+='<details class="nextRecord"><summary>Próximo documento</summary><p><b>'+esc(nextRecord[3])+'</b></p><p>'+esc(nextRecord[4])+'</p>'+references(nextRecord[5].split(' '))+'</details>';
@@ -865,8 +880,13 @@ document.addEventListener('click',e=>{
 });
 modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
 %%MAPA%%
-const storyHashes=new Map([['#historia-gladys','historiaGladys'],['#irlanda','historiaIrlanda'],['#boda-evers','bodaEvers'],['#historia-sara','historiaSara'],['#historia-leiva','historiaLeiva']]);
-const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...Array.from(storyHashes.keys(),h=>[h,h==='#historia-leiva'?'juanaL':h==='#historia-sara'?'sara':'gladys']),['#sara-zarate','sara'],['#carolina-gallay','carolinaG'],['#juana-leiva','juanaL']]);
+const stories=[
+ ['#historia-gladys','historiaGladys','gladys'],['#irlanda','historiaIrlanda','gladys'],['#boda-evers','bodaEvers','gladys'],
+ ['#historia-sara','historiaSara','sara'],['#historia-leiva','historiaLeiva','juanaL'],
+ ['#negro-castino','negroCastino','avo'],['#aquitaine','viajeNegro','giuseppe']
+];
+const storyHashes=new Map(stories.map(([hash,article])=>[hash,article]));
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...stories.map(([hash,,root])=>[hash,root]),['#sara-zarate','sara'],['#carolina-gallay','carolinaG'],['#juana-leiva','juanaL']]);
 function visitStory(){
  if(location.hash==='#westmeath'){
   const county=places.find(p=>p.area==='Condado'&&p.name.startsWith('Westmeath'));

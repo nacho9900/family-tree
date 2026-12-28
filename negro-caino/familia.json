@@ -514,7 +514,7 @@
         [
           "4 dic 1900",
           "De Génova a Buenos Aires",
-          "El sello coincide con el arribo del Aquitaine. El jornalero de 22 años viajaba en tercera clase, era soltero y sabía leer y escribir. La identificación es muy probable.",
+          "El sello del pasaporte coincide con la llegada del Aquitaine. Entre dos Giuseppe Negro registrados en 1900, el pasajero de diciembre tenía la edad correcta. Era un jornalero de 22 años, soltero, que sabía leer y escribir y viajaba en tercera clase. La identificación es muy probable.",
           "cisei",
           "agn",
           "pas"
@@ -582,7 +582,10 @@
         "mil",
         "nar",
         "bar",
-        "dioc"
+        "dioc",
+        "aqLerida",
+        "aqMontevideo",
+        "aqFed"
       ],
       "fuentes": [
         "testimonioNegro"
