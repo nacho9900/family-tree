@@ -1413,10 +1413,11 @@
   "mhLei": {
     "titulo": "Leiva, Sala y Hereñú en el árbol familiar",
     "lugar": "MyHeritage · Negro Caino · Vista de linaje",
-    "texto": "Desde Juana Inés Simona Leiva se siguieron las fichas de sus padres y sus antepasados. Las fechas y los vínculos proceden del árbol familiar y quedan sujetos a cotejo con las partidas. La ficha de Victoriana sitúa su bautismo antes del nacimiento.",
+    "texto": "La vista de linaje enlaza a Juana Inés Simona con Isabel Alfredo Leiva y Victoriana Brenda Sala. Las firmas de 1915 confirman Salas, y los libros de bautismo precisan los nacimientos de Isabel Alfredo en 1875 y de Victoriana en 1883.",
     "procedencia": "MyHeritage · Árbol de la familia",
     "enlace": "https://www.myheritage.es/research",
-    "rotulo": "Buscar en MyHeritage"
+    "rotulo": "Buscar en MyHeritage",
+    "nota": "Las generaciones anteriores a José Salas y Juana Taborda siguen la reconstrucción familiar mientras se cotejan más documentos."
   },
   "confGodoy": {
     "titulo": "Una María Antonia Godoy en las confirmaciones de Paraná",
@@ -4566,5 +4567,487 @@
         "https://www.familysearch.org/ark:/61903/1:1:6JXY-5JMW"
       ]
     ]
+  },
+  "juanaLei18": {
+    "titulo": "Juana Inés Leiva y sus cuatro abuelos",
+    "lugar": "Registro Civil de Nogoyá · Nacimientos de 1918 · Acta 238 · Imagen 130 de 160",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 30 de octubre Juan Bautista Salas declaró el nacimiento de Juana Inés, ocurrido el día 28 a las once y media de la mañana en Nogoyá. Los padres eran Isabel Alfredo Leiva, de 42 años, y Victoriana Brenda Salas, de 35.",
+    "nota": "El acta nombra como abuelos a Rosas Leiva y Vicenta Romero por el padre, y a José Salas y Juana Taborda por la madre. En el bautismo se agrega el nombre Simona.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3HS-YLW4",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:6CYG-SQXX"
+      ]
+    ]
+  },
+  "bapJuanaLei": {
+    "titulo": "Juana Inés Simona en el libro parroquial",
+    "lugar": "Nuestra Señora del Carmen, Nogoyá · Bautismos 1915–1919 · Pág. 149, abajo a la derecha · Imagen 587 de 767",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "Bautismo del 30 de noviembre de 1918 de Juana Inés Simona Leiva, nacida el 28 de octubre. El párroco anotó a los padres como Alfredo Avelino Leiva y Brenda Victoria Salas, vecinos de la ciudad.",
+    "nota": "El día de nacimiento, la localidad y los apellidos coinciden con el acta civil. Tanto el nacimiento civil como la boda de Juana identifican a Isabel Alfredo Leiva y Victoriana Brenda Salas. Se conservan las variantes de la parroquia.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-H7H8-2",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-XB6C"
+      ]
+    ]
+  },
+  "matJuanaLei": {
+    "titulo": "La firma de Juana Inés Leiva Salas",
+    "lugar": "Registro Civil de Nogoyá · Matrimonios de 1946 · Acta 2 · Imagen 11 de 227",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 5 de enero de 1946 se casaron Pedro Alberto Secundino Rodríguez, empleado de 19 años, y Juana Inés Leiva, de 27. Pedro era hijo de Gotardo Secundino Rodríguez y Carolina Gallay. Juana era hija de Isabel Alfredo Leiva y Victoriana Brenda Salas.",
+    "nota": "Juana firmó con los dos apellidos, Leiva Salas. El acta describe como propietario a su padre. La edad de la novia coincide con octubre de 1918, aunque el índice estime 1919.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHV-1Q7B-1SFY",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:X9WD-523Z"
+      ]
+    ]
+  },
+  "isabelRom75": {
+    "titulo": "De Ysabel Alfredo Romero a Isabel Alfredo Leiva",
+    "lugar": "Nuestra Señora del Carmen, Nogoyá · Libro 11, pág. 340, primer asiento · Imagen 482 de 803",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 27 de noviembre de 1875 fue bautizado Ysabel Alfredo, nacido el 8 de julio del mismo año. En el margen se lee Romero. El párroco lo inscribió como hijo natural de Vicenta Romero, estanciera entrerriana.",
+    "nota": "La anotación marginal registra que se casó con el apellido Leiva de su padre, con Victoriana Brenda Salas, el 20 de marzo de 1915. La propia partida de casamiento remite al libro 11, página 340. El reconocimiento de 1896 lo llama Isabelino Alfredo y conserva el día y mes, pero difiere en el año. Se privilegia la partida de 1875.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-H29F-HG",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true
+  },
+  "brenda83": {
+    "titulo": "Victoriana Brenda Salas y la nota de su casamiento",
+    "lugar": "Nuestra Señora del Carmen, Nogoyá · Libro 13, pág. 211, partida 355 · Imagen 111 de 307",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El párroco bautizó el 16 de diciembre de 1883 a Victoriana Brenda, nacida el 23 de marzo del mismo año, hija de José Salas y Juana Taborda. Los describe como estancieros, naturales y vecinos de la feligresía.",
+    "nota": "El margen del bautismo registra su casamiento con Isabel Alfredo Leiva el 20 de marzo de 1915. La partida de la boda remite a esta misma página. El apellido Salas también consta en la firma de la novia.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939F-V394-BK",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGC-X3G"
+      ]
+    ]
+  },
+  "civilLei15": {
+    "titulo": "Isabel Alfredo Leiva y Victoriana Brenda Salas en el civil",
+    "lugar": "Registro Civil de Nogoyá · Acta 10, f. 16 · Imagen 23 de 154",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 20 de marzo de 1915 se casaron Isabel Alfredo Leiva y Victoriana Brenda Salas. Él era propietario, nacido y domiciliado en el distrito Algarrobitos. Ella había nacido en la ciudad de Nogoyá y vivía con sus padres.",
+    "nota": "El manuscrito dice Rosas Leiva, fallecido en 1912, y Vicenta Romero, propietaria. El índice confundió Romero con Rosas. José Salas y Juana Taborda aparecen como propietarios, domiciliados en la calle Nueve de Julio. Los novios firmaron Isabel Alfredo Leiva y Victoriana Brenda Salas.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V38K-M9V5-J",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch · 1",
+        "https://www.familysearch.org/ark:/61903/1:1:ZY62-QTZM"
+      ],
+      [
+        "Índice en FamilySearch · 2",
+        "https://www.familysearch.org/ark:/61903/1:1:ZY62-QTPZ"
+      ]
+    ]
+  },
+  "parrLei15": {
+    "titulo": "Las dos pistas que dejó el cura en 1915",
+    "lugar": "Nuestra Señora del Carmen, Nogoyá · Matrimonios 1912–1922 · Pág. 411, partida 409 · Imagen 95 de 395",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 20 de marzo de 1915 se casaron Isabel Alfredo Leiva, hijo de Rosa Ramón Leiva y Vicenta Romero, y Victoriana Brenda Salas, hija de José Salas y Juana Taborda.",
+    "nota": "Junto a cada nombre el párroco anotó dónde buscar su bautismo. Para Isabel Alfredo, el libro 11, página 340. Para Victoriana, el libro 13, página 211. En ambos márgenes aparece la misma boda.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9396-C4SH-B",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch · 1",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-W8KF"
+      ],
+      [
+        "Índice en FamilySearch · 2",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-W8KV"
+      ]
+    ]
+  },
+  "rosas96": {
+    "titulo": "Rosas Ramón Leiva y Vicenta Romero reconocen a ocho hijos",
+    "lugar": "Registro Civil de Paraná · Partida 25 · Imágenes 65 y 66 de 292",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 26 de marzo de 1896 se casaron en Paraná Rosas Ramón Leiva y Vicenta Romero, nacidos allí y domiciliados en el distrito Algarrobitos de Nogoyá. Él era estanciero, hijo de Buenaventura Leiva y Rufina Martínez. Ella era hija de Pablo Romero y Teresa Páez.",
+    "nota": "La continuación enumera a Simona Claudia, Fructuosa Inés, Atanasia Laura, Isabelino Alfredo, Alejo, Nicolás, Cándido y Juana Rosa como hijos nacidos antes de la boda. La firma del esposo dice Rosa Ramón Leiva. El visor agrupa la copia en un tomo rotulado 1920–1930, pero el texto interno fecha el acto en 1896. Las fechas retrospectivas de los hijos requieren cotejo. Para Isabelino Alfredo indica el 8 de julio de 1879. El bautismo de Isabel Alfredo, con la nota de su boda, es de 1875 y da el 8 de julio de ese año. Para Cándido se declaró 1883, aunque el índice de su bautismo da 1882.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3FJ-PVBQ",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Continuación con los ocho hijos y la firma",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3FJ-PKDZ"
+      ],
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:6Z4T-YDBJ"
+      ]
+    ]
+  },
+  "rosas12": {
+    "titulo": "Rosas Ramón Leiva, estanciero de Algarrobitos",
+    "lugar": "Registro Civil de Nogoyá · Distrito Algarrobitos · Defunciones de 1912 · F. 72, acta 133 · Imagen 77 de 222",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "Cándido Ramón Leiva declaró que Rosas Ramón Leiva, de 77 años, murió el 9 de mayo de 1912 en su casa del distrito Algarrobitos. Era estanciero, casado con Vicenta Romero e hijo de Ventura Leiva y Rufina Martínez.",
+    "nota": "La boda de Isabel Alfredo en 1915 identifica al padre como Rosas Leiva y da el mismo distrito y año de muerte. En el casamiento de Rosas y en su ficha de enrolamiento el padre figura como Buenaventura.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3HS-T6RX",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:6C1G-XRRF"
+      ]
+    ]
+  },
+  "enrolRosas": {
+    "titulo": "Rosas R. Leiva, clase 1834",
+    "lugar": "Fichas de enrolamiento · Distrito militar 31 · Oficina de Nogoyá · Imagen 808 de 1261",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "La ficha dice Rosas R. Leiva, clase de 1834, nacido en Paraná, Entre Ríos, hijo de Buenaventura y Rufina Martínez. La oficina enroladora fue la de Nogoyá.",
+    "nota": "La clase y la edad declarada en su defunción sitúan el nacimiento hacia 1834–1835. La ficha de enrolamiento no acredita participación en una campaña ni grado militar.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-RQL4-Z9GM",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:XS3J-GK2X"
+      ]
+    ]
+  },
+  "romero43": {
+    "titulo": "Vicenta Romero, hija de Pablo Romero y Teresa Páez",
+    "lugar": "Catedral de Nuestra Señora del Rosario, Paraná · Bautismos 1830–1845 · Imagen 676 de 763, página derecha",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 8 de abril de 1843 bautizaron a Vicenta, de cuatro días, hija de Pablo Romero y Teresa Páez. Sus padrinos fueron Pablo Páez y Ventura Páez. De la edad surge el 4 de abril como fecha de nacimiento.",
+    "nota": "Justo encima del asiento de Vicenta aparece otra niña, Saturnina Vicenta, de padres distintos. El matrimonio de 1896 y la defunción de 1936 confirman el nombre de los padres de Vicenta Romero.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-H4XM-R",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch · 1",
+        "https://www.familysearch.org/ark:/61903/1:1:Q244-62YR"
+      ],
+      [
+        "Índice en FamilySearch · 2",
+        "https://www.familysearch.org/ark:/61903/1:1:XJ9K-D5G"
+      ]
+    ]
+  },
+  "vicenta36": {
+    "titulo": "Vicenta Romero, viuda de Rosas Leiva",
+    "lugar": "Registro Civil de Nogoyá · Defunciones 1936 · F. 63, acta 125 · Imagen 74 de 209",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 27 de julio de 1936 Cándido Leiva declaró que Vicenta Romero había muerto a las ocho de la noche del día anterior en el distrito Algarrobitos. Era propietaria, viuda de Rosas Leiva e hija de Pablo Romero y Teresa Páez.",
+    "nota": "El índice automático la registra como «Leon Camel». Se sigue el manuscrito. La edad declarada de 87 años difiere de los 93 que resultan del bautismo, pero coinciden padres, esposo, lugar y declarante.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-3Q7D-CKKD",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:6BMK-P3GD"
+      ]
+    ]
+  },
+  "candido36": {
+    "titulo": "Cándido Ramón Leiva, hacendado",
+    "lugar": "Registro Civil de Nogoyá · Defunciones 1936 · F. 79, acta 157 · Imagen 90 de 209",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "Cándido Ramón Leiva murió en la ciudad de Nogoyá el 3 de septiembre de 1936. Era hacendado e hijo de Rosa Ramón Leiva y Vicenta Romero, ambos fallecidos.",
+    "nota": "La edad declarada es aproximada. El matrimonio de sus padres lo incluye entre sus ocho hijos y el índice de bautismos registra a Cándido Ramón en 1882. La declaración de 1896 lo sitúa en 1883, un año después de ese bautismo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-3Q7D-CK8Z",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice del bautismo del 17 de noviembre de 1882",
+        "https://www.familysearch.org/ark:/61903/1:1:XNGC-Z9N"
+      ],
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:6YLS-5V9D"
+      ]
+    ]
+  },
+  "algarro69": {
+    "titulo": "Dos páginas del censo rural de Algarrobitos",
+    "lugar": "Primer Censo Nacional de 1869 · Nogoyá · Distrito Algarrobitos · Imágenes 241–242 de 284",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "La página termina con Rosa Leiva, entrerriano de 34 años, estanciero. La siguiente comienza con Vicenta Paes y dos niñas, Claudia e Inés. Los apellidos, el oficio y los nombres de las niñas encajan con la historia de la familia.",
+    "nota": "Páez era el apellido de la madre de Vicenta. El censo no indica parentescos entre estos renglones. La identificación del grupo es probable. En 1896 Rosas y Vicenta reconocieron a Simona Claudia y Fructuosa Inés como sus hijas mayores. El censo da cinco años a Claudia y tres a Inés. Esta última edad situaría su nacimiento hacia 1866, mientras que la declaración de 1896 lo sitúa en 1870.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DRZ3-H56",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Página siguiente · Vicenta, Claudia e Inés",
+        "https://www.familysearch.org/ark:/61903/3:1:S3HY-DRZ3-C2L"
+      ],
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:MWQQ-NCQ"
+      ],
+      [
+        "Ubicación orientativa de Algarrobitos · OpenStreetMap",
+        "https://mapcarta.com/es/N198438407"
+      ]
+    ]
+  },
+  "ventura86": {
+    "titulo": "Bautismo de Bonaventura Leiba en Coronda",
+    "lugar": "San Jerónimo de Coronda · Bautismos 1764–1798 · Partida 886, págs. 223–224 · Imágenes 228–229 de 398",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 16 de julio de 1786 fue bautizado Bonaventura Leiba. La primera página termina con su nombre. La siguiente dice que tenía cuatro días y que era hijo de Justo Leiba y María Mercedes Cabral.",
+    "nota": "El 12 de julio se deduce de la edad. El asiento es una copia parroquial de un apunte anterior. En la boda del hijo en Paraná figuran el origen santafesino y los mismos padres.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YS59-NBT",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Continuación con la edad y los padres",
+        "https://www.familysearch.org/ark:/61903/3:1:9Q97-YS59-NBG"
+      ],
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QP8V-SC48"
+      ]
+    ]
+  },
+  "ventura35": {
+    "titulo": "Ventura Leiva y Rufina Martínez en Paraná",
+    "lugar": "Nuestra Señora del Rosario, Paraná · Matrimonios 1826–1860 · Junio de 1835, página izquierda · Imagen 185 de 654",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 2 de junio de 1835 se casaron Ventura Leiva, natural de Santa Fe, hijo de los difuntos Justo Leiva y María Mercedes Cabral, y Rufina Martínez, natural de esta parroquia, hija del difunto Mariano Martínez y de Teresa del Valle.",
+    "nota": "En la documentación de su hijo Rosas Ramón se alternan Ventura y Buenaventura. El bautismo de Coronda coincide en los dos padres. El asiento parroquial y su copia corresponden a una misma boda.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HXL",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Copia en el libro de matrimonios de Paraná",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NS-LSSH-V"
+      ],
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-8K47"
+      ]
+    ]
+  },
+  "sepVentura": {
+    "titulo": "La sepultura de Buenabentura Leyva",
+    "lugar": "Nuestra Señora de Aránzazu, Victoria · Defunciones 1810–1852 · Pág. 123 · Imagen 143 de 263",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 20 de enero de 1843 el cura de la villa dio sepultura a Buenabentura Leyva. La partida identifica a su esposa como Rufina Martínez.",
+    "nota": "La boda de su hijo en 1896 sitúa la muerte paterna en 1844. Se conserva el día documentado de la sepultura como tal. El asiento no precisa el día de la muerte.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HXB3-D",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QL9N-SDXY"
+      ]
+    ]
+  },
+  "rufina65": {
+    "titulo": "Rufina Martínez, viuda de Leiva",
+    "lugar": "Nuestra Señora del Carmen, Nogoyá · Defunciones 1842–1880 · Pág. 606, asiento central · Imagen 343 de 836",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "En el asiento del 20 de mayo de 1865 el cura anotó que Rufina Martínez, de 66 años, había muerto el día anterior y recibió sepultura en el camposanto. Era viuda de Buena V. Leiva.",
+    "nota": "El día de defunción resulta de la mención «ayer». La edad da un nacimiento hacia 1799. El padrón de 1820 le atribuye 21 años.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HS9Z-7G",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-XR7J"
+      ]
+    ]
+  },
+  "justo65": {
+    "titulo": "Justo Leyva y María Mercedes Cabral",
+    "lugar": "San Jerónimo de Coronda · Matrimonios 1764–1828 · Arriba a la izquierda · Imagen 20 de 305",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 29 de octubre de 1765 se casaron Justo Leyva, hijo de Xavier Leyva y Juana Legizamo, de Buenos Aires, y María Mercedes Cabral, hija de Miguel Cabral y María Cuenca, del pago de Coronda.",
+    "nota": "La información matrimonial del 12 de octubre, publicada por el Centro de Estudios Genealógicos e Históricos de Rosario, da María del Tránsito Cuenca y aclara el origen porteño del novio. El 29 corresponde a la ceremonia.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YS5S-7G6",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QPC7-C9HT"
+      ]
+    ]
+  },
+  "previaJusto": {
+    "titulo": "La información previa a la boda de los Leiva y Cabral",
+    "lugar": "Centro de Estudios Genealógicos e Históricos de Rosario · Boletín 3 · María Margarita Guspí Terán · PDF pág. 210",
+    "procedencia": "Centro de Estudios Genealógicos e Históricos de Rosario · Boletín 3 · María Margarita Guspí Terán · PDF pág. 210",
+    "texto": "El expediente de Coronda iniciado el 12 de octubre de 1765 identifica al novio como Justo de Leyva, natural de Buenos Aires, hijo de Javier Leyva y Juana Leguisamo. Para la novia consigna a Miguel Cabral y María del Tránsito Cuenca.",
+    "nota": "La partida de casamiento del 29 de octubre permite comparar los nombres y las grafías. La documentación menciona a varias familias Leiva en la zona.",
+    "enlace": "https://genealogiaderosario.com.ar/wp/wp-content/uploads/2021/03/CEGeHR_Boletin_nro_3.pdf#page=210",
+    "rotulo": "Leer la información matrimonial",
+    "otros": [
+      [
+        "Árbol compartido · Grafía de Leguizamón",
+        "https://www.familysearch.org/es/tree/person/GFBG-9Y7"
+      ]
+    ]
+  },
+  "manuel94": {
+    "titulo": "Manuel Ignacio, hermano de Buenaventura",
+    "lugar": "San Jerónimo de Coronda · Bautismos 1764–1798 · Pág. 339, primer asiento de 1794 · Imagen 344 de 398",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "Manuel Ignacio fue bautizado el 11 de enero de 1794, hijo de José Justo Leiba y María de Mercedes Cabral. La pareja también figura en el bautismo de Bonaventura en 1786, en el mismo libro.",
+    "nota": "La biografía de la Real Academia de la Historia coincide en el pueblo, el año y los padres del constituyente. Hay diferencias en el día de nacimiento, por lo que se muestra el año y se fecha con precisión el bautismo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:9Q97-YS59-NBS",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Índice en FamilySearch",
+        "https://www.familysearch.org/ark:/61903/1:1:QP8V-SNDV"
+      ]
+    ]
+  },
+  "manuelRAH": {
+    "titulo": "Manuel Leiva en el Diccionario Biográfico",
+    "lugar": "Real Academia de la Historia · Historia Hispánica",
+    "procedencia": "Real Academia de la Historia · Historia Hispánica",
+    "texto": "La biografía del político santafesino sitúa su nacimiento en Coronda en 1794 e identifica a sus padres como Justo Pastor Leiva y María Mercedes Cabral. Murió en Entre Ríos el 28 de agosto de 1879.",
+    "nota": "La coincidencia con los dos bautismos de Coronda y con la boda de Ventura en Paraná permite identificar el parentesco. Se conserva la variante Justo Pastor de la biografía.",
+    "enlace": "https://historia-hispanica.rah.es/biografias/51273-manuel-leiva",
+    "rotulo": "Consultar la biografía"
+  },
+  "constitucion53": {
+    "titulo": "Manuel Leiva, diputado por Santa Fe",
+    "lugar": "Constitución de 1853 · Nómina de firmantes · Congreso General Constituyente",
+    "procedencia": "Constitución de 1853 · Nómina de firmantes · Congreso General Constituyente",
+    "texto": "La Constitución sancionada el 1 de mayo de 1853 en Santa Fe incluye a Manuel Leiva entre los diputados de esa provincia. Fue vicepresidente del Congreso Constituyente.",
+    "nota": "El texto oficial permite comprobar la representación provincial. La publicación de la Cámara de Diputados identifica a las autoridades del Congreso.",
+    "enlace": "https://www.infoleg.gob.ar/?page_id=3873",
+    "rotulo": "Consultar la Constitución y los firmantes",
+    "otros": [
+      [
+        "Cámara de Diputados · Mesa del Congreso",
+        "https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/DIP_EeI_008_ConvencionConstituyente.pdf#page=146"
+      ],
+      [
+        "Facsímil de la página de firmas",
+        "https://concejodeliberanteag.gob.ar/wp-content/uploads/2024/04/Constitucion-de-la-Nacion-Argentina-Publicacion-del-Bicent.pdf#page=40"
+      ]
+    ]
+  },
+  "litoralLeiva": {
+    "titulo": "El Litoral recuerda al diputado santafesino Manuel Leiva",
+    "lugar": "Hemeroteca de Santa Fe · El Litoral",
+    "procedencia": "Hemeroteca de Santa Fe · El Litoral",
+    "texto": "La reseña reconstruye la elección de Manuel Leiva y Juan Francisco Seguí por Santa Fe y la actuación pública de Leiva desde 1818. Incluye un estudio de su rostro realizado por Antonio Alice para Los Constituyentes.",
+    "nota": "La prensa aporta el contexto de su trayectoria. La identificación de la familia procede de las partidas y de la biografía de la Real Academia de la Historia.",
+    "enlace": "https://www.ellitoral.com/opinion/manuel-leiva-diputado-santafesino-en-el-congreso-constituyente-de-1853_0_VGt6V0310I.html",
+    "rotulo": "Leer la nota de El Litoral"
+  },
+  "martinez88": {
+    "titulo": "Mariano Martínez, natural del Paraguay, y Teresa del Valle",
+    "lugar": "Nuestra Señora del Rosario, Paraná · 27 de marzo de 1788 · Copias de los libros de matrimonios · Imágenes 275 de 584 y 320 de 616",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "Mariano Martínez, natural del Paraguay, era hijo de José Martínez y Ramona Esquibel. Teresa del Valle era hija de Lorenzo del Valle y Juana Cardozo. El matrimonio se celebró el 27 de marzo de 1788 en la Bajada del Paraná.",
+    "nota": "Dos copias y la transcripción de la hoja 148 del Centro de Genealogía de Entre Ríos remiten al mismo enlace. Una copia abrevia el nombre de Ramona. El origen de Mariano consta sin localidad.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NS-LS3T-X",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Otra copia del matrimonio",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NS-LSQ7-1"
+      ],
+      [
+        "Centro de Genealogía de Entre Ríos · Hoja 148",
+        "https://www.genealogiaentrerios.com.ar/articulos/documentos/RIV_parana_matrimonios_1764.pdf#page=43"
+      ],
+      [
+        "Índice en FamilySearch · 1",
+        "https://www.familysearch.org/ark:/61903/1:1:6Z8B-VBRW"
+      ],
+      [
+        "Índice en FamilySearch · 2",
+        "https://www.familysearch.org/ark:/61903/1:1:6ZKH-N6BN"
+      ]
+    ]
+  },
+  "romero40": {
+    "titulo": "Pedro Pablo Romero y Teresa Páez",
+    "lugar": "Nuestra Señora del Rosario, Paraná · Matrimonios de 1840 · Imagen 252 de 654 y copia 1194, f. 483",
+    "procedencia": "FamilySearch · Lectura del manuscrito",
+    "texto": "El 21 de diciembre de 1840 se casaron Pedro Pablo Romero, viudo de Juana Ledesma, y Teresa Páez, hija de Juan Esteban Páez y Alvina Ruiz. El asiento identifica al novio como natural de la parroquia.",
+    "nota": "En el bautismo de Vicenta, en su muerte y en el matrimonio con Rosas se lee Pablo Romero. La coincidencia con Teresa Páez, la parroquia y la cronología respaldan identificarlo con Pedro Pablo. Este asiento no da los padres del viudo.",
+    "enlace": "https://www.familysearch.org/ark:/61903/3:1:939X-HX47",
+    "rotulo": "Ver el original en FamilySearch",
+    "lectura_original": true,
+    "otros": [
+      [
+        "Copia de la partida 1194",
+        "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NS-LS3S-8"
+      ],
+      [
+        "Índice en FamilySearch · 1",
+        "https://www.familysearch.org/ark:/61903/1:1:QV3Q-DDKL"
+      ],
+      [
+        "Índice en FamilySearch · 2",
+        "https://www.familysearch.org/ark:/61903/1:1:6CL4-MNN2"
+      ]
+    ]
+  },
+  "paranaPadrones": {
+    "titulo": "Ventura Leyba y Rufina Martínez en la Bajada del Paraná",
+    "lugar": "Padrones de Paraná de 1820 y 1824 · Transcripciones publicadas por Aníbal González",
+    "procedencia": "Padrones de Paraná de 1820 y 1824 · Transcripciones publicadas por Aníbal González",
+    "texto": "En 1820 el cuartel 4, casa 68, incluye a Ventura Leyba, de 34 años, Teresa del Valle, viuda, y Rufina Martínez, de 21. En 1824 Rufina figura como hija de Teresa. Unos renglones más abajo aparece Bentura Leyba, pulpero natural de Coronda.",
+    "nota": "Las edades de los padrones varían. El origen en Coronda y los nombres coinciden con el bautismo y la boda. Se considera probable la identificación. Los dos figuran solteros antes del matrimonio de 1835.",
+    "enlace": "https://drive.google.com/file/d/0B0XMQ8zbxWtzYWM3MTM4OWUtOWZjMC00YTk1LWIyNGEtMzc5NGU5YzU2MzM1/view",
+    "rotulo": "Padrón de 1820 · PDF pág. 11",
+    "otros": [
+      [
+        "Padrón de 1824 · PDF pág. 58",
+        "https://drive.google.com/file/d/0B0XMQ8zbxWtzYTYzODFjNmItMTgxMC00M2U3LTkwZmYtYmQ0YmU1YTI3M2Ni/view"
+      ],
+      [
+        "Presentación de la transcripción",
+        "https://familiasparana.blogspot.com/2010/08/censo-de-parana-de-1824-en-pdf-parcial.html"
+      ]
+    ]
+  },
+  "linajesLei": {
+    "titulo": "Tres familias Leiva en el pago de Coronda",
+    "lugar": "Centro de Estudios Genealógicos e Históricos de Rosario · Boletín 9 · Apartado Leiva · PDF pág. 111",
+    "procedencia": "Centro de Estudios Genealógicos e Históricos de Rosario",
+    "texto": "El estudio distingue la familia de Justo Pastor Leiva, de Buenos Aires, de las de Antonio Leiva y José Gerónimo Leiva. Identifica a Justo con el esposo de María Mercedes Cabral en la boda del 29 de octubre de 1765 y da los nombres de los padres de ambos.",
+    "nota": "El nombre Justo Pastor enlaza la biografía del constituyente con el matrimonio que figura en San Jerónimo de Coronda como Justo Leyva. El estudio usa Leguisamo para el apellido de Juana.",
+    "enlace": "https://genealogiaderosario.com.ar/wp/wp-content/uploads/2021/03/CEGeHR_Boletin_nro_9.pdf#page=111",
+    "rotulo": "Consultar el estudio sobre los Leiva de Coronda"
   }
 }

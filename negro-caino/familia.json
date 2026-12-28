@@ -37,6 +37,14 @@
       "rosaDelM"
     ],
     [
+      "javierLei",
+      "juanaLeg",
+      "miguelCab",
+      "transitoC",
+      "joseMar",
+      "ramonaEsq",
+      "lorenzoV",
+      "juanaCard",
       "grpadre",
       "angela",
       "franciscoRod",
@@ -93,6 +101,12 @@
       "suMariaJos",
       "antonH",
       "katharinaZ",
+      "justoLei",
+      "mercedesCab",
+      "marianoMar",
+      "teresaValle",
+      "juanEP",
+      "alvinaRuiz",
       "joseAS",
       "antoniaG",
       "joseHR",
@@ -124,6 +138,10 @@
       "pedroM",
       "carolinaH",
       "silvanaT",
+      "venturaLei",
+      "rufinaMar",
+      "pedroPR",
+      "teresaPaez",
       "pedroS",
       "florentinaH",
       "franB",
@@ -4414,8 +4432,11 @@
       "apellido": "Leiva",
       "rol": "Bisabuela de Ignacio",
       "fecha": "1918 · Fallecida",
-      "nota": "Nació en Nogoyá el 28 de octubre de 1918. En el árbol figura su bautismo el 30 de noviembre en Nuestra Señora del Carmen. Se desconoce la fecha de fallecimiento.",
+      "nota": "La inscribieron como Juana Inés y la bautizaron como Juana Inés Simona. Al casarse firmó Juana Inés Leiva Salas. Su nacimiento civil y su boda coinciden en los nombres de sus padres. La fecha de su muerte sigue abierta.",
       "fuentes": [
+        "juanaLei18",
+        "bapJuanaLei",
+        "matJuanaLei",
         "mhLei",
         "testimonioDirecto"
       ],
@@ -4425,13 +4446,22 @@
           "28 OCT 1918",
           "Nogoyá, Entre Ríos, Argentina",
           [
-            "mhLei"
+            "juanaLei18",
+            "bapJuanaLei"
           ]
         ],
         [
           "BAPM",
           "30 NOV 1918",
           "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "bapJuanaLei"
+          ]
+        ],
+        [
+          "DEAT",
+          "",
+          "",
           [
             "mhLei"
           ]
@@ -4441,65 +4471,342 @@
         [
           "28 oct 1918",
           "Nacimiento en Nogoyá",
-          "La fecha y el lugar proceden de la ficha familiar.",
-          "mhLei"
+          "Nació a las once y media de la mañana. Dos días después Juan Bautista Salas declaró el nacimiento y dio los nombres de los cuatro abuelos.",
+          "juanaLei18"
         ],
         [
           "30 nov 1918",
-          "Bautismo en Nogoyá",
-          "Buscar el asiento en Nuestra Señora del Carmen y comprobar la filiación.",
-          "mhLei"
+          "Bautismo en Nuestra Señora del Carmen",
+          "El párroco agregó Simona. Escribió Alfredo Avelino y Brenda Victoria para los padres, en lugar de Isabel Alfredo y Victoriana Brenda.",
+          "bapJuanaLei",
+          "juanaLei18"
+        ],
+        [
+          "5 ene 1946",
+          "Casamiento con Pedro Alberto Secundino Rodríguez",
+          "Juana tenía 27 años y Pedro, 19. En el acta aparecen juntos los apellidos de los cuatro padres, Rodríguez, Gallay, Leiva y Salas.",
+          "matJuanaLei"
         ]
+      ],
+      "variantes": [
+        "Juana Inés /Leiva/",
+        "Juana Inés /Leiva Salas/"
       ]
     },
     "isabelL": {
       "nombre": "Isabel Alfredo Leiva",
       "apellido": "Leiva",
       "rol": "Padre de Juana Inés Simona",
-      "fecha": "n. 1876",
-      "nota": "Nació en Nogoyá según la familia. Se conserva el nombre compuesto tal como figura en la ficha.",
+      "fecha": "n. 1875",
+      "nota": "Su madre, Vicenta Romero, lo bautizó con su apellido. En 1896 Rosas Ramón Leiva y Vicenta lo incluyeron entre sus ocho hijos. Una nota al margen del bautismo explica el cambio a Leiva y da el nombre de su esposa. Él firmó Isabel Alfredo Leiva.",
       "fuentes": [
+        "isabelRom75",
+        "rosas96",
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
+        "matJuanaLei",
         "mhLei"
       ],
       "eventos": [
         [
           "BIRT",
-          "1876",
+          "8 JUL 1875",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "isabelRom75",
+            "civilLei15"
+          ]
+        ],
+        [
+          "BAPM",
+          "27 NOV 1875",
+          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "isabelRom75"
+          ]
+        ],
+        [
+          "RESI",
+          "20 MAR 1915",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "civilLei15"
+          ]
+        ],
+        [
+          "RESI",
+          "5 JAN 1946",
           "Nogoyá, Entre Ríos, Argentina",
           [
-            "mhLei"
+            "matJuanaLei"
           ]
+        ]
+      ],
+      "variantes": [
+        "Ysabel Alfredo /Romero/",
+        "Isabel Alfredo /Romero/",
+        "Isabelino Alfredo /Leiva/",
+        "Alfredo Avelino /Leiva/"
+      ],
+      "hechos": [
+        [
+          "8 jul 1875",
+          "Nacimiento en el distrito Algarrobitos",
+          "La fecha procede del bautismo. El acta civil de su boda indica su distrito natal.",
+          "isabelRom75",
+          "civilLei15"
+        ],
+        [
+          "27 nov 1875",
+          "Ysabel Alfredo Romero",
+          "Bautizado en Nogoyá como hijo de Vicenta Romero, estanciera. El libro 11 conserva el apellido materno en el margen.",
+          "isabelRom75"
+        ],
+        [
+          "26 mar 1896",
+          "Reconocido en la boda de sus padres",
+          "En la segunda hoja figura como Isabelino Alfredo. Se conserva la fecha de nacimiento del registro contemporáneo de 1875.",
+          "rosas96",
+          "isabelRom75"
+        ],
+        [
+          "20 mar 1915",
+          "Dos ceremonias en Nogoyá",
+          "Se casó con Victoriana Brenda Salas en el registro civil y en la parroquia. El cura dejó la referencia al bautismo de cada uno.",
+          "civilLei15",
+          "parrLei15"
+        ],
+        [
+          "28 oct 1918",
+          "Nacimiento de Juana Inés",
+          "El acta vuelve a reunir a Rosas Leiva y Vicenta Romero como abuelos paternos.",
+          "juanaLei18"
         ]
       ]
     },
     "victorianaS": {
-      "nombre": "Victoriana Brenda Sala",
-      "apellido": "Sala",
+      "nombre": "Victoriana Brenda Salas",
+      "apellido": "Salas",
       "rol": "Madre de Juana Inés Simona",
-      "fecha": "1883–1884 · en revisión",
-      "nota": "El árbol fecha el nacimiento en Nogoyá en 1884 y el bautismo en Nuestra Señora del Carmen el 16 de diciembre de 1883. Ambas fechas quedan pendientes de cotejo. Su padre figura como Salas.",
+      "fecha": "n. 1883",
+      "nota": "El bautismo precisa el año que faltaba y lleva una nota de su matrimonio con Isabel Alfredo. Victoriana firmó Salas en el civil. Sus padres, José Salas y Juana Taborda, eran estancieros.",
       "fuentes": [
+        "brenda83",
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
+        "matJuanaLei",
         "mhLei"
+      ],
+      "variantes": [
+        "Victoriana Brenda /Sala/",
+        "Brenda Victoria /Salas/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "23 MAR 1883",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "brenda83",
+            "civilLei15"
+          ]
+        ],
+        [
+          "BAPM",
+          "16 DEC 1883",
+          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "brenda83"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "23 mar 1883",
+          "Nacimiento en Nogoyá",
+          "El bautismo dice que nació el 23 de marzo del mismo año. El acta civil del matrimonio precisa la ciudad.",
+          "brenda83",
+          "civilLei15"
+        ],
+        [
+          "16 dic 1883",
+          "Bautismo en Nuestra Señora del Carmen",
+          "Hija de José Salas y Juana Taborda. En el margen de la página 211 se anotó la boda de 1915.",
+          "brenda83"
+        ],
+        [
+          "20 mar 1915",
+          "Casamiento con Isabel Alfredo Leiva",
+          "El matrimonio religioso remite a la página 211 del libro de bautismos. En el civil firmó Victoriana Brenda Salas.",
+          "parrLei15",
+          "civilLei15"
+        ],
+        [
+          "28 oct 1918",
+          "Nació su hija Juana",
+          "El registro civil menciona a José Salas y Juana Taborda como abuelos de la recién nacida.",
+          "juanaLei18"
+        ]
       ]
     },
     "rosaRL": {
-      "nombre": "Rosa Ramón Leiva",
+      "nombre": "Rosas Ramón Leiva",
       "apellido": "Leiva",
       "rol": "Padre de Isabel Alfredo",
-      "fecha": "Sin fecha",
-      "nota": "Figura junto a Vicenta Romero en la ficha de Isabel Alfredo Leiva.",
+      "fecha": "c. 1834 – 1912",
+      "nota": "Estanciero nacido en Paraná y radicado en Algarrobitos. La boda y la defunción dicen Rosas Ramón. Él firmó Rosa Ramón, la misma forma que usó la parroquia al casar a su hijo. La ficha de enrolamiento da la clase 1834 y en 1912 le atribuyeron 77 años.",
       "fuentes": [
+        "rosas96",
+        "rosas12",
+        "enrolRosas",
+        "civilLei15",
+        "parrLei15",
+        "algarro69",
         "mhLei"
+      ],
+      "variantes": [
+        "Rosa Ramón /Leiva/",
+        "Rosa /Leiva/",
+        "Rosas R. /Leiva/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1834",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "enrolRosas",
+            "rosas96",
+            "rosas12"
+          ]
+        ],
+        [
+          "RESI",
+          "26 MAR 1896",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "rosas96"
+          ]
+        ],
+        [
+          "DEAT",
+          "9 MAY 1912",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "rosas12"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1869",
+          "Un estanciero en el censo",
+          "Rosa Leiva, de 34 años, cierra la página. La siguiente comienza con Vicenta Paes, Claudia e Inés. La identificación es probable.",
+          "algarro69"
+        ],
+        [
+          "26 mar 1896",
+          "Casamiento con Vicenta Romero en Paraná",
+          "Los dos vivían en Algarrobitos. En la segunda hoja reconocieron a sus ocho hijos anteriores al matrimonio.",
+          "rosas96"
+        ],
+        [
+          "9 may 1912",
+          "Fallecimiento en Algarrobitos",
+          "Cándido Ramón Leiva declaró su muerte. El registro identifica a sus padres, Ventura Leiva y Rufina Martínez.",
+          "rosas12"
+        ]
       ]
     },
     "vicentaR": {
       "nombre": "Vicenta Romero",
       "apellido": "Romero",
       "rol": "Madre de Isabel Alfredo",
-      "fecha": "Sin fecha",
-      "nota": "La filiación se conserva según el árbol familiar.",
+      "fecha": "1843 – 1936",
+      "nota": "Nació en Paraná y vivió en el distrito Algarrobitos. Cuando bautizó a Isabel Alfredo en 1875, el párroco anotó su oficio de estanciera. En 1915 y 1936 figura como propietaria.",
       "fuentes": [
+        "romero43",
+        "rosas96",
+        "isabelRom75",
+        "vicenta36",
+        "civilLei15",
+        "rosas12",
+        "algarro69",
         "mhLei"
+      ],
+      "variantes": [
+        "Vicenta /Romero Páez/"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "4 APR 1843",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "romero43",
+            "rosas96"
+          ]
+        ],
+        [
+          "BAPM",
+          "8 APR 1843",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "romero43"
+          ]
+        ],
+        [
+          "RESI",
+          "26 MAR 1896",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "rosas96"
+          ]
+        ],
+        [
+          "RESI",
+          "20 MAR 1915",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "civilLei15"
+          ]
+        ],
+        [
+          "DEAT",
+          "26 JUL 1936",
+          "Algarrobitos, Nogoyá, Entre Ríos, Argentina",
+          [
+            "vicenta36"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "8 abr 1843",
+          "Bautismo en la catedral de Paraná",
+          "Tenía cuatro días. Sus padres eran Pablo Romero y Teresa Páez.",
+          "romero43"
+        ],
+        [
+          "27 nov 1875",
+          "Bautismo de Isabel Alfredo Romero",
+          "El niño recibió el apellido de Vicenta. La nota marginal registra la boda del hijo como Leiva en 1915.",
+          "isabelRom75"
+        ],
+        [
+          "26 mar 1896",
+          "Boda con Rosas Ramón",
+          "En Paraná reconocieron a ocho hijos, entre ellos Isabel Alfredo.",
+          "rosas96"
+        ],
+        [
+          "26 jul 1936",
+          "Fallecimiento en Algarrobitos",
+          "El acta está indexada con otro nombre. El original dice Vicenta Romero, viuda de Rosas Leiva, hija de Pablo Romero y Teresa Páez.",
+          "vicenta36"
+        ]
       ]
     },
     "joseS": {
@@ -4507,8 +4814,12 @@
       "apellido": "Salas",
       "rol": "Padre de Victoriana",
       "fecha": "n. 1849",
-      "nota": "La familia registra Salas para José y Sala para su hija.",
+      "nota": "El bautismo de Victoriana en 1883 y el casamiento en 1915 documentan la pareja con Juana Taborda. En la boda figuran como propietarios domiciliados en la calle Nueve de Julio de Nogoyá. Su año de nacimiento procede del árbol familiar.",
       "fuentes": [
+        "brenda83",
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
         "mhLei"
       ],
       "eventos": [
@@ -4519,6 +4830,14 @@
           [
             "mhLei"
           ]
+        ],
+        [
+          "RESI",
+          "20 MAR 1915",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "civilLei15"
+          ]
         ]
       ]
     },
@@ -4527,8 +4846,12 @@
       "apellido": "Taborda",
       "rol": "Madre de Victoriana",
       "fecha": "n. 1854",
-      "nota": "La única progenitora identificada es Silvana Taborda.",
+      "nota": "El bautismo de Victoriana en 1883 y el casamiento en 1915 documentan la pareja con José Salas. En la boda figuran como propietarios domiciliados en la calle Nueve de Julio de Nogoyá. Su año de nacimiento procede del árbol familiar.",
       "fuentes": [
+        "brenda83",
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
         "mhLei"
       ],
       "eventos": [
@@ -4538,6 +4861,14 @@
           "",
           [
             "mhLei"
+          ]
+        ],
+        [
+          "RESI",
+          "20 MAR 1915",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "civilLei15"
           ]
         ]
       ]
@@ -5053,12 +5384,13 @@
       "rol": "Bisabuelo materno de Ignacio",
       "fecha": "1926 – 1985",
       "fuentes": [
+        "matJuanaLei",
         "pedroRod26",
         "pedroRod85",
         "mhInes",
         "testimonioDirecto"
       ],
-      "nota": "Hijo de Gotardo Secundino Rodríguez y Carolina Gallay. La partida de defunción confirma la fecha de nacimiento del índice civil de Nogoyá. Ignacio confirmó que Pedro y Juana Inés Simona Leiva son los padres de Inés Carolina.",
+      "nota": "Hijo de Gotardo Secundino Rodríguez y Carolina Gallay. Se casó en Nogoyá con Juana Inés Leiva. Ignacio confirmó que fueron los padres de Inés Carolina.",
       "breve": "Pedro A. Rodríguez",
       "eventos": [
         [
@@ -5087,6 +5419,12 @@
           "El índice del acta 48 identifica a sus padres y a sus cuatro abuelos.",
           "pedroRod26",
           "pedroRod85"
+        ],
+        [
+          "5 ene 1946",
+          "Casamiento con Juana Inés Leiva",
+          "Tenía 19 años y trabajaba como empleado. Gotardo firmó el acta junto a los novios.",
+          "matJuanaLei"
         ],
         [
           "16 may 1985",
@@ -12225,6 +12563,710 @@
         "feternes11",
         "dutruel54"
       ]
+    },
+    "simonaClL": {
+      "nombre": "Simona Claudia Leiva",
+      "rol": "Hermana de Isabel Alfredo",
+      "fecha": "c. 1868",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96",
+        "algarro69"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Simona Claudia declararon 1868 como año de nacimiento. En el censo de 1869 hay una posible coincidencia, pero las edades difieren.",
+          "rosas96",
+          "algarro69"
+        ]
+      ]
+    },
+    "fructuosaL": {
+      "nombre": "Fructuosa Inés Leiva",
+      "rol": "Hermana de Isabel Alfredo",
+      "fecha": "c. 1870",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96",
+        "algarro69"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Fructuosa Inés declararon 1870 como año de nacimiento. En el censo de 1869 hay una posible coincidencia, pero las edades difieren.",
+          "rosas96",
+          "algarro69"
+        ]
+      ]
+    },
+    "atanasiaL": {
+      "nombre": "Atanasia Laura Leiva",
+      "rol": "Hermana de Isabel Alfredo",
+      "fecha": "c. 1874",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "variantes": [
+        "Laura Atanasia /Leiva/",
+        "Laura Anastasia /Leiva/"
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Atanasia Laura declararon 1874 como año de nacimiento.",
+          "rosas96"
+        ]
+      ]
+    },
+    "alejoLei": {
+      "nombre": "Alejo Leiva",
+      "rol": "Hermano de Isabel Alfredo",
+      "fecha": "c. 1880",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Alejo declararon 1880 como año de nacimiento.",
+          "rosas96"
+        ]
+      ]
+    },
+    "nicolasLei": {
+      "nombre": "Nicolás Leiva",
+      "rol": "Hermano de Isabel Alfredo",
+      "fecha": "c. 1882",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Nicolás declararon 1882 como año de nacimiento.",
+          "rosas96"
+        ]
+      ]
+    },
+    "candidoLei": {
+      "nombre": "Cándido Ramón Leiva",
+      "rol": "Hermano de Isabel Alfredo",
+      "fecha": "† 1936",
+      "nota": "El índice del bautismo da el nombre Cándido Ramón. En 1912 declaró la muerte de Rosas Ramón. En 1936 un Cándido Leiva declaró la de Vicenta y pocas semanas después falleció Cándido Ramón. El reconocimiento de 1896 da 1883 como año de nacimiento. Esa fecha es posterior al bautismo que figura en el índice de Nogoyá.",
+      "fuentes": [
+        "candido36",
+        "rosas12",
+        "vicenta36",
+        "rosas96"
+      ],
+      "eventos": [
+        [
+          "BAPM",
+          "17 NOV 1882",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "candido36"
+          ]
+        ],
+        [
+          "DEAT",
+          "3 SEP 1936",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "candido36"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Cándido Ramón declararon 1883 como año de nacimiento. El índice de bautismos de Nogoyá registra a Cándido Ramón en noviembre de 1882. Queda por cotejar el libro original.",
+          "rosas96",
+          "candido36"
+        ]
+      ]
+    },
+    "juanaRoL": {
+      "nombre": "Juana Rosa Leiva",
+      "rol": "Hermana de Isabel Alfredo",
+      "fecha": "c. 1885",
+      "nota": "La segunda hoja del matrimonio de Rosas Ramón y Vicenta enumera a los ocho hermanos. Para algunos, el año de nacimiento declarado por los padres difiere del que consta en los libros parroquiales. Falta cotejar este bautismo.",
+      "fuentes": [
+        "rosas96"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "26 mar 1896",
+          "Reconocimiento en el matrimonio de sus padres",
+          "Al casarse en Paraná, Rosas Ramón Leiva y Vicenta Romero reconocieron a ocho hijos. Para Juana Rosa declararon 1885 como año de nacimiento.",
+          "rosas96"
+        ]
+      ]
+    },
+    "venturaLei": {
+      "nombre": "Buenaventura Leiva",
+      "rol": "Padre de Rosas Ramón",
+      "fecha": "1786 · sep. 1843",
+      "nota": "Bautizado como Bonaventura Leiba en Coronda. En Paraná se casó como Ventura Leiva con Rufina Martínez. El nacimiento santafesino y los nombres de los padres coinciden. Su hermano Manuel representó a Santa Fe en el Congreso Constituyente.",
+      "variantes": [
+        "Bonaventura /Leiba/",
+        "Ventura /Leiva/",
+        "Bentura /Leyba/",
+        "Buenabentura /Leyva/"
+      ],
+      "fuentes": [
+        "ventura86",
+        "ventura35",
+        "sepVentura",
+        "rosas96",
+        "enrolRosas",
+        "rosas12",
+        "paranaPadrones"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "12 JUL 1786",
+          "Coronda, Santa Fe, Argentina",
+          [
+            "ventura86",
+            "ventura35"
+          ]
+        ],
+        [
+          "BAPM",
+          "16 JUL 1786",
+          "Coronda, Santa Fe, Argentina",
+          [
+            "ventura86"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 21 JAN 1843",
+          "",
+          [
+            "sepVentura"
+          ]
+        ],
+        [
+          "BURI",
+          "20 JAN 1843",
+          "Victoria, Entre Ríos, Argentina",
+          [
+            "sepVentura"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "16 jul 1786",
+          "Bautismo en Coronda",
+          "La línea continúa en la página siguiente. Tenía cuatro días y era hijo de Justo Leiba y María Mercedes Cabral.",
+          "ventura86"
+        ],
+        [
+          "1820–1824",
+          "Un posible pulpero en Paraná",
+          "El padrón de 1820 reúne a Ventura Leyba, Teresa del Valle y Rufina Martínez en la casa 68. El de 1824 menciona a un pulpero de Coronda con el mismo nombre. La identificación es probable.",
+          "paranaPadrones"
+        ],
+        [
+          "2 jun 1835",
+          "Matrimonio en Paraná",
+          "En Nuestra Señora del Rosario figura como Ventura, hijo de Justo Leiva y María Mercedes Cabral, ambos fallecidos.",
+          "ventura35"
+        ],
+        [
+          "20 ene 1843",
+          "Sepultura en Victoria",
+          "El cura de Nuestra Señora de Aránzazu lo registró como esposo de Rufina Martínez. El asiento no da el día de muerte.",
+          "sepVentura"
+        ]
+      ]
+    },
+    "rufinaMar": {
+      "nombre": "Rufina Martínez",
+      "rol": "Madre de Rosas Ramón",
+      "fecha": "c. 1799 – 1865",
+      "nota": "En el matrimonio con Ventura Leiva se la identifica como natural de la parroquia de Paraná e hija de Mariano Martínez y Teresa del Valle. La sepultura de Nogoyá da su edad y la identifica como viuda de Leiva.",
+      "fuentes": [
+        "ventura35",
+        "rufina65",
+        "paranaPadrones",
+        "rosas96",
+        "rosas12",
+        "sepVentura"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "ABT 1799",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "ventura35",
+            "rufina65",
+            "paranaPadrones"
+          ]
+        ],
+        [
+          "DEAT",
+          "19 MAY 1865",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "rufina65"
+          ]
+        ],
+        [
+          "BURI",
+          "20 MAY 1865",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "rufina65"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "1820–1824",
+          "En los padrones de Paraná",
+          "En 1820 aparece en la misma casa que Ventura Leyba. En el padrón de 1824 figura como hija de Teresa del Valle.",
+          "paranaPadrones"
+        ],
+        [
+          "2 jun 1835",
+          "Boda en Nuestra Señora del Rosario",
+          "Para entonces su padre, Mariano, ya había fallecido.",
+          "ventura35"
+        ],
+        [
+          "19 may 1865",
+          "Defunción en Nogoyá",
+          "El asiento de sepultura del día siguiente le atribuye 66 años.",
+          "rufina65"
+        ]
+      ]
+    },
+    "pedroPR": {
+      "nombre": "Pedro Pablo Romero",
+      "rol": "Padre de Vicenta Romero",
+      "fecha": "† antes de 1896",
+      "nota": "En el bautismo de Vicenta y en sus actas civiles figura como Pablo Romero. La boda de 1840 con Teresa Páez da su nombre completo y lo identifica como viudo de Juana Ledesma. Queda por localizar la primera boda para conocer a sus padres.",
+      "variantes": [
+        "Pablo /Romero/"
+      ],
+      "fuentes": [
+        "romero40",
+        "romero43",
+        "rosas96",
+        "vicenta36"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "romero40"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ]
+    },
+    "teresaPaez": {
+      "nombre": "Teresa Páez",
+      "rol": "Madre de Vicenta Romero",
+      "fecha": "† antes de 1896",
+      "nota": "El 21 de diciembre de 1840 se casó con Pedro Pablo Romero en la parroquia de Nuestra Señora del Rosario. Tres años más tarde bautizaron allí a Vicenta. En la boda figuran Juan Esteban Páez y Alvina Ruiz como sus padres.",
+      "fuentes": [
+        "romero40",
+        "romero43",
+        "rosas96",
+        "vicenta36"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 26 MAR 1896",
+          "",
+          [
+            "rosas96"
+          ]
+        ]
+      ]
+    },
+    "justoLei": {
+      "nombre": "José Justo Leiva",
+      "rol": "Padre de Buenaventura y Manuel",
+      "fecha": "† antes de 1835",
+      "nota": "Natural de Buenos Aires según la información matrimonial. En la boda de 1765 figura como Justo Leyva. El bautismo de Manuel da José Justo y las biografías también usan Justo Pastor.",
+      "variantes": [
+        "Justo /Leyva/",
+        "José Justo /Leiba/",
+        "Justo Pastor /Leiva/"
+      ],
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "ventura86",
+        "manuel94",
+        "ventura35",
+        "manuelRAH",
+        "linajesLei"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Ciudad Autónoma de Buenos Aires, Argentina",
+          [
+            "previaJusto",
+            "justo65"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 2 JUN 1835",
+          "",
+          [
+            "ventura35"
+          ]
+        ]
+      ]
+    },
+    "mercedesCab": {
+      "nombre": "María Mercedes Cabral",
+      "rol": "Madre de Buenaventura y Manuel",
+      "fecha": "† antes de 1835",
+      "nota": "De la familia de Miguel Cabral y María del Tránsito Cuenca en el pago de Coronda. Allí se casó con Justo Leyva y en la misma parroquia se bautizaron Buenaventura y Manuel Ignacio.",
+      "variantes": [
+        "María de Mercedes /Cabral/"
+      ],
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "ventura86",
+        "manuel94",
+        "ventura35",
+        "linajesLei"
+      ],
+      "eventos": [
+        [
+          "DEAT",
+          "BEF 2 JUN 1835",
+          "",
+          [
+            "ventura35"
+          ]
+        ]
+      ]
+    },
+    "marianoMar": {
+      "nombre": "Mariano Martínez",
+      "rol": "Padre de Rufina Martínez",
+      "fecha": "† antes de 1835",
+      "nota": "El acta de su casamiento con Teresa del Valle, en 1788, lo describe como natural del Paraguay. Sus padres eran José Martínez y Ramona Esquibel. No se conoce la localidad de origen.",
+      "fuentes": [
+        "martinez88",
+        "ventura35"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "",
+          "Paraguay",
+          [
+            "martinez88"
+          ]
+        ],
+        [
+          "DEAT",
+          "BEF 2 JUN 1835",
+          "",
+          [
+            "ventura35"
+          ]
+        ]
+      ]
+    },
+    "teresaValle": {
+      "nombre": "Teresa del Valle",
+      "rol": "Madre de Rufina Martínez",
+      "fecha": "Sin fechas",
+      "nota": "Hija de Lorenzo del Valle y Juana Cardozo. Su boda con Mariano Martínez se celebró en la Bajada del Paraná. El padrón de 1824 identifica a Rufina como su hija.",
+      "apellido": "del Valle",
+      "variantes": [
+        "Theresa /del Balle/",
+        "María Teresa /del Valle/"
+      ],
+      "fuentes": [
+        "martinez88",
+        "ventura35",
+        "paranaPadrones"
+      ]
+    },
+    "manuelLei": {
+      "nombre": "Manuel Leiva",
+      "rol": "Hermano de Buenaventura Leiva",
+      "fecha": "1794 – 1879",
+      "nota": "Diputado por Santa Fe y vicepresidente del Congreso Constituyente. Firmó la Constitución argentina de 1853. Su vínculo con la familia de Juana Inés pasa por su hermano Buenaventura, padre de Rosas Ramón.",
+      "variantes": [
+        "Manuel Ignacio /Leiba/",
+        "Manuel Ignacio /Leiva/"
+      ],
+      "fuentes": [
+        "manuel94",
+        "ventura86",
+        "justo65",
+        "ventura35",
+        "manuelRAH",
+        "constitucion53",
+        "litoralLeiva",
+        "linajesLei"
+      ],
+      "eventos": [
+        [
+          "BIRT",
+          "1794",
+          "Coronda, Santa Fe, Argentina",
+          [
+            "manuel94",
+            "manuelRAH"
+          ]
+        ],
+        [
+          "BAPM",
+          "11 JAN 1794",
+          "Coronda, Santa Fe, Argentina",
+          [
+            "manuel94"
+          ]
+        ],
+        [
+          "DEAT",
+          "28 AUG 1879",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "manuelRAH",
+            "litoralLeiva"
+          ]
+        ]
+      ],
+      "hechos": [
+        [
+          "11 ene 1794",
+          "Bautismo de Manuel Ignacio",
+          "En San Jerónimo de Coronda se lee José Justo Leiba y María de Mercedes Cabral. Los mismos padres aparecen en el bautismo de Buenaventura.",
+          "manuel94",
+          "ventura86"
+        ],
+        [
+          "1 may 1853",
+          "Firma de la Constitución",
+          "Representó a la provincia de Santa Fe en el Congreso General Constituyente.",
+          "constitucion53",
+          "litoralLeiva"
+        ],
+        [
+          "28 ago 1879",
+          "Fallecimiento",
+          "Murió en Paraná, Entre Ríos.",
+          "manuelRAH",
+          "litoralLeiva"
+        ]
+      ]
+    },
+    "javierLei": {
+      "nombre": "Javier Leiva",
+      "rol": "Padre de Justo Leiva",
+      "fecha": "Sin fechas",
+      "nota": "Figura como Xavier Leyva en el matrimonio de Justo con María Mercedes Cabral en Coronda. La información previa sitúa a la familia en Buenos Aires.",
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "linajesLei"
+      ],
+      "variantes": [
+        "Xavier /Leyva/"
+      ]
+    },
+    "juanaLeg": {
+      "nombre": "Juana Leguisamo",
+      "rol": "Madre de Justo Leiva",
+      "fecha": "Sin fechas",
+      "nota": "El expediente previo a la boda de Justo y el estudio de los Leiva de Coronda coinciden en Leguisamo. La partida dice Legizamo. Se conserva también la variante Leguizamón del árbol compartido.",
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "linajesLei"
+      ],
+      "variantes": [
+        "Juana /Legizamo/",
+        "Juana /Leguizamón/"
+      ]
+    },
+    "miguelCab": {
+      "nombre": "Miguel Cabral",
+      "rol": "Padre de María Mercedes Cabral",
+      "fecha": "Sin fechas",
+      "nota": "La información matrimonial de octubre de 1765 ubica a la familia Cabral y Cuenca en el pago de Coronda.",
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "linajesLei"
+      ]
+    },
+    "transitoC": {
+      "nombre": "María del Tránsito Cuenca",
+      "rol": "Madre de María Mercedes Cabral",
+      "fecha": "Sin fechas",
+      "nota": "Aparece como María Cuenca en la boda y con el nombre completo en la información previa del 12 de octubre de 1765.",
+      "fuentes": [
+        "previaJusto",
+        "justo65",
+        "linajesLei"
+      ]
+    },
+    "joseMar": {
+      "nombre": "José Martínez",
+      "rol": "Padre de Mariano Martínez",
+      "fecha": "Sin fechas",
+      "nota": "La partida del matrimonio de Mariano en 1788 lo nombra junto a Ramona Esquibel. El origen paraguayo consta para el hijo.",
+      "fuentes": [
+        "martinez88"
+      ]
+    },
+    "ramonaEsq": {
+      "nombre": "Ramona Esquibel",
+      "rol": "Madre de Mariano Martínez",
+      "fecha": "Sin fechas",
+      "nota": "La copia de la hoja 279 y la transcripción del Centro de Genealogía de Entre Ríos permiten completar su apellido.",
+      "fuentes": [
+        "martinez88"
+      ],
+      "variantes": [
+        "Ramona /Esquivel/"
+      ]
+    },
+    "lorenzoV": {
+      "nombre": "Lorenzo del Valle",
+      "rol": "Padre de Teresa del Valle",
+      "fecha": "Sin fechas",
+      "nota": "Nombrado junto a Juana Cardozo en la boda de su hija en la Bajada del Paraná en 1788.",
+      "fuentes": [
+        "martinez88"
+      ],
+      "apellido": "del Valle"
+    },
+    "juanaCard": {
+      "nombre": "Juana Cardozo",
+      "rol": "Madre de Teresa del Valle",
+      "fecha": "Sin fechas",
+      "nota": "La copia del matrimonio de su hija usa Cardozo. La transcripción del Centro de Genealogía de Entre Ríos usa Cardoso.",
+      "fuentes": [
+        "martinez88"
+      ],
+      "variantes": [
+        "Juana /Cardoso/"
+      ]
+    },
+    "juanEP": {
+      "nombre": "Juan Esteban Páez",
+      "rol": "Padre de Teresa Páez",
+      "fecha": "Sin fechas",
+      "nota": "El matrimonio de Teresa con Pedro Pablo Romero da a sus padres como Juan Estevan Páez y Alvina Ruiz.",
+      "fuentes": [
+        "romero40"
+      ],
+      "variantes": [
+        "Juan Estevan /Páez/"
+      ]
+    },
+    "alvinaRuiz": {
+      "nombre": "Alvina Ruiz",
+      "rol": "Madre de Teresa Páez",
+      "fecha": "Sin fechas",
+      "nota": "Figura junto a Juan Esteban Páez en el matrimonio de su hija Teresa en Paraná en 1840.",
+      "fuentes": [
+        "romero40"
+      ]
     }
   },
   "familias": [
@@ -13185,6 +14227,10 @@
         "juanaL"
       ],
       "fuentes": [
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
+        "matJuanaLei",
         "mhLei"
       ],
       "eventos": [
@@ -13193,10 +14239,23 @@
           "20 MAR 1915",
           "Nogoyá, Entre Ríos, Argentina",
           [
-            "mhLei"
+            "civilLei15"
+          ]
+        ],
+        [
+          "MARR",
+          "20 MAR 1915",
+          "Nuestra Señora del Carmen, Nogoyá, Entre Ríos, Argentina",
+          [
+            "parrLei15"
           ]
         ]
-      ]
+      ],
+      "tipos_matrimonio": [
+        "Civil",
+        "Religioso"
+      ],
+      "nota": "Los dos actos se celebraron el mismo día. Las notas en los bautismos de los novios remiten a esta boda."
     },
     {
       "progenitores": [
@@ -13204,10 +14263,47 @@
         "vicentaR"
       ],
       "hijos": [
-        "isabelL"
+        "isabelL",
+        "simonaClL",
+        "fructuosaL",
+        "atanasiaL",
+        "alejoLei",
+        "nicolasLei",
+        "candidoLei",
+        "juanaRoL"
       ],
       "fuentes": [
+        "rosas96",
+        "rosas12",
+        "vicenta36",
+        "isabelRom75",
+        "civilLei15",
+        "parrLei15",
         "mhLei"
+      ],
+      "tipos_matrimonio": [
+        "Civil"
+      ],
+      "nota": "El acta consigna expresamente a los ocho hijos anteriores a la boda y los reconoce como hijos del matrimonio.",
+      "hijos_reconocidos": [
+        "isabelL",
+        "simonaClL",
+        "fructuosaL",
+        "atanasiaL",
+        "alejoLei",
+        "nicolasLei",
+        "candidoLei",
+        "juanaRoL"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "26 MAR 1896",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "rosas96"
+          ]
+        ]
       ]
     },
     {
@@ -13219,6 +14315,10 @@
         "victorianaS"
       ],
       "fuentes": [
+        "brenda83",
+        "civilLei15",
+        "parrLei15",
+        "juanaLei18",
         "mhLei"
       ]
     },
@@ -13344,8 +14444,23 @@
         "inesR"
       ],
       "fuentes": [
+        "matJuanaLei",
+        "testimonioDirecto",
         "mhInes",
         "mhLei"
+      ],
+      "tipos_matrimonio": [
+        "Civil"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "5 JAN 1946",
+          "Nogoyá, Entre Ríos, Argentina",
+          [
+            "matJuanaLei"
+          ]
+        ]
       ]
     },
     {
@@ -14603,6 +15718,171 @@
       "fuentes": [
         "feternes11",
         "dutruel54"
+      ]
+    },
+    {
+      "progenitores": [
+        "venturaLei",
+        "rufinaMar"
+      ],
+      "hijos": [
+        "rosaRL"
+      ],
+      "fuentes": [
+        "ventura35",
+        "rosas96",
+        "rosas12",
+        "enrolRosas",
+        "sepVentura",
+        "rufina65"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "2 JUN 1835",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "ventura35"
+          ]
+        ]
+      ]
+    },
+    {
+      "progenitores": [
+        "pedroPR",
+        "teresaPaez"
+      ],
+      "hijos": [
+        "vicentaR"
+      ],
+      "fuentes": [
+        "romero40",
+        "romero43",
+        "rosas96",
+        "vicenta36"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "21 DEC 1840",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "romero40"
+          ]
+        ]
+      ]
+    },
+    {
+      "progenitores": [
+        "justoLei",
+        "mercedesCab"
+      ],
+      "hijos": [
+        "venturaLei",
+        "manuelLei"
+      ],
+      "fuentes": [
+        "justo65",
+        "previaJusto",
+        "ventura86",
+        "manuel94",
+        "ventura35"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "29 OCT 1765",
+          "Coronda, Santa Fe, Argentina",
+          [
+            "justo65"
+          ]
+        ]
+      ]
+    },
+    {
+      "progenitores": [
+        "marianoMar",
+        "teresaValle"
+      ],
+      "hijos": [
+        "rufinaMar"
+      ],
+      "fuentes": [
+        "martinez88",
+        "ventura35",
+        "paranaPadrones"
+      ],
+      "eventos": [
+        [
+          "MARR",
+          "27 MAR 1788",
+          "Paraná, Entre Ríos, Argentina",
+          [
+            "martinez88"
+          ]
+        ]
+      ]
+    },
+    {
+      "progenitores": [
+        "javierLei",
+        "juanaLeg"
+      ],
+      "hijos": [
+        "justoLei"
+      ],
+      "fuentes": [
+        "justo65",
+        "previaJusto"
+      ]
+    },
+    {
+      "progenitores": [
+        "miguelCab",
+        "transitoC"
+      ],
+      "hijos": [
+        "mercedesCab"
+      ],
+      "fuentes": [
+        "justo65",
+        "previaJusto"
+      ]
+    },
+    {
+      "progenitores": [
+        "joseMar",
+        "ramonaEsq"
+      ],
+      "hijos": [
+        "marianoMar"
+      ],
+      "fuentes": [
+        "martinez88"
+      ]
+    },
+    {
+      "progenitores": [
+        "lorenzoV",
+        "juanaCard"
+      ],
+      "hijos": [
+        "teresaValle"
+      ],
+      "fuentes": [
+        "martinez88"
+      ]
+    },
+    {
+      "progenitores": [
+        "juanEP",
+        "alvinaRuiz"
+      ],
+      "hijos": [
+        "teresaPaez"
+      ],
+      "fuentes": [
+        "romero40"
       ]
     }
   ],

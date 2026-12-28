@@ -380,5 +380,72 @@
     [
       "dutruel54"
     ]
+  ],
+  "rosaRL": [
+    "Estanciero en Algarrobitos",
+    [
+      "rosas96",
+      "rosas12"
+    ]
+  ],
+  "vicentaR": [
+    "Estanciera y propietaria en Algarrobitos",
+    [
+      "isabelRom75",
+      "civilLei15",
+      "vicenta36"
+    ]
+  ],
+  "isabelL": [
+    "Propietario en Algarrobitos",
+    [
+      "civilLei15",
+      "matJuanaLei"
+    ]
+  ],
+  "joseS": [
+    "Estanciero y propietario",
+    [
+      "brenda83",
+      "civilLei15"
+    ]
+  ],
+  "juanaT": [
+    "Estanciera y propietaria",
+    [
+      "brenda83",
+      "civilLei15"
+    ]
+  ],
+  "pedroR": [
+    "Empleado en Nogoyá en 1946",
+    [
+      "matJuanaLei"
+    ]
+  ],
+  "juanaL": [
+    "Labores del hogar en 1946",
+    [
+      "matJuanaLei"
+    ]
+  ],
+  "venturaLei": [
+    "Probable pulpero en Paraná en 1824",
+    [
+      "paranaPadrones"
+    ]
+  ],
+  "manuelLei": [
+    "Diputado por Santa Fe y vicepresidente del Congreso Constituyente",
+    [
+      "constitucion53",
+      "manuelRAH"
+    ]
+  ],
+  "candidoLei": [
+    "Hacendado",
+    [
+      "candido36"
+    ]
   ]
 }

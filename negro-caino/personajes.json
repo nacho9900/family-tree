@@ -18,6 +18,20 @@
     }
   },
   {
+    "id": "manuelLei",
+    "slug": "manuel-leiva",
+    "periodo": "1853",
+    "lugar": "Santa Fe",
+    "oficio": "Vicepresidente del Congreso Constituyente",
+    "texto": "El 1 de mayo de 1853, Manuel Leiva firmó la Constitución argentina en Santa Fe. Representó a su provincia junto con Juan Francisco Seguí y fue vicepresidente del Congreso Constituyente.",
+    "detalle": "En un mismo libro de la parroquia de San Jerónimo de Coronda aparecen los bautismos de dos hermanos. El de 1786 corresponde a Buenaventura, antepasado de Juana Inés Leiva. El de 1794 es el de Manuel Ignacio. Los nombres de los padres coinciden con los que da la Real Academia de la Historia para el diputado.",
+    "relacion": "Hermano de Buenaventura Leiva, bisabuelo de Juana Inés Simona Leiva.",
+    "hermano": "venturaLei",
+    "parentesco": ["ventura86", "manuel94", "ventura35", "justo65", "linajesLei", "manuelRAH"],
+    "fuentes": ["constitucion53", "manuelRAH", "litoralLeiva", "manuel94"],
+    "motivo": "pluma"
+  },
+  {
     "id": "leonorHer",
     "slug": "sor-leonor",
     "nombre": "Sor Leonor de Santa María",

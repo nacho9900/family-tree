@@ -46,13 +46,6 @@ def _fecha(evento):
     return f'{dia}{_NOMBRES[inicio.month - 1]} {inicio.year}'
 
 
-# Fechas alternativas que no se exportan como certezas. Las marcas de la nota
-# permiten retirar el aviso al resolver el caso sin cambiar el registro original.
-_BAUTISMOS = {
-    'victorianaS': (('1883', '1884'), 'mhLei',
-        'El árbol sitúa el bautismo en Nogoyá el 16 dic 1883 y el nacimiento en 1884. Revisar el libro de Nuestra Señora del Carmen.'),
-}
-
 _GRUPOS = [
     ({'frPierreM': '1761', 'frFrancoise': '1761', 'frPeronne': 'ABT 1761'}, 'sabMorel',
      'El árbol ubica a Pierre y Françoise Morel en 1761 y a Péronne hacia ese año. Buscar los tres bautismos antes de suponer un parto múltiple.'),
@@ -86,10 +79,6 @@ def controlar(data, fuentes):
                 'En el bautismo de Saladillo se lee 30 de mayo de 1906. La familia registró el 20 en MyHeritage. Falta cotejar el acta civil.',
                 ['bapGalvan06', 'mhJoseFG'])
 
-    for k, (marcas, refs, texto) in _BAUTISMOS.items():
-        if k in personas and all(m in personas[k].get('nota', '') for m in marcas):
-            agregar(('bautismo', k), k, 'Ceremonia anterior al nacimiento atribuido', texto, refs.split())
-
     for k, p in personas.items():
         n = nac[k]
         if not n:
@@ -114,7 +103,8 @@ def controlar(data, fuentes):
             hijo = nac[h]
             if not hijo:
                 continue
-            if boda and hijo[1] < boda[0]:
+            # Un reconocimiento explícito en el acta ya resuelve esta alerta.
+            if boda and hijo[1] < boda[0] and h not in familia.get('hijos_reconocidos', []):
                 texto = f'El nacimiento ({_fecha(hijo)}) precede a la boda registrada ({_fecha(boda)}). Revisar las anotaciones marginales.'
                 if h == 'gotardo' and padres == ['abrahamR', 'claraS']:
                     texto += ' El bautismo citado identifica a Clara Spinetti. El acta civil de Gotardo de 1925 nombra a Abraham Rodríguez y Clara Spinetti como padres.'

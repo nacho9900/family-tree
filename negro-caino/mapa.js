@@ -7,6 +7,7 @@ function addBirthAreas(){
  const areas=new Map([
   // Lugar, zona, centro [longitud, latitud], encuadre [oeste, sur, este, norte], zoom máximo.
   ['Argentina',['ar',[-65,-38],[-74,-56,-53,-21],4]],
+  ['Paraguay',['sa',[-58.4,-23.4],[-62.7,-27.7,-54,-19.1],6]],
   ['Irlanda',['eu',[-8,53.3],[-11,51.3,-5.3,55.5],6]],
   ['Westmeath, Leinster, Irlanda',['eu',[-7.47,53.53],[-8.1,53.26,-6.9,53.85],8]],
   ['Suiza',['eu',[8.2,46.8],[5.8,45.7,10.6,47.9],7]],

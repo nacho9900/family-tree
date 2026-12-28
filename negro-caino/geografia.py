@@ -105,7 +105,7 @@ def compilar(datos, documentos, lugares, enlaces, oficios):
         titulo=TITULOS.get(tipo,tipo)
         if ceremonia:titulo+=' '+ceremonia.lower()
         if tipo=='CENS' and nombre=='San Jerónimo Norte':titulo='Censo · zona aproximada'
-        if nombre in ('Pampayasta','Cerro Famatina'):titulo+=' · zona aproximada'
+        if nombre in ('Pampayasta','Cerro Famatina','Algarrobitos'):titulo+=' · zona aproximada'
         if tipo=='EMIG' and nombre=='Visperterminen':titulo='Comuna de origen'
         if tipo=='DEAT' and k in ('carolinaH','carolinaG'):titulo='Defunción según la familia'
         label=titulo+(' probable' if probable else '')+(' · '+texto if texto else '')

@@ -395,6 +395,19 @@ Muchas gracias por su ayuda.</p>
 <div data-refs="andesO parentO gralO"></div>
 <button data-center="juanAmO" class="branchLink">Centrar el abanico en el capitán Juan Amaranto →</button></article>
 <p>El bautismo de Sara Luisa permite seguir la rama Zárate hasta La Carlota. En Italia, el acta 6 de Verduno y su transcripción en Narzole vinculan las ramas Negro y Ravinale. Las consultas a los archivos siguen sin enviar.</p>
+<article id="historiaLeiva"><div class="label">Leiva, Romero y Salas · Entre Ríos y Santa Fe</div>
+<h3>¿Por qué el padre de Juana aparece como Romero?</h3>
+<p>El 5 de enero de 1946, en Nogoyá, <button class="link" data-person="juanaL">Juana Inés Leiva</button> se casó con Pedro Alberto Secundino Rodríguez. La partida de matrimonio y la de su nacimiento en 1918 coinciden en los nombres de sus padres, <b>Isabel Alfredo Leiva y Victoriana Brenda Salas</b>. El bautismo de Juana añade el tercer nombre, Simona.</p>
+<div data-refs="matJuanaLei juanaLei18 bapJuanaLei"></div>
+<p><b>La respuesta está al margen del bautismo.</b> En 1875 el cura inscribió a <button class="link" data-person="isabelL">Ysabel Alfredo Romero</button> con el apellido de su madre, Vicenta. Una anotación posterior dice que en 1915 se casó con el apellido Leiva de su padre y nombra a su esposa, Victoriana. En el bautismo de ella también quedó anotada la boda.</p>
+<div data-refs="isabelRom75 brenda83 civilLei15 parrLei15"></div>
+<p><b>Los ocho hijos de Algarrobitos.</b> Vicenta Romero y Rosas Ramón Leiva eran estancieros y vivían en este distrito de Nogoyá. Cuando se casaron en Paraná en 1896, reconocieron a Simona Claudia, Fructuosa Inés, Atanasia Laura, Isabelino Alfredo, Alejo, Nicolás, Cándido y Juana Rosa. La lista da para Isabel el 8 de julio de 1879. El libro en el que lo bautizaron en 1875 dice que había nacido el 8 de julio de ese mismo año.</p>
+<div data-refs="rosas96 isabelRom75 rosas12 vicenta36"></div>
+<p><b>Dos hermanos en Coronda.</b> Rosas Ramón era hijo de <button class="link" data-person="venturaLei">Buenaventura Leiva</button> y Rufina Martínez. El libro de San Jerónimo registra en 1786 el bautismo de Buenaventura y en 1794 el de su hermano <button class="link" data-person="manuelLei">Manuel Ignacio</button>, que firmaría la Constitución de 1853. Sus padres, Justo Leyva y María Mercedes Cabral, se habían casado allí en 1765.</p>
+<div data-refs="rosas96 ventura35 ventura86 manuel94 justo65 linajesLei manuelRAH constitucion53"></div>
+<p>Por el lado de Rufina, el acta de 1788 de sus padres, <button class="link" data-person="marianoMar">Mariano Martínez</button> y Teresa del Valle, dice que él era natural del Paraguay. El documento deja abierta la localidad de origen.</p>
+<div data-refs="ventura35 martinez88"></div>
+<button class="branchLink" data-center="juanaL">Ver los antepasados de Juana en el abanico →</button></article>
 <article id="historiaSara"><div class="label">Zárate y Jaime · Córdoba, La Rioja y Entre Ríos</div>
 <h3>Los cuatro abuelos de Sara Luisa Zárate</h3>
 <p><b>Nació el 11 de mayo de 1915.</b> El 31 de marzo de 1916 fue bautizada en Nuestra Señora de la Merced de La Carlota. La primera partida de la página 216 nombra a sus padres, <b>Elías Zárate y Camila Jaime</b>, argentinos y vecinos de La Carlota. El sacerdote no anotó el lugar de nacimiento de Sara.</p>
@@ -729,6 +742,7 @@ function person(id){
  if(['gladys','joseFG','claudinaS','ramonaA','ramonSosa','reginaL','ramonAhu','mariaIbor','rafaelG'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaGladys"><span><small>GALVÁN · SOSA · AHUMADA</small>Los nombres de Ramona, abuela de Gladys</span>'+arrow+'</button>';
  if(['santiagoI','marcelaB','mariaIbor','juanPEv','johnEv','maryPal','miguelBren','anaGillon'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="bodaEvers"><span><small>ACTA 62 · 1881</small>La boda de James y Marcela en San Nicolás</span>'+arrow+'</button>';
  if(['gladys','mariaIbor','santiagoI','marcelaB','anaGillon','miguelBren','johnEv','maryPal'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaIrlanda"><span><small>IRLANDA · EVERS · BRENNAN · GILLON</small>Comparar los bautismos de Westmeath</span>'+arrow+'</button>';
+ if(['juanaL','isabelL','victorianaS','rosaRL','vicentaR','venturaLei','rufinaMar','manuelLei'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaLeiva"><span><small>LEIVA · ROMERO · SALAS</small>Los ocho hijos de Algarrobitos</span>'+arrow+'</button>';
  if(figByPerson.has(id))html+='<button class="figFromBio" data-profile="'+id+'">Ver en Personajes destacados '+arrow+'</button>';
  if(['rosaF','gabF','estH','benO','amarantoO','juanAmO','generalO','nicoDav'].includes(id))html+='<button class="branchLink" data-notebook="notes" data-story="historiaFalco"><span><small>FALCO · HERRERA · OCAMPO</small>Los militares de la familia de Rosa</span>'+arrow+'</button>';
  const nextRecord=cuaderno.ramas.find(row=>row[2]===id);
@@ -851,8 +865,8 @@ document.addEventListener('click',e=>{
 });
 modal.addEventListener('click',e=>{const r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()});
 %%MAPA%%
-const storyHashes=new Map([['#historia-gladys','historiaGladys'],['#irlanda','historiaIrlanda'],['#boda-evers','bodaEvers'],['#historia-sara','historiaSara']]);
-const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...Array.from(storyHashes.keys(),h=>[h,h==='#historia-sara'?'sara':'gladys']),['#sara-zarate','sara'],['#carolina-gallay','carolinaG']]);
+const storyHashes=new Map([['#historia-gladys','historiaGladys'],['#irlanda','historiaIrlanda'],['#boda-evers','bodaEvers'],['#historia-sara','historiaSara'],['#historia-leiva','historiaLeiva']]);
+const branchHashes=new Map([['#rosa-falco','rosaF'],['#gladys-galvan','gladys'],['#ramona-ahumada','ramonaA'],...Array.from(storyHashes.keys(),h=>[h,h==='#historia-leiva'?'juanaL':h==='#historia-sara'?'sara':'gladys']),['#sara-zarate','sara'],['#carolina-gallay','carolinaG'],['#juana-leiva','juanaL']]);
 function visitStory(){
  if(location.hash==='#westmeath'){
   const county=places.find(p=>p.area==='Condado'&&p.name.startsWith('Westmeath'));
